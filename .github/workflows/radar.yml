@@ -1,0 +1,51 @@
+name: Radiant Radar
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Test Discord, preview leads, or deliver news'
+        type: choice
+        options: [test, preview, scan]
+        default: test
+permissions:
+  contents: write
+concurrency:
+  group: radiant-radar
+  cancel-in-progress: false
+jobs:
+  scan:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check public repository (free standard runner)
+        env:
+          IS_PRIVATE: ${{ github.event.repository.private }}
+        run: test "$IS_PRIVATE" != true
+      - name: Run unit tests
+        run: python3 -m unittest -v
+      - name: Run Radar
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          MODE: ${{ inputs.mode || 'scan' }}
+        run: |
+          case "$MODE" in
+            test) python3 radar.py --test-webhook ;;
+            preview) python3 radar.py --dry-run ;;
+            scan) python3 radar.py ;;
+          esac
+      - name: Persist delivered stories
+        if: ${{ always() }}
+        run: |
+          if [ -f state.json ]; then
+            git config user.name 'radiant-radar[bot]'
+            git config user.email 'radiant-radar@users.noreply.github.com'
+            git add state.json
+            if ! git diff --cached --quiet; then
+              git commit -m 'Update Radar delivery history'
+              git push
+            fi
+          fi
