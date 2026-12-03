@@ -1,0 +1,58 @@
+name: GRID API Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-grid:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Test GRID connection
+        env:
+          GRID_API_KEY: ${{ secrets.GRID_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os
+          import json
+          import urllib.request
+          import urllib.error
+
+          key = os.environ.get("GRID_API_KEY")
+          if not key:
+              raise SystemExit("ERROR: GRID_API_KEY is missing.")
+
+          query = """
+          query {
+            titles {
+              id
+              name
+              nameShortened
+            }
+          }
+          """
+
+          request = urllib.request.Request(
+              "https://api-op.grid.gg/central-data/graphql",
+              data=json.dumps({"query": query}).encode(),
+              headers={
+                  "Content-Type": "application/json",
+                  "x-api-key": key
+              },
+              method="POST"
+          )
+
+          try:
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  result = json.load(response)
+                  print(json.dumps(result, indent=2))
+                  if result.get("errors"):
+                      raise SystemExit("GraphQL query returned errors.")
+                  print("GRID connection successful.")
+          except urllib.error.HTTPError as error:
+              print("HTTP error:", error.code)
+              raise SystemExit(1)
+          PY
