@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
-      - name: Test GRID connection
+      - name: Test VALORANT match access
         env:
           GRID_API_KEY: ${{ secrets.GRID_API_KEY }}
         run: |
@@ -23,14 +23,38 @@ jobs:
 
           key = os.environ.get("GRID_API_KEY")
           if not key:
-              raise SystemExit("ERROR: GRID_API_KEY is missing.")
+              raise SystemExit("ERROR: API key missing.")
 
           query = """
           query {
-            titles {
-              id
-              name
-              nameShortened
+            allSeries(
+              first: 10
+              filter: {
+                titleId: "6"
+                startTimeScheduled: {
+                  gte: "2026-11-01T00:00:00Z"
+                  lte: "2027-02-01T00:00:00Z"
+                }
+              }
+            ) {
+              totalCount
+              edges {
+                node {
+                  id
+                  startTimeScheduled
+                  teams {
+                    baseInfo {
+                      id
+                      name
+                      logoUrl
+                    }
+                  }
+                  tournament {
+                    id
+                    name
+                  }
+                }
+              }
             }
           }
           """
@@ -49,9 +73,16 @@ jobs:
               with urllib.request.urlopen(request, timeout=30) as response:
                   result = json.load(response)
                   print(json.dumps(result, indent=2))
+
                   if result.get("errors"):
                       raise SystemExit("GraphQL query returned errors.")
-                  print("GRID connection successful.")
+
+                  count = result.get("data", {}).get(
+                      "allSeries", {}
+                  ).get("totalCount", 0)
+
+                  print("VALORANT matches found:", count)
+
           except urllib.error.HTTPError as error:
               print("HTTP error:", error.code)
               raise SystemExit(1)
