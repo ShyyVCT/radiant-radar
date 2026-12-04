@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
-      - name: Test VALORANT match access
+      - name: Test VALORANT series results
         env:
           GRID_API_KEY: ${{ secrets.GRID_API_KEY }}
         run: |
@@ -21,38 +21,32 @@ jobs:
           import urllib.request
           import urllib.error
 
-          key = os.environ.get("GRID_API_KEY")
-          if not key:
-              raise SystemExit("ERROR: API key missing.")
-
           query = """
           query {
-            allSeries(
-              first: 10
-              filter: {
-                titleId: "6"
-                startTimeScheduled: {
-                  gte: "2026-11-01T00:00:00Z"
-                  lte: "2027-02-01T00:00:00Z"
+            seriesState(id: "3003317") {
+              id
+              started
+              finished
+              teams {
+                id
+                name
+                score
+                won
+                players {
+                  id
+                  name
+                  kills
+                  deaths
                 }
               }
-            ) {
-              totalCount
-              edges {
-                node {
+              games {
+                sequenceNumber
+                finished
+                teams {
                   id
-                  startTimeScheduled
-                  teams {
-                    baseInfo {
-                      id
-                      name
-                      logoUrl
-                    }
-                  }
-                  tournament {
-                    id
-                    name
-                  }
+                  name
+                  score
+                  won
                 }
               }
             }
@@ -60,11 +54,11 @@ jobs:
           """
 
           request = urllib.request.Request(
-              "https://api-op.grid.gg/central-data/graphql",
+              "https://api-op.grid.gg/live-data-feed/series-state/graphql",
               data=json.dumps({"query": query}).encode(),
               headers={
                   "Content-Type": "application/json",
-                  "x-api-key": key
+                  "x-api-key": os.environ["GRID_API_KEY"]
               },
               method="POST"
           )
@@ -77,11 +71,13 @@ jobs:
                   if result.get("errors"):
                       raise SystemExit("GraphQL query returned errors.")
 
-                  count = result.get("data", {}).get(
-                      "allSeries", {}
-                  ).get("totalCount", 0)
+                  state = result.get("data", {}).get("seriesState")
 
-                  print("VALORANT matches found:", count)
+                  if not state:
+                      raise SystemExit("No series state available.")
+
+                  print("Series state retrieved.")
+                  print("Match finished:", state.get("finished"))
 
           except urllib.error.HTTPError as error:
               print("HTTP error:", error.code)
