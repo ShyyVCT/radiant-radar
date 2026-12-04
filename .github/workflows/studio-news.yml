@@ -1,0 +1,45 @@
+name: Studio News Feed
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '11,41 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: radiant-radar
+  cancel-in-progress: false
+jobs:
+  feed:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create headline and link feed
+        run: |
+          python3 - <<'PY'
+          import radar, json, concurrent.futures
+          from pathlib import Path
+          with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
+              results=list(pool.map(radar.fetch,radar.SOURCES))
+          if not any(ok for _,_,ok in results):
+              raise SystemExit('All sources failed; existing feed preserved')
+          candidates=sorted((i for _,items,_ in results for i in items),key=lambda i:(radar.priority(i),i['date']),reverse=True)
+          records=[]; items=[]
+          for item in candidates:
+              if radar.duplicate(item,records): continue
+              records.append(radar.remember(item))
+              items.append(dict(id=radar.unique_key(item),title=item['title'],url=item['url'],publisher=item['publisher'],feed=item['feed'],date=item['date'],category=radar.category(item)))
+              if len(items)>=100: break
+          Path('studio-news.json').write_text(json.dumps({'version':1,'updated':radar.now().isoformat(),'items':items},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          print('News leads:',len(items))
+          PY
+      - name: Publish public headline feed
+        run: |
+          git config user.name 'radiant-radar[bot]'
+          git config user.email 'radiant-radar@users.noreply.github.com'
+          git add studio-news.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh Studio news leads'
+            git push
+          fi
