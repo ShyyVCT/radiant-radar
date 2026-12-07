@@ -1,0 +1,115 @@
+name: Radiant Autopilot Official News
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '9,24,39,54 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: radiant-radar
+  cancel-in-progress: false
+jobs:
+  official-news:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || vars.AUTOPILOT_ENABLED == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify Riot original articles and apply publishing gate
+        env:
+          AUTOPILOT_ENABLED: ${{ vars.AUTOPILOT_ENABLED }}
+          EVENT_NAME: ${{ github.event_name }}
+          BUFFER_API_KEY: ${{ github.event_name == 'schedule' && vars.AUTOPILOT_ENABLED == 'true' && secrets.BUFFER_API_KEY || '' }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          python3 - <<'PYCODE'
+          import os,json,re,datetime as dt,subprocess,urllib.request
+          from pathlib import Path
+          from html.parser import HTMLParser
+          from urllib.parse import urljoin,urlsplit
+          BASE='https://playvalorant.com/en-us/news/'
+          HOST='playvalorant.com'
+          UTC=dt.timezone.utc
+          class Page(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True); self.links=[]; self.meta={}; self.h1=[]; self.active=False; self.times=[]
+              def handle_starttag(self,tag,attrs):
+                  a=dict(attrs)
+                  if tag=='a' and a.get('href'): self.links.append(a['href'])
+                  if tag=='meta' and a.get('content'): self.meta[a.get('property') or a.get('name') or a.get('itemprop') or '']=a['content']
+                  if tag=='h1': self.active=True
+                  if tag=='time' and a.get('datetime'): self.times.append(a['datetime'])
+              def handle_endtag(self,tag):
+                  if tag=='h1': self.active=False
+              def handle_data(self,data):
+                  if self.active: self.h1.append(data)
+          def official(url):
+              p=urlsplit(url)
+              return p.scheme=='https' and p.netloc==HOST and bool(re.fullmatch(r'/en-us/news/(?:game-updates|esports|announcements)/[a-z0-9-]+/?',p.path)) and not p.query and not p.fragment
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs): return None
+          def fetch(url):
+              if url!=BASE and not official(url): raise ValueError('Unexpected URL')
+              with urllib.request.build_opener(NoRedirect()).open(urllib.request.Request(url,headers={'User-Agent':'RadiantReportNewsReader/1.0'}),timeout=20) as r:
+                  raw=r.read(5_000_001)
+                  if len(raw)>5_000_000: raise ValueError('Page too large')
+              p=Page(); p.feed(raw.decode('utf-8',errors='replace')); return p
+          def timestamp(value):
+              if not value or 'T' not in value: return None
+              try:
+                  x=dt.datetime.fromisoformat(value.replace('Z','+00:00'))
+                  return x if x.tzinfo else None
+              except ValueError: return None
+          def inspect_page(url,p,now):
+              title=' '.join(' '.join(p.h1).split())
+              stamp=timestamp(p.meta.get('article:published_time') or p.meta.get('datePublished'))
+              if not title or len(title)>130: return title,False,'Missing or lengthy article heading'
+              if not stamp: return title,False,'No explicit timezone-aware publication timestamp'
+              age=(now-stamp).total_seconds()
+              if not 0<=age<=7200: return title,False,'Outside two-hour window'
+              if not re.fullmatch(r'VALORANT Patch Notes \d+\.\d+(?:\.\d+)?',title,re.I): return title,False,'Not an approved automatic patch-note headline'
+              return title,True,'Official patch notes with fresh publication timestamp'
+          def notify(text):
+              import radar
+              radar.webhook({'username':'Radiant Autopilot','content':text[:1800],'allowed_mentions':{'parse':[]}})
+          def persist(path,state):
+              path.write_text(json.dumps(state,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
+              for cmd in [['git','config','user.name','radiant-radar[bot]'],['git','config','user.email','radiant-radar@users.noreply.github.com'],['git','add',str(path)],['git','commit','-m','Record official publishing attempt'],['git','push','origin','HEAD:main']]: subprocess.run(cmd,check=True)
+          def publish(text):
+              key=os.environ.get('BUFFER_API_KEY')
+              if not key: raise RuntimeError('Missing Buffer key')
+              q='''mutation {createPost(input:{channelId:"6b16ca665ead0a865d45ea0c",text:%s,schedulingType:automatic,mode:shareNow,saveToDraft:false}){... on PostActionSuccess{post{id status}} ... on MutationError{message}}}'''%json.dumps(text,ensure_ascii=False)
+              req=urllib.request.Request('https://api.buffer.com',data=json.dumps({'query':q}).encode(),headers={'Authorization':'Bearer '+key,'Content-Type':'application/json'},method='POST')
+              with urllib.request.urlopen(req,timeout=30) as r: result=json.load(r)
+              post=(result.get('data',{}).get('createPost') or {}).get('post')
+              if result.get('errors') or not post or not post.get('id'): raise RuntimeError('Unconfirmed Buffer outcome')
+              return post
+          
+          def main():
+              now=dt.datetime.now(UTC)
+              live=os.environ.get('AUTOPILOT_ENABLED')=='true' and os.environ.get('EVENT_NAME')=='schedule'
+              path=Path('autopilot-official-state.json')
+              state=json.loads(path.read_text()) if path.exists() else []
+              if not isinstance(state,list): raise RuntimeError('Invalid state')
+              index=fetch(BASE); urls=list(dict.fromkeys(urljoin(BASE,x).rstrip('/')+'/' for x in index.links if official(urljoin(BASE,x))))[:12]
+              if not urls: raise RuntimeError('Official index yielded no article links; publishing blocked')
+              lines=[]; sent=0
+              for url in urls:
+                  try: title,eligible,reason=inspect_page(url,fetch(url),now)
+                  except Exception as exc:
+                      lines.append('Article fetch failed: '+type(exc).__name__); continue
+                  lines.append(f'{title[:120]}: {reason}')
+                  if not live or not eligible: continue
+                  if any(r['url']==url or r['title'].casefold()==title.casefold() for r in state): continue
+                  if sent>=1 or sum(r['attempted'][:10]==now.date().isoformat() for r in state)>=3: continue
+                  # Reserve before request. Never blindly retry an uncertain outcome.
+                  rec={'url':url,'title':title,'attempted':now.isoformat(),'status':'reserved'}; state.append(rec); persist(path,state)
+                  try: post=publish(f'PATCH UPDATE\n\n{title} — official notes from Riot Games.\n\nOfficial notes: {url}\n#VALORANT')
+                  except Exception:
+                      notify('Official publishing attempt uncertain. Check Buffer and X; reservation retained.'); raise SystemExit('Publishing outcome uncertain; no retry') from None
+                  rec.update(status='buffer_accepted',buffer_id=post['id']); persist(path,state); sent+=1
+                  notify('Buffer accepted official patch update. Verify publication in Sent and on X.\n'+url)
+              print('\n'.join(lines)); print(f'Official pages discovered: {len(urls)}; Buffer requests accepted: {sent}; live mode: {live}')
+              if os.environ.get('EVENT_NAME')=='workflow_dispatch': notify('OFFICIAL SOURCE TEST — no publishing\n'+ '\n'.join(lines[:8])+f'\nPages discovered: {len(urls)}')
+          if __name__=='__main__': main()
+          PYCODE
