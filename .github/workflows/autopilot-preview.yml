@@ -6,17 +6,20 @@ on:
       include_older_samples:
         description: 'Include older stories for testing if no fresh leads exist'
         type: boolean
-        default: true
+        default: false
+  schedule:
+    - cron: '14,29,44,59 * * * *'
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
-  group: radiant-autopilot-preview
+  group: radiant-radar
   cancel-in-progress: false
 
 jobs:
   preview:
+    if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -77,19 +80,31 @@ jobs:
           if not selected and os.getenv('INCLUDE_OLDER_SAMPLES', '').lower() == 'true':
               selected = all_items
               sample = True
-          records = []
+          state_path = Path('autopilot-preview-state.json')
+          records = json.loads(state_path.read_text(encoding='utf-8')) if state_path.exists() else []
+          records = [r for r in records if dt.datetime.fromisoformat(r['date']) > now - dt.timedelta(days=7)]
+          def persist():
+              state_path.write_text(json.dumps(records, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+          sample_records = []
           sent = 0
           for item in selected:
-              if radar.duplicate(item, records):
+              if radar.duplicate(item, sample_records if sample else records):
                   continue
-              records.append(radar.remember(item))
+              host = urlsplit(item['url']).hostname.lower()
+              official = host in {'valorantesports.com', 'www.valorantesports.com', 'playvalorant.com', 'www.playvalorant.com', 'riotgames.com', 'www.riotgames.com'}
+              trusted = item['publisher'].casefold() in {'vlr.gg', 'sheep esports', 'valo2asia', 'pley.gg', 'talkesport'}
+              tier = 'Official-domain candidate (not verified)' if official else 'Specialist publisher (not verified)' if trusted else 'Other / unverified publisher'
+              link_kind = 'Google News redirect — locate original article' if host == 'news.google.com' else 'Direct candidate link — verify original' 
               # Preserve the source's wording and uncertainty. Do not infer facts from a headline.
               # Every lead needs review, even when a URL looks official.
               suspect = bool(re.search(r'\breport(?:s|ed|edly)?\b|rumou?r|leak|\balleged\b|\bcould\b|\bmay\b|\bexpected\b|\btrial(?:s|ing)?\b', item['title'], re.I))
               reason = 'Unconfirmed/report language' if suspect else 'Original announcement not independently verified'
-              caption = f"{item['title']}\n\nSource: {item['publisher']}\n{item['url']}"
+              category = radar.category(item)
+              label, tags = {'Roster / organization': ('ROSTER NEWS', '#VCT #VALORANT'), 'Competition / results': ('COMPETITIVE NEWS', '#VCT #VALORANT'), 'Game / cosmetics': ('GAME NEWS', '#VALORANT')}.get(category, ('VALORANT NEWS', '#VALORANT'))
+              if suspect: label = 'UNCONFIRMED REPORT'
+              caption = f"{label}\n\n{item['title']}\n\nSource: {item['publisher']}\n{item['url']}\n{tags}"
               # Conservative check, not a full implementation of X's weighted character rules.
-              length = len(item['title']) + len(item['publisher']) + 34
+              length = len(label) + len(item['title']) + len(item['publisher']) + len(tags) + 40
               if length > 260:
                   reason += '; caption needs shortening'
               radar.webhook({'username': 'Radiant Autopilot', 'embeds': [{
@@ -98,14 +113,33 @@ jobs:
                   'fields': [
                       {'name': 'Feed age', 'value': f"{item['age']:.1f} hours", 'inline': True},
                       {'name': 'Category', 'value': tidy(item.get('category') or 'General news')[:200], 'inline': True},
+                      {'name': 'Source tier', 'value': tier},
+                      {'name': 'Link status', 'value': link_kind},
                       {'name': 'Editorial gate', 'value': reason},
                   ],
                   'footer': {'text': 'PREVIEW ONLY • Nothing sent to Buffer or X'}
               }]})
+              if sample:
+                  sample_records.append(radar.remember(item))
+              else:
+                  records.append(radar.remember(item))
+                  persist()
               sent += 1
               if sent >= 5:
                   break
-          if not sent:
+          if not sent and os.getenv('GITHUB_EVENT_NAME') == 'workflow_dispatch':
               radar.webhook({'username': 'Radiant Autopilot', 'content': 'Preview complete: no eligible recent leads in the Studio feed. Nothing published.'})
           print(f'Preview complete: {sent} preview(s). Older samples: {sample}. No Buffer or X calls.')
           PY
+      - name: Save preview history
+        if: ${{ always() }}
+        run: |
+          if [ -f autopilot-preview-state.json ]; then
+            git config user.name 'radiant-radar[bot]'
+            git config user.email 'radiant-radar@users.noreply.github.com'
+            git add autopilot-preview-state.json
+            if ! git diff --cached --quiet; then
+              git commit -m 'Update Autopilot preview history'
+              git push
+            fi
+          fi
