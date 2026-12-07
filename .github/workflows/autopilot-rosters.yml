@@ -31,9 +31,11 @@ jobs:
           import xml.etree.ElementTree as ET
           from datetime import datetime, timezone
 
-          channels = {
-              "G2 VALORANT": "UCjG6Re8vWGPJ_W0xJ7J72kg"
-          }
+         channels = {
+    "G2 VALORANT": "UCjG6Re8vWGPJ_W0xJ7J72kg",
+    "Sentinels": "UCNcWiCgpHVctNxLr3FD04PA",
+    "FNATIC Valorant": "UCY2Mt2Aa95FP3-F6_9aQm5w"
+}
 
           ns = {
               "a": "http://www.w3.org/2005/Atom",
