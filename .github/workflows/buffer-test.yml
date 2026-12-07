@@ -1,0 +1,90 @@
+name: Buffer API Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-buffer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+
+    steps:
+      - name: Test Buffer connection
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os
+          import json
+          import urllib.request
+          import urllib.error
+
+          key = os.environ.get("BUFFER_API_KEY")
+
+          if not key:
+              raise SystemExit("ERROR: Buffer API key missing.")
+
+          def query_buffer(query):
+              request = urllib.request.Request(
+                  "https://api.buffer.com",
+                  data=json.dumps({"query": query}).encode(),
+                  headers={
+                      "Authorization": f"Bearer {key}",
+                      "Content-Type": "application/json"
+                  },
+                  method="POST"
+              )
+
+              try:
+                  with urllib.request.urlopen(request, timeout=30) as response:
+                      result = json.load(response)
+              except urllib.error.HTTPError as error:
+                  raise SystemExit(f"HTTP error: {error.code}")
+
+              if result.get("errors"):
+                  print(json.dumps(result["errors"], indent=2))
+                  raise SystemExit("Buffer API query failed.")
+
+              return result["data"]
+
+          organizations = query_buffer("""
+          query {
+            account {
+              organizations {
+                id
+                name
+              }
+            }
+          }
+          """)
+
+          orgs = organizations["account"]["organizations"]
+
+          if not orgs:
+              raise SystemExit("No organizations found.")
+
+          for org in orgs:
+              print("Organization:", org["name"])
+
+              org_id = json.dumps(org["id"])
+
+              channels = query_buffer("""
+              query {
+                channels(input: {
+                  organizationId: %s
+                }) {
+                  id
+                  name
+                  displayName
+                  service
+                }
+              }
+              """ % org_id)
+
+              print(json.dumps(channels, indent=2))
+
+          print("Buffer API connection successful.")
+          PY
