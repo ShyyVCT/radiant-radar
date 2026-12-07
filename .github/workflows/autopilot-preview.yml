@@ -1,0 +1,111 @@
+name: Radiant Autopilot Preview
+
+on:
+  workflow_dispatch:
+    inputs:
+      include_older_samples:
+        description: 'Include older stories for testing if no fresh leads exist'
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: radiant-autopilot-preview
+  cancel-in-progress: false
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate Discord previews (no publishing)
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          INCLUDE_OLDER_SAMPLES: ${{ inputs.include_older_samples }}
+        run: |
+          python3 - <<'PY'
+          import datetime as dt
+          import json
+          import os
+          import re
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          import radar
+
+          now = dt.datetime.now(dt.timezone.utc)
+          feed_path = Path('studio-news.json')
+          if not feed_path.is_file():
+              raise SystemExit('Run Studio News Feed first: studio-news.json is missing.')
+          feed = json.loads(feed_path.read_text(encoding='utf-8'))
+          if not isinstance(feed.get('items'), list):
+              raise SystemExit('Unexpected Studio feed format.')
+
+          def tidy(value):
+              return ' '.join(str(value or '').split())
+
+          def candidates(items):
+              result = []
+              for item in items:
+                  if not isinstance(item, dict):
+                      continue
+                  title = tidy(item.get('title'))
+                  publisher = tidy(item.get('publisher'))
+                  url = tidy(item.get('url'))
+                  try:
+                      parsed = urlsplit(url)
+                      date = dt.datetime.fromisoformat(str(item['date']).replace('Z', '+00:00'))
+                      if date.tzinfo is None:
+                          continue
+                      if parsed.scheme != 'https' or not parsed.hostname or parsed.username or parsed.password:
+                          continue
+                  except (KeyError, ValueError, TypeError):
+                      continue
+                  age = (now - date).total_seconds() / 3600
+                  if not title or not publisher or age < 0 or age > 72:
+                      continue
+                  if re.search(r'crosshair codes|redeem codes|best settings|how to download|wordle|\bforum\b', title, re.I):
+                      continue
+                  result.append(dict(item, title=title, publisher=publisher, url=url, age=age))
+              return sorted(result, key=lambda x: (x['age'], -radar.priority(x)))
+
+          all_items = candidates(feed['items'])
+          selected = [x for x in all_items if x['age'] <= 2]
+          sample = False
+          if not selected and os.getenv('INCLUDE_OLDER_SAMPLES', '').lower() == 'true':
+              selected = all_items
+              sample = True
+          records = []
+          sent = 0
+          for item in selected:
+              if radar.duplicate(item, records):
+                  continue
+              records.append(radar.remember(item))
+              # Preserve the source's wording and uncertainty. Do not infer facts from a headline.
+              # Every lead needs review, even when a URL looks official.
+              suspect = bool(re.search(r'\breport(?:s|ed|edly)?\b|rumou?r|leak|\balleged\b|\bcould\b|\bmay\b|\bexpected\b|\btrial(?:s|ing)?\b', item['title'], re.I))
+              reason = 'Unconfirmed/report language' if suspect else 'Original announcement not independently verified'
+              caption = f"{item['title']}\n\nSource: {item['publisher']}\n{item['url']}"
+              # Conservative check, not a full implementation of X's weighted character rules.
+              length = len(item['title']) + len(item['publisher']) + 34
+              if length > 260:
+                  reason += '; caption needs shortening'
+              radar.webhook({'username': 'Radiant Autopilot', 'embeds': [{
+                  'title': ('OLDER TEST SAMPLE' if sample else 'FRESH NEWS PREVIEW') + ' — REVIEW REQUIRED',
+                  'description': caption[:3500], 'color': 0xD4AF37,
+                  'fields': [
+                      {'name': 'Feed age', 'value': f"{item['age']:.1f} hours", 'inline': True},
+                      {'name': 'Category', 'value': tidy(item.get('category') or 'General news')[:200], 'inline': True},
+                      {'name': 'Editorial gate', 'value': reason},
+                  ],
+                  'footer': {'text': 'PREVIEW ONLY • Nothing sent to Buffer or X'}
+              }]})
+              sent += 1
+              if sent >= 5:
+                  break
+          if not sent:
+              radar.webhook({'username': 'Radiant Autopilot', 'content': 'Preview complete: no eligible recent leads in the Studio feed. Nothing published.'})
+          print(f'Preview complete: {sent} preview(s). Older samples: {sample}. No Buffer or X calls.')
+          PY
