@@ -1,0 +1,91 @@
+name: Radiant Autopilot Drafts
+on:
+  workflow_dispatch:
+    inputs:
+      older_test_sample:
+        description: 'Allow ONE older real story as a clearly labeled test draft'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: radiant-radar
+  cancel-in-progress: false
+jobs:
+  drafts:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create review-only Buffer drafts
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          OLDER_TEST_SAMPLE: ${{ inputs.older_test_sample }}
+        run: |
+          python3 - <<'PY'
+          import os, json, datetime as dt, re, subprocess, urllib.request
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          import radar
+
+          now = dt.datetime.now(dt.timezone.utc)
+          sample = os.environ.get('OLDER_TEST_SAMPLE','').lower() == 'true'
+          key = os.environ.get('BUFFER_API_KEY')
+          if not key: raise SystemExit('Missing BUFFER_API_KEY')
+          path = Path('autopilot-draft-state.json')
+          records = json.loads(path.read_text()) if path.exists() else []
+          if not isinstance(records,list): raise SystemExit('Invalid history')
+          # Separate history from Discord previews. Keep uncertain attempts for review.
+          def persist():
+              path.write_text(json.dumps(records,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
+              for cmd in [['git','config','user.name','radiant-radar[bot]'],['git','config','user.email','radiant-radar@users.noreply.github.com'],['git','add',str(path)],['git','commit','-m','Update draft attempt history'],['git','push']]:
+                  subprocess.run(cmd,check=True)
+          def create(text):
+              query = '''mutation { createPost(input: {text: %s, channelId: "6b16ca665ead0a865d45ea0c", schedulingType: automatic, mode: addToQueue, saveToDraft: true}) { ... on PostActionSuccess { post { id status } } ... on MutationError { message } } }''' % json.dumps(text,ensure_ascii=True)
+              req = urllib.request.Request('https://api.buffer.com',data=json.dumps({'query':query}).encode(),headers={'Authorization':'Bearer '+key,'Content-Type':'application/json'},method='POST')
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+              post=(result.get('data',{}).get('createPost') or {}).get('post')
+              if result.get('errors') or not post or str(post.get('status','')).lower()!='draft':
+                  raise RuntimeError('Draft not confirmed; inspect Buffer before retrying')
+              return post['id']
+          feed=json.loads(Path('studio-news.json').read_text(encoding='utf-8'))
+          trusted={'vlr.gg','sheep esports','valo2asia','pley.gg','talkesport','valorant esports','riot games','valorant'}
+          candidates=[]
+          for item in feed['items']:
+              try:
+                  title=' '.join(item['title'].split()); publisher=' '.join(item['publisher'].split()); url=item['url']
+                  parsed=urlsplit(url); date=dt.datetime.fromisoformat(item['date'].replace('Z','+00:00'))
+                  age=(now-date).total_seconds()/3600
+                  if parsed.scheme!='https' or not parsed.hostname or parsed.username or parsed.password: continue
+                  if not 0<=age<=(24 if sample else 2): continue
+                  if publisher.casefold() not in trusted: continue
+                  if re.search(r'\breport(?:s|ed|edly)?\b|rumou?r|leak|alleged|\bcould\b|\bmay\b|expected|trial|crosshair codes|redeem codes|best settings|how to|\bmobile\b|\bforum\b',title,re.I): continue
+                  if not title or radar.duplicate(item,records): continue
+                  candidates.append((age,item,title,publisher))
+              except (KeyError,ValueError,TypeError,AttributeError): continue
+          sent=0
+          for age,item,title,publisher in sorted(candidates,key=lambda x:x[0]):
+              if sent >= (1 if sample else 3): break
+              if sum(r['date'][:10]==now.date().isoformat() for r in records)>=10: break
+              if radar.duplicate(item,records): continue
+              category=radar.category(item)
+              label={'Roster / organization':'ROSTER NEWS','Competition / results':'COMPETITIVE NEWS','Game / cosmetics':'GAME NEWS'}.get(category,'VALORANT NEWS')
+              # Clearly attribute the headline; don't invent details or claim official confirmation.
+              text=f'{label}\n\n{title}\n\nSource: {publisher}\n{item["url"]}\n#VALORANT'
+              if sample: text='TEST ONLY — DO NOT PUBLISH\n\n'+text
+              if len(text.replace(item['url'],'x'*23))>240: continue
+              record=radar.remember(item); record['status']='attempt_reserved'; records.append(record)
+              persist()  # Fail closed if state cannot be saved before external request.
+              try:
+                  create(text)
+              except Exception:
+                  raise SystemExit('Buffer attempt uncertain or failed. Reservation retained; inspect Buffer before retrying.') from None
+              record['status']='draft_created'; persist(); sent+=1
+              radar.webhook({'username':'Radiant Autopilot','content':f'Buffer draft created — REVIEW REQUIRED. {title[:300]}\nSource: {publisher}\nVerify original source before publishing. https://publish.buffer.com/'})
+          print(f'Drafts created: {sent}. No public publishing requested.')
+          if not sent:
+              radar.webhook({'username':'Radiant Autopilot','content':'Draft run complete: no eligible new stories. Nothing published.'})
+          PY
