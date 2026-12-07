@@ -1,0 +1,125 @@
+name: Radiant Autopilot Roster Discovery
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '11,26,41,56 * * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: radiant-roster-discovery
+  cancel-in-progress: false
+
+jobs:
+  discover-rosters:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Discover official announcements
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          python - <<'PY'
+          import os
+          import json
+          import re
+          import urllib.request
+          import xml.etree.ElementTree as ET
+          from datetime import datetime, timezone
+
+          channels = {
+              "G2 VALORANT": "UCjG6Re8vWGPJ_W0xJ7J72kg"
+          }
+
+          ns = {
+              "a": "http://www.w3.org/2005/Atom",
+              "yt": "http://www.youtube.com/xml/schemas/2015"
+          }
+
+          keywords = re.compile(
+              r"roster|signing|signs|welcome|farewell|"
+              r"goodbye|departure|announce|joins|reveal",
+              re.IGNORECASE
+          )
+
+          manual = os.environ["EVENT_NAME"] == "workflow_dispatch"
+          now = datetime.now(timezone.utc)
+          results = []
+
+          for name, channel_id in channels.items():
+              url = (
+                  "https://www.youtube.com/feeds/videos.xml"
+                  "?channel_id=" + channel_id
+              )
+
+              with urllib.request.urlopen(url, timeout=30) as response:
+                  root = ET.fromstring(response.read())
+
+              entries = root.findall("a:entry", ns)
+              print(name, "- videos retrieved:", len(entries))
+
+              for entry in entries:
+                  title = entry.findtext("a:title", "", ns)
+                  published = entry.findtext("a:published", "", ns)
+                  video_id = entry.findtext("yt:videoId", "", ns)
+
+                  if not published or not video_id:
+                      continue
+
+                  date = datetime.fromisoformat(
+                      published.replace("Z", "+00:00")
+                  )
+                  age = (now - date).total_seconds() / 60
+
+                  if not keywords.search(title):
+                      continue
+
+                  if not manual and not 0 <= age < 15:
+                      continue
+
+                  results.append({
+                      "title": title,
+                      "source": name,
+                      "url": "https://www.youtube.com/watch?v=" + video_id
+                  })
+
+          print("Announcement candidates:", len(results))
+
+          if manual and not results:
+              message = "Roster discovery test successful. No matching announcements."
+          elif results:
+              message = "**RADIANT AUTOPILOT — ROSTER DISCOVERY**\n"
+              message += "Review required. Nothing published.\n\n"
+
+              for item in results[:3]:
+                  message += (
+                      item["title"][:200] + "\n"
+                      "Source: " + item["source"] + "\n"
+                      + item["url"] + "\n\n"
+                  )
+          else:
+              print("No fresh announcements.")
+              raise SystemExit(0)
+
+          webhook = os.environ["DISCORD_WEBHOOK_URL"]
+
+          request = urllib.request.Request(
+              webhook,
+              data=json.dumps({
+                  "content": message[:1900],
+                  "allowed_mentions": {"parse": []}
+              }).encode(),
+              headers={
+                  "Content-Type": "application/json",
+                  "User-Agent": "RadiantAutopilot/1.6"
+              },
+              method="POST"
+          )
+
+          with urllib.request.urlopen(request, timeout=30) as response:
+              print("Discord notification delivered:", response.status)
+          PY
