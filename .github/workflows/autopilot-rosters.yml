@@ -16,14 +16,13 @@ jobs:
   discover-rosters:
     runs-on: ubuntu-latest
     timeout-minutes: 5
-
     steps:
       - name: Discover official announcements
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           EVENT_NAME: ${{ github.event_name }}
         run: |
-          python - <<'PY'
+          python3 - <<'PY'
           import os
           import json
           import re
@@ -31,97 +30,72 @@ jobs:
           import xml.etree.ElementTree as ET
           from datetime import datetime, timezone
 
-         channels = {
-    "G2 VALORANT": "UCjG6Re8vWGPJ_W0xJ7J72kg",
-    "Sentinels": "UCNcWiCgpHVctNxLr3FD04PA",
-    "FNATIC Valorant": "UCY2Mt2Aa95FP3-F6_9aQm5w"
-}
-
+          channels = {
+              "G2 VALORANT": "UCjG6Re8vWGPJ_W0xJ7J72kg",
+              "Sentinels": "UCNcWiCgpHVctNxLr3FD04PA",
+              "FNATIC Valorant": "UCY2Mt2Aa95FP3-F6_9aQm5w",
+          }
           ns = {
               "a": "http://www.w3.org/2005/Atom",
-              "yt": "http://www.youtube.com/xml/schemas/2015"
+              "yt": "http://www.youtube.com/xml/schemas/2015",
           }
-
           keywords = re.compile(
-              r"roster|signing|signs|welcome|farewell|"
-              r"goodbye|departure|announce|joins|reveal",
-              re.IGNORECASE
+              r"roster|signing|signs|welcome|farewell|goodbye|departure|announce|joins|reveal",
+              re.IGNORECASE,
           )
-
           manual = os.environ["EVENT_NAME"] == "workflow_dispatch"
           now = datetime.now(timezone.utc)
           results = []
-
+          failures = []
           for name, channel_id in channels.items():
-              url = (
-                  "https://www.youtube.com/feeds/videos.xml"
-                  "?channel_id=" + channel_id
-              )
-
-              with urllib.request.urlopen(url, timeout=30) as response:
-                  root = ET.fromstring(response.read())
-
+              url = "https://www.youtube.com/feeds/videos.xml?channel_id=" + channel_id
+              try:
+                  with urllib.request.urlopen(url, timeout=20) as response:
+                      root = ET.fromstring(response.read())
+              except Exception as exc:
+                  print(name, "feed failed:", type(exc).__name__)
+                  failures.append(name)
+                  continue
+              feed_name = root.findtext("a:author/a:name", "Unknown", ns)
               entries = root.findall("a:entry", ns)
-              print(name, "- videos retrieved:", len(entries))
-
+              print(name, "- actual feed author:", feed_name, "- videos:", len(entries))
               for entry in entries:
                   title = entry.findtext("a:title", "", ns)
                   published = entry.findtext("a:published", "", ns)
                   video_id = entry.findtext("yt:videoId", "", ns)
-
                   if not published or not video_id:
                       continue
-
-                  date = datetime.fromisoformat(
-                      published.replace("Z", "+00:00")
-                  )
-                  age = (now - date).total_seconds() / 60
-
+                  try:
+                      date = datetime.fromisoformat(published.replace("Z", "+00:00"))
+                      age = (now - date).total_seconds() / 60
+                  except (ValueError, TypeError):
+                      continue
                   if not keywords.search(title):
                       continue
-
                   if not manual and not 0 <= age < 15:
                       continue
-
-                  results.append({
-                      "title": title,
-                      "source": name,
-                      "url": "https://www.youtube.com/watch?v=" + video_id
-                  })
-
+                  results.append((date, title, feed_name, video_id))
+          results.sort(reverse=True)
           print("Announcement candidates:", len(results))
-
-          if manual and not results:
-              message = "Roster discovery test successful. No matching announcements."
-          elif results:
-              message = "**RADIANT AUTOPILOT — ROSTER DISCOVERY**\n"
-              message += "Review required. Nothing published.\n\n"
-
-              for item in results[:3]:
-                  message += (
-                      item["title"][:200] + "\n"
-                      "Source: " + item["source"] + "\n"
-                      + item["url"] + "\n\n"
-                  )
-          else:
-              print("No fresh announcements.")
+          if not manual and not results and not failures:
               raise SystemExit(0)
-
-          webhook = os.environ["DISCORD_WEBHOOK_URL"]
-
+          message = "**RADIANT AUTOPILOT — ROSTER DISCOVERY**\nReview required. Nothing published.\n"
+          if manual:
+              message += "Manual test: older announcements may appear.\n"
+          if failures:
+              message += "Feed failures: " + ", ".join(failures) + "\n"
+          if not results:
+              message += "No matching announcements found.\n"
+          for _, title, source, video_id in results[:3]:
+              message += "\n" + title[:200] + "\nSource: " + source[:100] + "\nhttps://www.youtube.com/watch?v=" + video_id + "\n"
           request = urllib.request.Request(
-              webhook,
-              data=json.dumps({
-                  "content": message[:1900],
-                  "allowed_mentions": {"parse": []}
-              }).encode(),
-              headers={
-                  "Content-Type": "application/json",
-                  "User-Agent": "RadiantAutopilot/1.6"
-              },
-              method="POST"
+              os.environ["DISCORD_WEBHOOK_URL"],
+              data=json.dumps({"content": message[:1900], "allowed_mentions": {"parse": []}}).encode(),
+              headers={"Content-Type": "application/json", "User-Agent": "RadiantAutopilot/1.6"},
+              method="POST",
           )
-
           with urllib.request.urlopen(request, timeout=30) as response:
               print("Discord notification delivered:", response.status)
+          if len(failures) == len(channels):
+              raise SystemExit("All feeds failed.")
           PY
