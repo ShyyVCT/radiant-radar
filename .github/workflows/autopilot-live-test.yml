@@ -1,0 +1,76 @@
+name: Radiant Autopilot Live Test
+on:
+  workflow_dispatch:
+    inputs:
+      confirmation:
+        description: 'Type PUBLISH ONE POST to authorize the public test'
+        required: true
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: radiant-autopilot-live-test
+  cancel-in-progress: false
+jobs:
+  live-test:
+    if: github.ref == 'refs/heads/main' && inputs.confirmation == 'PUBLISH ONE POST'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reserve one-time public test
+        run: |
+          git pull --ff-only origin main
+          if test -e autopilot-live-test.lock; then
+            echo 'Test already attempted. Check Buffer and X; do not retry automatically.'
+            exit 1
+          fi
+          printf 'One-time public test reserved by run %s\n' "$GITHUB_RUN_ID" > autopilot-live-test.lock
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add autopilot-live-test.lock
+          git commit -m 'Reserve one-time Autopilot publishing test'
+          git push origin HEAD:main
+      - name: Submit one public post via Buffer
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request
+          key = os.environ.get('BUFFER_API_KEY')
+          if not key:
+              raise SystemExit('Missing Buffer API key.')
+          channel = '6b16ca665ead0a865d45ea0c'
+          text = ("We're working behind the scenes to bring you faster VALORANT news coverage from across the globe. 🌎\n\n"
+                  "Our automated news publishing system is now being tested, helping us stay on top of the stories that matter.\n\n"
+                  "Every Region. Every Story.")
+          assert len(text) <= 280
+          query = '''mutation {
+            createPost(input: {
+              channelId: %s
+              text: %s
+              schedulingType: automatic
+              mode: shareNow
+              saveToDraft: false
+            }) {
+              ... on PostActionSuccess { post { id status } }
+              ... on MutationError { message }
+            }
+          }''' % (json.dumps(channel), json.dumps(text, ensure_ascii=False))
+          req = urllib.request.Request('https://api.buffer.com',
+              data=json.dumps({'query': query}).encode('utf-8'),
+              headers={'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json'}, method='POST')
+          try:
+              with urllib.request.urlopen(req, timeout=30) as response:
+                  result = json.load(response)
+          except Exception as exc:
+              raise SystemExit('Request failed or outcome uncertain: ' + type(exc).__name__ + '. Check Buffer and X before any retry.')
+          if result.get('errors'):
+              raise SystemExit('GraphQL error. Inspect Buffer and X before any retry.')
+          action = (result.get('data') or {}).get('createPost') or {}
+          post = action.get('post')
+          if not post:
+              raise SystemExit('Buffer did not return a post. Check dashboard before any retry.')
+          print('Buffer accepted request. Post ID:', post.get('id'), 'Status:', post.get('status'))
+          print('Verify actual publication in Buffer Sent and on X. Do not rerun.')
+          PY
