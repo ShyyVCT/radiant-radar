@@ -1,0 +1,1723 @@
+{
+  "version": 1,
+  "teams": [
+    {
+      "name": "100 Thieves",
+      "tag": "100T",
+      "region": "VCT AMERICAS",
+      "url": "https://static.lolesports.com/teams/1644966311613_100TVAL.png",
+      "aliases": []
+    },
+    {
+      "name": "G2 Esports",
+      "tag": "G2",
+      "region": "VCT AMERICAS",
+      "url": "https://static.lolesports.com/teams/1675329807714_G2-Esports-Logo1.png",
+      "aliases": [
+        "G2 VALORANT",
+        "G2"
+      ]
+    },
+    {
+      "name": "KRÜ Visa",
+      "tag": "KRU",
+      "region": "VCT AMERICAS",
+      "url": "https://static.lolesports.com/teams/1630017626481_kru.png",
+      "aliases": []
+    },
+    {
+      "name": "Leviatán Esports",
+      "tag": "LEV",
+      "region": "VCT AMERICAS",
+      "url": "https://static.lolesports.com/teams/1644148043034_Leviatncolor.png",
+      "aliases": [
+        "LEVIATAN"
+      ]
+    },
+    {
+      "name": "LOUD",
+      "tag": "LOUD",
+      "region": "VCT AMERICAS",
+      "url": "https://static.lolesports.com/teams/1644060140569_LOUDGreen.png",
+      "aliases": []
+    },
+    {
+      "name": "MIBR",
+      "tag": "MIBR",
+      "region": "VCT AMERICAS",
+      "url": "https://static.lolesports.com/teams/1648844013086_mibr_white-logo.png",
+      "aliases": []
+    },
+    {
+      "name": "NRG",
+      "tag": "NRG",
+      "region": "VCT AMERICAS",
+      "url": "https://static.lolesports.com/teams/1731490666442_NRGWHT.png",
+      "aliases": []
+    },
+    {
+      "name": "Sentinels",
+      "tag": "SEN",
+      "region": "VCT AMERICAS",
+      "url": "https://static.lolesports.com/teams/1739254422982_sent.png",
+      "aliases": []
+    },
+    {
+      "name": "BBL Esports",
+      "tag": "BBL",
+      "region": "VCT EMEA",
+      "url": "https://static.lolesports.com/teams/1674060310685_BBL-GOLD-EMBLEM1.png",
+      "aliases": []
+    },
+    {
+      "name": "FNATIC",
+      "tag": "FNC",
+      "region": "VCT EMEA",
+      "url": "https://static.lolesports.com/teams/1644542427486_download37.png",
+      "aliases": [
+        "FNATIC Valorant"
+      ]
+    },
+    {
+      "name": "FUT Esports",
+      "tag": "FUT",
+      "region": "VCT EMEA",
+      "url": "https://static.lolesports.com/teams/1644342678681_FUT_VRL_DARK.png",
+      "aliases": []
+    },
+    {
+      "name": "Gentle Mates",
+      "tag": "M8",
+      "region": "VCT EMEA",
+      "url": "https://static.lolesports.com/teams/1772419824776_M8-Logo.png",
+      "aliases": []
+    },
+    {
+      "name": "Karmine Corp",
+      "tag": "KC",
+      "region": "VCT EMEA",
+      "url": "https://static.lolesports.com/teams/1651626649157_download1.png",
+      "aliases": []
+    },
+    {
+      "name": "Team Heretics",
+      "tag": "TH",
+      "region": "VCT EMEA",
+      "url": "https://static.lolesports.com/teams/1674060672534_600px-Team_Heretics_2022_allmode1.png",
+      "aliases": []
+    },
+    {
+      "name": "Team Liquid",
+      "tag": "TL",
+      "region": "VCT EMEA",
+      "url": "https://static.lolesports.com/teams/1637252586938_teamliquid.png",
+      "aliases": [
+        "Team Liquid VALORANT"
+      ]
+    },
+    {
+      "name": "Team Vitality",
+      "tag": "VIT",
+      "region": "VCT EMEA",
+      "url": "https://static.lolesports.com/teams/1722030793680_VITALITY_YELLOW.png",
+      "aliases": []
+    },
+    {
+      "name": "Crazy Raccoon",
+      "tag": "CR",
+      "region": "VCT PACIFIC",
+      "url": "https://static.lolesports.com/teams/1645525404042_CrazyRaccoon.png",
+      "aliases": []
+    },
+    {
+      "name": "FULL SENSE",
+      "tag": "FS",
+      "region": "VCT PACIFIC",
+      "url": "https://static.lolesports.com/teams/1705915075330_FULLSENSE.png",
+      "aliases": []
+    },
+    {
+      "name": "GAM Esports",
+      "tag": "GAM",
+      "region": "VCT PACIFIC",
+      "url": "https://static.lolesports.com/teams/1791941060590_GAM-color.png",
+      "aliases": []
+    },
+    {
+      "name": "Gen.G",
+      "tag": "GEN",
+      "region": "VCT PACIFIC",
+      "url": "https://static.lolesports.com/teams/1775114509356_GENGLOGO_GOLD.png",
+      "aliases": []
+    },
+    {
+      "name": "Paper Rex",
+      "tag": "PRX",
+      "region": "VCT PACIFIC",
+      "url": "https://static.lolesports.com/teams/1630018120582_paper-rex-2021.png",
+      "aliases": []
+    },
+    {
+      "name": "Rex Regum Qeon",
+      "tag": "RRQ",
+      "region": "VCT PACIFIC",
+      "url": "https://static.lolesports.com/teams/1707306458590_LOGO_RRQ_orange.png",
+      "aliases": []
+    },
+    {
+      "name": "T1",
+      "tag": "T1",
+      "region": "VCT PACIFIC",
+      "url": "https://static.lolesports.com/teams/1677137430839_T1_infoboximage1.png",
+      "aliases": []
+    },
+    {
+      "name": "ZETA DIVISION",
+      "tag": "ZETA",
+      "region": "VCT PACIFIC",
+      "url": "https://static.lolesports.com/teams/1630017899610_zeta.png",
+      "aliases": []
+    },
+    {
+      "name": "ALL GAMERS",
+      "tag": "AG",
+      "region": "VCT CHINA",
+      "url": "https://static.lolesports.com/teams/1707126806655_AG.png",
+      "aliases": []
+    },
+    {
+      "name": "Bilibili Gaming",
+      "tag": "BLG",
+      "region": "VCT CHINA",
+      "url": "https://static.lolesports.com/teams/1707126028220_BLG.png",
+      "aliases": []
+    },
+    {
+      "name": "EDWARD Gaming",
+      "tag": "EDG",
+      "region": "VCT CHINA",
+      "url": "https://static.lolesports.com/teams/1735920597800_edg1.png",
+      "aliases": []
+    },
+    {
+      "name": "JD GAMING",
+      "tag": "JDG",
+      "region": "VCT CHINA",
+      "url": "https://static.lolesports.com/teams/1707126862498_JDG.png",
+      "aliases": [
+        "JDG ESPORTS"
+      ]
+    },
+    {
+      "name": "Trace Esports",
+      "tag": "TE",
+      "region": "VCT CHINA",
+      "url": "https://static.lolesports.com/teams/1736345448590_TE.png",
+      "aliases": []
+    },
+    {
+      "name": "TYLOO GAMING",
+      "tag": "TYL",
+      "region": "VCT CHINA",
+      "url": "https://static.lolesports.com/teams/1776403069581_TYLLOGO.png",
+      "aliases": []
+    },
+    {
+      "name": "Weibo Gaming",
+      "tag": "WBG",
+      "region": "VCT CHINA",
+      "url": "https://static.lolesports.com/teams/1791941166933_weibo-light.png",
+      "aliases": []
+    },
+    {
+      "name": "Xi Lai Gaming",
+      "tag": "XLG",
+      "region": "VCT CHINA",
+      "url": "https://static.lolesports.com/teams/1735920774181_XLGA.PNG",
+      "aliases": []
+    }
+  ],
+  "players": [
+    {
+      "name": "Boaster",
+      "team": "FNATIC",
+      "region": "VCT EMEA",
+      "role": "IGL",
+      "rosterObserved": "",
+      "photos": []
+    },
+    {
+      "name": "Timotino",
+      "team": "100 THIEVES",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "Vora",
+      "team": "100 THIEVES",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "bang",
+      "team": "100 THIEVES",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "Cryo",
+      "team": "100 THIEVES",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "Asuna",
+      "team": "100 THIEVES",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "Nbs",
+      "team": "100 THIEVES",
+      "region": "VCT AMERICAS",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "trent",
+      "team": "G2",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "leaf",
+      "team": "G2",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "Hyunmin",
+      "team": "G2",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "kiNgg",
+      "team": "G2",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "Sato",
+      "team": "G2",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "JoshRT",
+      "team": "G2",
+      "region": "VCT AMERICAS",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "Less",
+      "team": "KRÜ VISA",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "ZONYK",
+      "team": "KRÜ VISA",
+      "region": "VCT AMERICAS",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "spikeziN",
+      "team": "LEVIATAN",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "blowz",
+      "team": "LEVIATAN",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "Neon",
+      "team": "LEVIATAN",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "Erde",
+      "team": "LEVIATAN",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "luk xo",
+      "team": "LEVIATAN",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "Onur",
+      "team": "LEVIATAN",
+      "region": "VCT AMERICAS",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "DaviH",
+      "team": "LOUD",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "Mazino",
+      "team": "MIBR",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "Verno",
+      "team": "MIBR",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "fRoD",
+      "team": "MIBR",
+      "region": "VCT AMERICAS",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "mada",
+      "team": "NRG",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "Ethan",
+      "team": "NRG",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "eeiu",
+      "team": "NRG",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "Bonkar",
+      "team": "NRG",
+      "region": "VCT AMERICAS",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "johnqt",
+      "team": "SENTINELS",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "OXY",
+      "team": "SENTINELS",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "brawk",
+      "team": "SENTINELS",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "canezerra",
+      "team": "SENTINELS",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "Zellsis",
+      "team": "SENTINELS",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "keiko",
+      "team": "SENTINELS",
+      "region": "VCT AMERICAS",
+      "role": "PLAYER",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "Ewok",
+      "team": "SENTINELS",
+      "region": "VCT AMERICAS",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-12-02",
+      "photos": []
+    },
+    {
+      "name": "K1ra",
+      "team": "ALL GAMERS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Shr1mp",
+      "team": "ALL GAMERS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "iamgrq",
+      "team": "ALL GAMERS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "f4ngeer",
+      "team": "ALL GAMERS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Bai",
+      "team": "ALL GAMERS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "ED101",
+      "team": "ALL GAMERS",
+      "region": "VCT CHINA",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Knight",
+      "team": "BILIBILI GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "whzy",
+      "team": "BILIBILI GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "nephh",
+      "team": "BILIBILI GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "rushia",
+      "team": "BILIBILI GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "bud",
+      "team": "BILIBILI GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "yilai",
+      "team": "BILIBILI GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "FT",
+      "team": "BILIBILI GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Jexen",
+      "team": "BILIBILI GAMING",
+      "region": "VCT CHINA",
+      "role": "ASSISTANT COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Anaks",
+      "team": "BILIBILI GAMING",
+      "region": "VCT CHINA",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Nicc",
+      "team": "DRAGON RANGER GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "SpiritZ1",
+      "team": "DRAGON RANGER GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "vo0kashu",
+      "team": "DRAGON RANGER GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Flex1n",
+      "team": "DRAGON RANGER GAMING",
+      "region": "VCT CHINA",
+      "role": "RESERVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Life",
+      "team": "DRAGON RANGER GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Verse",
+      "team": "DRAGON RANGER GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "T1an",
+      "team": "DRAGON RANGER GAMING",
+      "region": "VCT CHINA",
+      "role": "RESERVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "NaThanD",
+      "team": "DRAGON RANGER GAMING",
+      "region": "VCT CHINA",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "lt",
+      "team": "DRAGON RANGER GAMING",
+      "region": "VCT CHINA",
+      "role": "ASSISTANT COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "CHICHOO",
+      "team": "EDWARD GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "nobody",
+      "team": "EDWARD GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Smoggy",
+      "team": "EDWARD GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Zmjjkk",
+      "team": "EDWARD GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Jieni7",
+      "team": "EDWARD GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "stew",
+      "team": "EDWARD GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Autumn",
+      "team": "EDWARD GAMING",
+      "region": "VCT CHINA",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "indigo",
+      "team": "EDWARD GAMING",
+      "region": "VCT CHINA",
+      "role": "ASSISTANT COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "signed",
+      "team": "EDWARD GAMING",
+      "region": "VCT CHINA",
+      "role": "ASSISTANT COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "AAAAY",
+      "team": "FUNPLUS PHOENIX",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Setrod",
+      "team": "FUNPLUS PHOENIX",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "KovaQ",
+      "team": "FUNPLUS PHOENIX",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Xlele",
+      "team": "FUNPLUS PHOENIX",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "coconut",
+      "team": "FUNPLUS PHOENIX",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "LEGIJA",
+      "team": "FUNPLUS PHOENIX",
+      "region": "VCT CHINA",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "jkuro",
+      "team": "JDG ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "zhe",
+      "team": "JDG ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Yuicaw",
+      "team": "JDG ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "BerLIN",
+      "team": "JDG ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "crownfisher",
+      "team": "JDG ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "bail",
+      "team": "JDG ESPORTS",
+      "region": "VCT CHINA",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "desire",
+      "team": "JDG ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ASSISTANT COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "zard",
+      "team": "JDG ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ASSISTANT COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "GuanG",
+      "team": "NOVA ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Ezeir",
+      "team": "NOVA ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Green",
+      "team": "NOVA ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "qiutiaN",
+      "team": "NOVA ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "swagzor",
+      "team": "NOVA ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "cb",
+      "team": "NOVA ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "24K",
+      "team": "NOVA ESPORTS",
+      "region": "VCT CHINA",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Haodong",
+      "team": "TITAN ESPORTS CLUB",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Dynamite",
+      "team": "TITAN ESPORTS CLUB",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Coco",
+      "team": "TITAN ESPORTS CLUB",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "lucas",
+      "team": "TITAN ESPORTS CLUB",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Spitfires",
+      "team": "TITAN ESPORTS CLUB",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "ra1ny",
+      "team": "TITAN ESPORTS CLUB",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "3water",
+      "team": "TITAN ESPORTS CLUB",
+      "region": "VCT CHINA",
+      "role": "ASSISTANT COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "AfteR",
+      "team": "TITAN ESPORTS CLUB",
+      "region": "VCT CHINA",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Muggle",
+      "team": "TITAN ESPORTS CLUB",
+      "region": "VCT CHINA",
+      "role": "ASSISTANT COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "FengF",
+      "team": "TRACE ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "LuoK1ng",
+      "team": "TRACE ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Kai",
+      "team": "TRACE ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "DeLb",
+      "team": "TRACE ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Abo",
+      "team": "TRACE ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "FKEY",
+      "team": "TRACE ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Toosy",
+      "team": "TRACE ESPORTS",
+      "region": "VCT CHINA",
+      "role": "RESERVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "destroyeR",
+      "team": "TRACE ESPORTS",
+      "region": "VCT CHINA",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "YIYEE",
+      "team": "TRACE ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ASSISTANT COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Viva",
+      "team": "TRACE ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ASSISTANT COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "slowly",
+      "team": "TYLOO GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Scales",
+      "team": "TYLOO GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Splash",
+      "team": "TYLOO GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "SiuFatBB",
+      "team": "TYLOO GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Erv",
+      "team": "TYLOO GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "xihe",
+      "team": "TYLOO GAMING",
+      "region": "VCT CHINA",
+      "role": "RESERVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Billyo",
+      "team": "TYLOO GAMING",
+      "region": "VCT CHINA",
+      "role": "ASSISTANT COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "hypnotizing",
+      "team": "TYLOO GAMING",
+      "region": "VCT CHINA",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Spring",
+      "team": "WOLVES ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "yosemite",
+      "team": "WOLVES ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "nothing",
+      "team": "WOLVES ESPORTS",
+      "region": "VCT CHINA",
+      "role": "RESERVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "glacier",
+      "team": "WOLVES ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "aluba",
+      "team": "WOLVES ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Deryeon",
+      "team": "WOLVES ESPORTS",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "alexRr",
+      "team": "WOLVES ESPORTS",
+      "region": "VCT CHINA",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Rarga",
+      "team": "XI LAI GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "happywei",
+      "team": "XI LAI GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "NoMan",
+      "team": "XI LAI GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Lysoar",
+      "team": "XI LAI GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "WsLeo",
+      "team": "XI LAI GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Sharks",
+      "team": "XI LAI GAMING",
+      "region": "VCT CHINA",
+      "role": "ACTIVE PLAYER",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "hvoya",
+      "team": "XI LAI GAMING",
+      "region": "VCT CHINA",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Steady",
+      "team": "XI LAI GAMING",
+      "region": "VCT CHINA",
+      "role": "ASSISTANT COACH",
+      "rosterObserved": "2026-07-02",
+      "photos": []
+    },
+    {
+      "name": "Rosé",
+      "team": "BBL ESPORTS",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "Crewen",
+      "team": "BBL ESPORTS",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "lovers rock",
+      "team": "BBL ESPORTS",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "Lar0k",
+      "team": "BBL ESPORTS",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "Loita",
+      "team": "BBL ESPORTS",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "KEY",
+      "team": "BBL ESPORTS",
+      "region": "VCT EMEA",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "Cloud",
+      "team": "FNATIC",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "Kaajak",
+      "team": "FNATIC",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "SUYGETSU",
+      "team": "KARMINE CORP",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "avez",
+      "team": "KARMINE CORP",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "Sheydos",
+      "team": "KARMINE CORP",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "LewN",
+      "team": "KARMINE CORP",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "dos9",
+      "team": "KARMINE CORP",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "N4RRATE",
+      "team": "KARMINE CORP",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "ZE1SH",
+      "team": "KARMINE CORP",
+      "region": "VCT EMEA",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "Weber",
+      "team": "TEAM HERETICS",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "RieNs",
+      "team": "TEAM HERETICS",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "benjyfishy",
+      "team": "TEAM HERETICS",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "neilzinho",
+      "team": "TEAM HERETICS",
+      "region": "VCT EMEA",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "nAts",
+      "team": "TEAM LIQUID",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "kamo",
+      "team": "TEAM LIQUID",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "purp0",
+      "team": "TEAM LIQUID",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "Kicks",
+      "team": "TEAM LIQUID",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "GSR",
+      "team": "TEAM LIQUID",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "LohaN",
+      "team": "TEAM LIQUID",
+      "region": "VCT EMEA",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "Jamppi",
+      "team": "TEAM VITALITY",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "PROFEK",
+      "team": "TEAM VITALITY",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "Chronicle",
+      "team": "TEAM VITALITY",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "Sayonara",
+      "team": "TEAM VITALITY",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "Jawgemo",
+      "team": "TEAM VITALITY",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "PAL",
+      "team": "TEAM VITALITY",
+      "region": "VCT EMEA",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "Magnum",
+      "team": "Gentle Mates",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "Ruxic",
+      "team": "Gentle Mates",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "kozzy",
+      "team": "Gentle Mates",
+      "region": "VCT EMEA",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "kaplan",
+      "team": "Gentle Mates",
+      "region": "VCT EMEA",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-11-30",
+      "photos": []
+    },
+    {
+      "name": "Karon",
+      "team": "GEN.G",
+      "region": "VCT PACIFIC",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-16",
+      "photos": []
+    },
+    {
+      "name": "t3xture",
+      "team": "GEN.G",
+      "region": "VCT PACIFIC",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-16",
+      "photos": []
+    },
+    {
+      "name": "Raxcal",
+      "team": "GEN.G",
+      "region": "VCT PACIFIC",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-16",
+      "photos": []
+    },
+    {
+      "name": "solo",
+      "team": "GEN.G",
+      "region": "VCT PACIFIC",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-11-16",
+      "photos": []
+    },
+    {
+      "name": "f0rsakeN",
+      "team": "PAPER REX",
+      "region": "VCT PACIFIC",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-16",
+      "photos": []
+    },
+    {
+      "name": "Invy",
+      "team": "PAPER REX",
+      "region": "VCT PACIFIC",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-16",
+      "photos": []
+    },
+    {
+      "name": "something",
+      "team": "PAPER REX",
+      "region": "VCT PACIFIC",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-16",
+      "photos": []
+    },
+    {
+      "name": "alecks",
+      "team": "PAPER REX",
+      "region": "VCT PACIFIC",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-11-16",
+      "photos": []
+    },
+    {
+      "name": "Crazyguy",
+      "team": "REX REGUM QEON",
+      "region": "VCT PACIFIC",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-16",
+      "photos": []
+    },
+    {
+      "name": "Jemkin",
+      "team": "REX REGUM QEON",
+      "region": "VCT PACIFIC",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-16",
+      "photos": []
+    },
+    {
+      "name": "xffero",
+      "team": "REX REGUM QEON",
+      "region": "VCT PACIFIC",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-16",
+      "photos": []
+    },
+    {
+      "name": "Buzz",
+      "team": "T1",
+      "region": "VCT PACIFIC",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-16",
+      "photos": []
+    },
+    {
+      "name": "iZu",
+      "team": "T1",
+      "region": "VCT PACIFIC",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-16",
+      "photos": []
+    },
+    {
+      "name": "stax",
+      "team": "T1",
+      "region": "VCT PACIFIC",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-16",
+      "photos": []
+    },
+    {
+      "name": "Absol",
+      "team": "ZETA DIVISION",
+      "region": "VCT PACIFIC",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-16",
+      "photos": []
+    },
+    {
+      "name": "eKo",
+      "team": "ZETA DIVISION",
+      "region": "VCT PACIFIC",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-16",
+      "photos": []
+    },
+    {
+      "name": "SyouTa",
+      "team": "ZETA DIVISION",
+      "region": "VCT PACIFIC",
+      "role": "PLAYER",
+      "rosterObserved": "2026-11-16",
+      "photos": []
+    },
+    {
+      "name": "Ryota",
+      "team": "ZETA DIVISION",
+      "region": "VCT PACIFIC",
+      "role": "HEAD COACH",
+      "rosterObserved": "2026-11-16",
+      "photos": []
+    }
+  ],
+  "policy": "Historical player affiliations are lookup hints, not confirmation of a new roster. No portrait approved for reuse in this export."
+}
