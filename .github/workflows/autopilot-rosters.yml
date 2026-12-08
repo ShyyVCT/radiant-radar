@@ -1,101 +1,126 @@
 name: Radiant Autopilot Roster Discovery
-
 on:
   workflow_dispatch:
+    inputs:
+      test_draft:
+        description: 'Create one clearly marked test draft from an older candidate'
+        type: boolean
+        default: false
   schedule:
     - cron: '11,26,41,56 * * * *'
-
 permissions:
-  contents: read
-
+  contents: write
 concurrency:
-  group: radiant-roster-discovery
+  group: radiant-radar
   cancel-in-progress: false
-
 jobs:
   discover-rosters:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
-      - name: Discover official announcements
+      - uses: actions/checkout@v4
+      - name: Discover announcements and create review-only drafts
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           EVENT_NAME: ${{ github.event_name }}
+          TEST_DRAFT: ${{ inputs.test_draft }}
         run: |
           python3 - <<'PY'
-          import os
-          import json
-          import re
-          import urllib.request
+          import os, json, re, subprocess, urllib.request
           import xml.etree.ElementTree as ET
           from datetime import datetime, timezone
+          from pathlib import Path
 
+          # Last three entries are newly added; their live feeds need verification.
           channels = {
-              "G2 VALORANT": "UCjG6Re8vWGPJ_W0xJ7J72kg",
-              "Sentinels": "UCNcWiCgpHVctNxLr3FD04PA",
-              "FNATIC Valorant": "UCY2Mt2Aa95FP3-F6_9aQm5w",
+              'G2 VALORANT': ('UCjG6Re8vWGPJ_W0xJ7J72kg', 'Americas', True),
+              'Sentinels': ('UCNcWiCgpHVctNxLr3FD04PA', 'Americas', False),
+              'FNATIC Valorant': ('UCY2Mt2Aa95FP3-F6_9aQm5w', 'EMEA', True),
+              'Team Liquid VALORANT': ('UCE5oMiJ540R4BwnlEKf93SQ', 'EMEA', True),
+              'Paper Rex': ('UCwlKnVP2b9m2riIqBFrAUfw', 'Pacific', False),
+              'EDWARD Gaming': ('UCk3CnidZdYE_b67RL2Uq1cA', 'China', False),
           }
-          ns = {
-              "a": "http://www.w3.org/2005/Atom",
-              "yt": "http://www.youtube.com/xml/schemas/2015",
-          }
-          keywords = re.compile(
-              r"roster|signing|signs|welcome|farewell|goodbye|departure|announce|joins|reveal",
-              re.IGNORECASE,
-          )
-          manual = os.environ["EVENT_NAME"] == "workflow_dispatch"
-          now = datetime.now(timezone.utc)
-          results = []
-          failures = []
-          for name, channel_id in channels.items():
-              url = "https://www.youtube.com/feeds/videos.xml?channel_id=" + channel_id
+          ns = {'a':'http://www.w3.org/2005/Atom','yt':'http://www.youtube.com/xml/schemas/2015','m':'http://search.yahoo.com/mrss/'}
+          positive = re.compile(r'\broster\b|\bsign(?:s|ing|ed)\b|\bwelcome\b|\bfarewell\b|\bgoodbye\b|\bdeparture\b|\bjoins\b|阵容|加盟|离队|官宣', re.I)
+          negative = re.compile(r'highlights?|voice comms|watch party|montage|vlog|crosshair|guide|reaction|prank|rumou?r|leak|reportedly|league of legends|\blol\b|fortnite|counter.strike|\bcs2\b|call of duty', re.I)
+          valorant = re.compile(r'valorant|无畏契约|\bvct\b',re.I)
+          def eligible(title, description, dedicated):
+              return bool(positive.search(title) and not negative.search(title) and (dedicated or valorant.search(title+' '+description)))
+
+          def post_json(url, data, headers=None):
+              req=urllib.request.Request(url,data=json.dumps(data).encode(),headers={'Content-Type':'application/json', **(headers or {})},method='POST')
+              with urllib.request.urlopen(req,timeout=25) as response:
+                  return response.read()
+
+          def notify(message):
+              post_json(os.environ['DISCORD_WEBHOOK_URL'], {'username':'Radiant Autopilot','content':message[:1900],'allowed_mentions':{'parse':[]}})
+
+          def draft(text):
+              query='''mutation { createPost(input: {text: %s, channelId: "6b16ca665ead0a865d45ea0c", schedulingType: automatic, mode: addToQueue, saveToDraft: true}) { ... on PostActionSuccess { post { id status } } ... on MutationError { message } } }''' % json.dumps(text,ensure_ascii=True)
+              result=json.loads(post_json('https://api.buffer.com',{'query':query},{'Authorization':'Bearer '+os.environ['BUFFER_API_KEY']}))
+              post=(result.get('data',{}).get('createPost') or {}).get('post')
+              if result.get('errors') or not post or str(post.get('status','')).lower()!='draft':
+                  raise RuntimeError('Draft status not confirmed')
+
+          now=datetime.now(timezone.utc)
+          manual=os.environ['EVENT_NAME']=='workflow_dispatch'
+          test=manual and os.environ.get('TEST_DRAFT','').lower()=='true'
+          path=Path('autopilot-roster-state.json')
+          records=json.loads(path.read_text()) if path.exists() else {}
+          if not isinstance(records,dict): raise SystemExit('Invalid roster history')
+          def persist():
+              path.write_text(json.dumps(records,indent=2)+'\n')
+              for cmd in [['git','config','user.name','radiant-radar[bot]'],['git','config','user.email','radiant-radar@users.noreply.github.com'],['git','add',str(path)],['git','commit','-m','Update roster draft history'],['git','push']]:
+                  subprocess.run(cmd,check=True)
+
+          candidates=[]; failures=[]
+          for name,(cid,region,dedicated) in channels.items():
               try:
-                  with urllib.request.urlopen(url, timeout=20) as response:
-                      root = ET.fromstring(response.read())
+                  with urllib.request.urlopen('https://www.youtube.com/feeds/videos.xml?channel_id='+cid,timeout=20) as response:
+                      root=ET.fromstring(response.read())
+                  if root.findtext('yt:channelId','',ns)!=cid: raise ValueError('Channel ID mismatch')
+                  author=root.findtext('a:author/a:name','Unknown',ns)
+                  entries=root.findall('a:entry',ns)
+                  print(name,'actual feed author:',author,'videos:',len(entries))
+                  for entry in entries:
+                      title=' '.join(entry.findtext('a:title','',ns).split())
+                      description=entry.findtext('m:group/m:description','',ns)
+                      vid=entry.findtext('yt:videoId','',ns)
+                      try: age=(now-datetime.fromisoformat(entry.findtext('a:published','',ns).replace('Z','+00:00'))).total_seconds()/3600
+                      except (ValueError,TypeError): continue
+                      if not re.fullmatch(r'[A-Za-z0-9_-]{11}',vid) or not eligible(title,description,dedicated): continue
+                      if age<0 or (not manual and age>2): continue
+                      candidates.append((age,vid,title,name,region))
               except Exception as exc:
-                  print(name, "feed failed:", type(exc).__name__)
-                  failures.append(name)
-                  continue
-              feed_name = root.findtext("a:author/a:name", "Unknown", ns)
-              entries = root.findall("a:entry", ns)
-              print(name, "- actual feed author:", feed_name, "- videos:", len(entries))
-              for entry in entries:
-                  title = entry.findtext("a:title", "", ns)
-                  published = entry.findtext("a:published", "", ns)
-                  video_id = entry.findtext("yt:videoId", "", ns)
-                  if not published or not video_id:
-                      continue
-                  try:
-                      date = datetime.fromisoformat(published.replace("Z", "+00:00"))
-                      age = (now - date).total_seconds() / 60
-                  except (ValueError, TypeError):
-                      continue
-                  if not keywords.search(title):
-                      continue
-                  if not manual and not 0 <= age < 15:
-                      continue
-                  results.append((date, title, feed_name, video_id))
-          results.sort(reverse=True)
-          print("Announcement candidates:", len(results))
-          if not manual and not results and not failures:
-              raise SystemExit(0)
-          message = "**RADIANT AUTOPILOT — ROSTER DISCOVERY**\nReview required. Nothing published.\n"
-          if manual:
-              message += "Manual test: older announcements may appear.\n"
-          if failures:
-              message += "Feed failures: " + ", ".join(failures) + "\n"
-          if not results:
-              message += "No matching announcements found.\n"
-          for _, title, source, video_id in results[:3]:
-              message += "\n" + title[:200] + "\nSource: " + source[:100] + "\nhttps://www.youtube.com/watch?v=" + video_id + "\n"
-          request = urllib.request.Request(
-              os.environ["DISCORD_WEBHOOK_URL"],
-              data=json.dumps({"content": message[:1900], "allowed_mentions": {"parse": []}}).encode(),
-              headers={"Content-Type": "application/json", "User-Agent": "RadiantAutopilot/1.6"},
-              method="POST",
-          )
-          with urllib.request.urlopen(request, timeout=30) as response:
-              print("Discord notification delivered:", response.status)
-          if len(failures) == len(channels):
-              raise SystemExit("All feeds failed.")
+                  print(name,'feed failed:',type(exc).__name__); failures.append(name)
+          candidates.sort()
+          print('Matching candidates:',len(candidates))
+          if manual and not test:
+              notify('Roster preview only — no Buffer calls.\n'+ '\n'.join(f'{name}: {title[:160]}\nhttps://www.youtube.com/watch?v={vid}' for age,vid,title,name,region in candidates[:5]) + ('\nFeed failures: '+', '.join(failures) if failures else ''))
+          else:
+              sent=0
+              for age,vid,title,name,region in candidates:
+                  record_key=('test:' if test else 'live:')+vid
+                  if record_key in records: continue
+                  if test and any(k.startswith('test:') for k in records): break
+                  if not test and sum(k.startswith('live:') and r['date'][:10]==now.date().isoformat() for k,r in records.items())>=3: break
+                  if sent>= (1 if test else 2): break
+                  url='https://www.youtube.com/watch?v='+vid
+                  # Treat titles as leads, not verified roster details.
+                  text=f'ROSTER WATCH — {region}\n\n{name}: {title[:100]}\n\nSource: official channel video\n{url}\n#VALORANT'
+                  if test: text='TEST ONLY — DO NOT PUBLISH\n\n'+text
+                  records[record_key]={'date':now.isoformat(),'status':'reserved'}
+                  persist()
+                  try: draft(text)
+                  except Exception:
+                      notify('Roster draft attempt failed or uncertain. Reservation retained. Inspect Buffer before retrying.')
+                      raise SystemExit('Buffer draft not confirmed') from None
+                  records[record_key]['status']='draft_created'; persist(); sent+=1
+                  notify(f'Roster draft created — REVIEW REQUIRED. {name}: {title[:160]}\n{url}\nVerify actual player moves before publishing. Nothing publicly posted.')
+              print('Drafts created:',sent)
+              if manual and not sent: notify('Roster test: no unused matching candidate; nothing published.')
+              if failures: notify('Roster feed failures: '+', '.join(failures))
+          if len(failures)==len(channels): raise SystemExit('All feeds failed')
           PY
