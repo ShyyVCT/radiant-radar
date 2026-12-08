@@ -28,7 +28,7 @@ jobs:
           TEST_DRAFT: ${{ inputs.test_draft }}
         run: |
           python3 - <<'PY'
-          import os, json, re, subprocess, urllib.request
+          import os, json, re, subprocess, urllib.request, urllib.error
           import xml.etree.ElementTree as ET
           from datetime import datetime, timezone
           from pathlib import Path
@@ -50,12 +50,18 @@ jobs:
               return bool(positive.search(title) and not negative.search(title) and (dedicated or valorant.search(title+' '+description)))
 
           def post_json(url, data, headers=None):
-              req=urllib.request.Request(url,data=json.dumps(data).encode(),headers={'Content-Type':'application/json', **(headers or {})},method='POST')
+              req=urllib.request.Request(url,data=json.dumps(data).encode(),headers={'Content-Type':'application/json', 'User-Agent':'RadiantAutopilot/1.6.2', **(headers or {})},method='POST')
               with urllib.request.urlopen(req,timeout=25) as response:
                   return response.read()
 
           def notify(message):
-              post_json(os.environ['DISCORD_WEBHOOK_URL'], {'username':'Radiant Autopilot','content':message[:1900],'allowed_mentions':{'parse':[]}})
+              try:
+                  post_json(os.environ['DISCORD_WEBHOOK_URL'], {'content':message[:1900],'allowed_mentions':{'parse':[]}})
+                  print('Discord notification delivered')
+              except urllib.error.HTTPError as exc:
+                  print('Discord notification failed: HTTP', exc.code)
+              except Exception as exc:
+                  print('Discord notification failed:', type(exc).__name__)
 
           def draft(text):
               query='''mutation { createPost(input: {text: %s, channelId: "6b16ca665ead0a865d45ea0c", schedulingType: automatic, mode: addToQueue, saveToDraft: true}) { ... on PostActionSuccess { post { id status } } ... on MutationError { message } } }''' % json.dumps(text,ensure_ascii=True)
@@ -80,7 +86,12 @@ jobs:
               try:
                   with urllib.request.urlopen('https://www.youtube.com/feeds/videos.xml?channel_id='+cid,timeout=20) as response:
                       root=ET.fromstring(response.read())
-                  if root.findtext('yt:channelId','',ns)!=cid: raise ValueError('Channel ID mismatch')
+                  # YouTube Atom IDs may use a channel: prefix and omit UC.
+                  feed_id=root.findtext('yt:channelId','',ns) or root.findtext('a:id','',ns).removeprefix('yt:channel:')
+                  def normalize_channel(value):
+                      return value.strip().removeprefix('UC')
+                  if not feed_id or normalize_channel(feed_id)!=normalize_channel(cid):
+                      raise ValueError('Feed channel identity missing or mismatched')
                   author=root.findtext('a:author/a:name','Unknown',ns)
                   entries=root.findall('a:entry',ns)
                   print(name,'actual feed author:',author,'videos:',len(entries))
@@ -90,11 +101,13 @@ jobs:
                       vid=entry.findtext('yt:videoId','',ns)
                       try: age=(now-datetime.fromisoformat(entry.findtext('a:published','',ns).replace('Z','+00:00'))).total_seconds()/3600
                       except (ValueError,TypeError): continue
+                      entry_cid=entry.findtext('yt:channelId','',ns)
+                      if not entry_cid or normalize_channel(entry_cid)!=normalize_channel(cid): continue
                       if not re.fullmatch(r'[A-Za-z0-9_-]{11}',vid) or not eligible(title,description,dedicated): continue
                       if age<0 or (not manual and age>2): continue
                       candidates.append((age,vid,title,name,region))
               except Exception as exc:
-                  print(name,'feed failed:',type(exc).__name__); failures.append(name)
+                  print(name,'feed failed:',type(exc).__name__, str(exc) if isinstance(exc, ValueError) else getattr(exc,'code','')); failures.append(name)
           candidates.sort()
           print('Matching candidates:',len(candidates))
           if manual and not test:
