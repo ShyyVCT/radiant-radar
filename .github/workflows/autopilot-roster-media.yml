@@ -1,0 +1,96 @@
+name: Radiant Autopilot Roster Graphics
+
+on:
+  workflow_dispatch:
+    inputs:
+      allow_test_old_story:
+        description: 'Create one TEST draft from an older roster candidate'
+        type: boolean
+        required: false
+        default: false
+  schedule:
+    - cron: '13,28,43,58 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radiant-roster-graphics
+  cancel-in-progress: false
+
+jobs:
+  roster-graphics:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Playwright
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install playwright==1.51.0
+          python -m playwright install chromium
+
+      - name: Discover roster stories, render graphics, and create Buffer drafts
+        env:
+          BUFFER_MEDIA_API_KEY: ${{ secrets.BUFFER_MEDIA_API_KEY }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          EVENT_NAME: ${{ github.event_name }}
+          ALLOW_TEST_OLD_STORY: ${{ github.event.inputs.allow_test_old_story || 'false' }}
+        run: |
+          python - <<'PY'
+          import json, os, re, urllib.request, urllib.error, xml.etree.ElementTree as ET, subprocess, hashlib
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          REPO = Path('.')
+          HISTORY_PATH = REPO / 'roster_graphics_history.json'
+          RENDERER = REPO / 'radiant-cloud-renderer.html'
+          OUTPUT_DIR = REPO / 'generated_roster_cards'
+          OUTPUT_DIR.mkdir(exist_ok=True)
+
+          channels = {
+              'G2 VALORANT': 'UCjG6Re8vWGPJ_W0xJ7J72kg',
+              'Sentinels': 'UCNcWiCgpHVctNxLr3FD04PA',
+              'FNATIC Valorant': 'UCY2Mt2Aa95FP3-F6_9aQm5w',
+              'Team Liquid VALORANT': 'UCJ0A4iJX8odtWfK0D8A-X_A',
+              'Paper Rex': 'UCYtuw1AbP8A3HHTK-8V5M0Q',
+              'EDWARD Gaming': 'UCLdKzM4R6Qb6M1X8mOP0L6Q'
+          }
+
+          org_regions = {
+              'G2 VALORANT': 'Americas',
+              'Sentinels': 'Americas',
+              'FNATIC Valorant': 'EMEA',
+              'Team Liquid VALORANT': 'EMEA',
+              'Paper Rex': 'Pacific',
+              'EDWARD Gaming': 'China'
+          }
+
+          ns = {'a':'http://www.w3.org/2005/Atom','yt':'http://www.youtube.com/xml/schemas/2015'}
+          keywords = re.compile(r'roster|signing|signs|welcome|farewell|goodbye|departure|announce|joins|reveal|coach', re.I)
+          exclude = re.compile(r'watch party|highlights|mic check|vlog|reaction|ranked|scrim|teaser|trailer', re.I)
+
+          manual = os.environ.get('EVENT_NAME') == 'workflow_dispatch'
+          allow_old = os.environ.get('ALLOW_TEST_OLD_STORY', 'false').lower() == 'true'
+          now = datetime.now(timezone.utc)
+          max_age_minutes = 120
+
+          def load_history():
+              if HISTORY_PATH.exists():
+                  try:
+                      return json.loads(HISTORY_PATH.read_text())
+                  except Exception:
+                      return {}
+              return {}
+
+          def save_history(data):
+              HISTORY_PATH.write_text(json.dumps(data, indent=2))
+
+          history = load_history()
