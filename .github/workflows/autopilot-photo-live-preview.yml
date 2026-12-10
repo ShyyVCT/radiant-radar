@@ -1,0 +1,28 @@
+name: Radiant Studio Live Photo Preview
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Require private repository for unverified photo tests
+        if: github.event.repository.private != true
+        run: |
+          echo "Use a private repository for this photo test."
+          exit 1
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install playwright==1.51.0 pillow
+          python -m playwright install chromium
+      - run: python radiant-photo-live-preview.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: radiant-live-photo-previews
+          path: live-photo-previews/*.png
+          if-no-files-found: error
+          retention-days: 1
