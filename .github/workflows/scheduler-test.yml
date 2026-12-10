@@ -1,0 +1,19 @@
+name: Radiant Scheduler Diagnostic
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  diagnostic:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Confirm scheduler
+        run: |
+          echo "Scheduler is working"
+          echo "Trigger: ${{ github.event_name }}"
+          date -u
