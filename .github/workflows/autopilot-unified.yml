@@ -1,0 +1,42 @@
+name: Radiant Unified Approval Drafts
+on:
+  workflow_dispatch:
+    inputs:
+      test_draft:
+        description: Create one clearly labeled TEST ONLY draft
+        type: boolean
+        default: true
+  schedule:
+    - cron: '6,21,36,51 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: radiant-radar
+  cancel-in-progress: false
+jobs:
+  draft:
+    if: github.ref == 'refs/heads/main' && ((github.event_name == 'workflow_dispatch' && inputs.test_draft) || (github.event_name == 'schedule' && vars.RR_DRAFTS_ENABLED == 'true'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - name: Render and create review-only drafts
+        env:
+          BUFFER_MEDIA_API_KEY: ${{ secrets.BUFFER_MEDIA_API_KEY }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          RR_TEST: ${{ github.event_name == 'workflow_dispatch' && 'true' || 'false' }}
+          RR_DAILY_LIMIT: ${{ vars.RR_DAILY_LIMIT }}
+        run: python radiant-unified.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: radiant-editable-projects
+          path: autopilot-inbox/
+          retention-days: 7
+          if-no-files-found: ignore
