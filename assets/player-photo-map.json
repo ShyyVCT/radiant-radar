@@ -1,0 +1,24 @@
+{
+  "players": {
+    "kingg": {
+      "display_name": "kiNgg",
+      "aliases": ["kingg", "kiNgg"],
+      "photo_path": "assets/player-photos/kingg.png"
+    },
+    "sato": {
+      "display_name": "Sato",
+      "aliases": ["sato", "Sato"],
+      "photo_path": "assets/player-photos/sato.png"
+    },
+    "hyunmin": {
+      "display_name": "Hyunmin",
+      "aliases": ["hyunmin", "Hyunmin"],
+      "photo_path": "assets/player-photos/hyunmin.png"
+    },
+    "boaster": {
+      "display_name": "Boaster",
+      "aliases": ["boaster", "Boaster"],
+      "photo_path": "assets/player-photos/boaster.png"
+    }
+  }
+}
