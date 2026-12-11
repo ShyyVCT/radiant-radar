@@ -9,9 +9,10 @@
   },
   "13545826de000ec5c95083de": {
     "date": "2026-12-11T08:08:22.491962+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWam1OY2xQaW14TDYtX1lQSzNfWlNYTUhJLWxzWm42SEs0cDVZZm9LbmdHcno3WmtRN2ZubkRvRUxnWDlMM21VNmZVMlJ6TVFQOUNqUnJR?oc=5",
     "title_norm": "tga announcements",
-    "test": false
+    "test": false,
+    "post_id": "6b1baf7b661563a3c2917004"
   }
 }
