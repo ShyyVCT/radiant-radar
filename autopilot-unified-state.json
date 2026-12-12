@@ -41,9 +41,10 @@
   },
   "3632665097215779c269132a": {
     "date": "2026-12-12T16:03:20.710401+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYUFjeU1uVjJYSXlCX3lpUzE1ZkR5SDQ2ZVpzQmZ0Z096a3RoVkdqMjAxWElUNlE1NTJWM3BpOHdraHQ5SkdpcTdTXzRWWkRFRUJyQ0MzMWMzWnlzTktpZ2hiVUhBV1FuOGZNdnFTV0thdTdWWlhvdTdURXdYZEZtSHVUbVFSdw?oc=5",
     "title_norm": "100 thieves vs sentinels red bull home ground 2026 main event valorant match",
-    "test": false
+    "test": false,
+    "post_id": "6b1d704ce4127730e16e4abe"
   }
 }
