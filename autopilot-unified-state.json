@@ -25,9 +25,10 @@
   },
   "05ececbfc1a377cbd36dbc83": {
     "date": "2026-12-12T01:29:48.981397+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DUGtTSE5XNzF4WEFWUENNMHBoN3lta2d5cmZSNkU5RTJFblVYMmVzUUNjUHlrWDdEZWZHd0Q4TlhLOU1ZdWZTV2VEbFlMSms0Q2wwMnlkeXIwbkdr?oc=5",
     "title_norm": "satoluvr come hereeeee",
-    "test": false
+    "test": false,
+    "post_id": "6b1ca392669944ad5fa9c188"
   }
 }
