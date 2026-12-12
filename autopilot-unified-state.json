@@ -33,9 +33,10 @@
   },
   "3e8ad34131a81db67c4a1358": {
     "date": "2026-12-12T01:29:48.981397+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HUzhwdWlibHlqak00R0JzM0tWeHh4d1NvNGV4Wms4VU9wVGZpZVdVNXc4aTgwNHhxVVF0RDY3Y2x2UVhoTEFkYmVRM3VmRVpYLTJmTXljbEctUQ?oc=5",
     "title_norm": "upgrade or downgrade",
-    "test": false
+    "test": false,
+    "post_id": "6b1ca3966424bceeb2eebe16"
   }
 }
