@@ -49,9 +49,10 @@
   },
   "9b85c4bc349e330b3ab57080": {
     "date": "2026-12-12T16:03:20.710401+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80MUx4UXJYSkE4dFBZWHo5LUUwZ3FFbFJKMnBxb2c0MEFOcGotNW1Zc3lIYS1ZczZnLUE1SGgwTTZDNnhEeTBIQndxUFRCaG5wbzVoNWUxeU1panBWbG4xUXd5SEdRbEJzSHBjMw?oc=5",
     "title_norm": "tbd vs tbd vct 2027 pacific kickoff main event valorant match",
-    "test": false
+    "test": false,
+    "post_id": "6b1d7050f30f22d706d6088a"
   }
 }
