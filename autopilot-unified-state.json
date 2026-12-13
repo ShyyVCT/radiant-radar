@@ -73,9 +73,10 @@
   },
   "f0ca527b7be3e466945aaa8e": {
     "date": "2026-12-13T22:12:39.896039+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaWl4Uy1pcHh3UENZS0xVMzA3bFhaVldBN05OMTh4b0liX0FrYV81VWpaQmdGOGtRSklVY3Zfb2FvQmJIZWpkOXoxR29GaDRsZEtYLXVDS2t5LTdCTDRrSVJoVldhVnl1TFZrZ1pZRFFYR1ZidC1zT0NlYXdianBUZml5RWNTUkFR?oc=5",
     "title_norm": "valorant which agents are controllers",
-    "test": false
+    "test": false,
+    "post_id": "6b1f185d409ff95798977969"
   }
 }
