@@ -81,9 +81,10 @@
   },
   "cf40d91a525d37b9a93c0196": {
     "date": "2026-12-13T22:12:39.896039+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPampFeEx5ZlRqMWxUSzN2UFppb3Nqdi1HVHJoTmVQWkduSllFd1NENmk5YnAxOER5Z19jTHBqbFAwXzA4ZmdRa3IyRHRlT2pueWRDWUk3RXUxMTF2ZzhhbF9HZlRvRXdGZ2FqWUxEZXFJNVhmY3NHNHZFY1g4MlFyRzZjZl9CUFJZbnN1bEVCcXNVak9YN2xZU3MycVRXbWZna0NBOTZMYzFCdUlLZmc?oc=5",
     "title_norm": "every teams qualified for vct kickoff through the open qualifiers",
-    "test": false
+    "test": false,
+    "post_id": "6b1f18614e5641fbccead76a"
   }
 }
