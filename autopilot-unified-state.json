@@ -65,9 +65,10 @@
   },
   "f3e6b2a2399c66df51a4d7cd": {
     "date": "2026-12-13T06:23:51.045281+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JaHlleUcwOGNRX2VoMHBKMkcwZWZXUzlkbENFcUVsRDZCZUNGMjkwbU9GajgzVVlncENwTTY4OUtpaGlaSUR3Zk9zeEVuaXo1c3lDWmd4WWdCeHJyTFNuLWZzSEtPT002RXFzcDNTQQ?oc=5",
     "title_norm": "yoo gofns why you aint watching rbhg",
-    "test": false
+    "test": false,
+    "post_id": "6b1e39ff74fb13340936718e"
   }
 }
