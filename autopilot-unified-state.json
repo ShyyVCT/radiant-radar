@@ -89,9 +89,10 @@
   },
   "67fd8c53f87532b62bfb5337": {
     "date": "2026-12-14T10:03:06.389284+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SY3F4RDI1M0MwS1hlNzJ3RkZibW9iWHAxRlFmcHpHVkstVFZmeU54bTNGRzNnUzBoamZMSHhkQnBYOGpVY0otQkdGcHdFYm94cWN0T1RBNUpvcG9uQXVyMVRURkVRcHRNckdnMXRZMGxwTXc?oc=5",
     "title_norm": "envy vs t1 red bull home ground 2026 main event valorant match",
-    "test": false
+    "test": false,
+    "post_id": "6b1fbede3b7c0b07735f3a40"
   }
 }
