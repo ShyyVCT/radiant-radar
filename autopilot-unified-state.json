@@ -105,9 +105,10 @@
   },
   "fda140c77dcf9d857f1fa034": {
     "date": "2026-12-15T07:35:28.334545+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OVkJMNzUwRnBvXzU4aVhhcjcyQm5KcnZ0bm5vQmFGa21MOGxVUWZnLVYzSEZ2aktsajR4U0dZMEIxWUdxcUVaZDh0N3VUMHhLWm9EeWpUaGtPUEZoUFE?oc=5",
     "title_norm": "valorant pits tier list",
-    "test": false
+    "test": false,
+    "post_id": "6b20edc4ef0a7640d3d78362"
   }
 }
