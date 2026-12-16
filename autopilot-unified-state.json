@@ -153,9 +153,10 @@
   },
   "9403f4e2c3aa9c63747543ce": {
     "date": "2026-12-16T22:25:22.855698+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbndZNXhlTU82cGhvOEx6RFA3bUNLQjA4SWVMbnpvYWZJT3FDT2tyZ0xaeWxnX050Y1laOUVxMy10WWpjM29EcDFOQWk3a3RMUmxDOEtCbTlXV2swaVlvVHNPZnk0bTlXMFp1bzRidnRRVkNtSzFoUU13THM3WmlZRGxHT251My14TGVCaGlTOWxVcmdIQlJRc3U1MA?oc=5",
     "title_norm": "bbl esports vs pcific esports tesfed turkish cup 2026 main event valorant match",
-    "test": false
+    "test": false,
+    "post_id": "6b230fdcee13432a33922f1d"
   }
 }
