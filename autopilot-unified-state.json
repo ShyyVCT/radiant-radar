@@ -121,9 +121,10 @@
   },
   "558a5d66d83f926182035024": {
     "date": "2026-12-16T03:10:46.639468+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOGhzcnBHbnM3aFVpTElKVHVXRUlnLTN1ZG9WMl9pSm9MNUJlVXdHUmdrSnR2R1V5WldrV0Y1akhVS3d1MWg4UEZFbGc0RHdwY3VyMUtXc05JSE5SdU1rei1lQjlVendkV1VBdmlTNDhrTEVqVjZkMTViNUY2aVp3cER2cEpvNkR4NXcydDkzNTlCRFVkeDZzdw?oc=5",
     "title_norm": "most represented nationalities in the 2027 lcs season",
-    "test": false
+    "test": false,
+    "post_id": "6b22013c11a78920f8613158"
   }
 }
