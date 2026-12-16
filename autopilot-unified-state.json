@@ -145,9 +145,10 @@
   },
   "fb438522dadae55018608784": {
     "date": "2026-12-16T14:39:01.598872+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pV0MtN1dWOENOUkxQbzdhWVZweFZqWkJ0cFFmaTR3ZW1ZN1RrSXp4dklXZFBSNUJKQk9DNjlTamg0UTRLV0QtNGh4SWhrdnJrR0tFT1l4Z3VWdjhPRnc0WlhR?oc=5",
     "title_norm": "just had a game with 1 afk",
-    "test": false
+    "test": false,
+    "post_id": "6b22a28f5706401b798ccc26"
   }
 }
