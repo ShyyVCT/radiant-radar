@@ -161,9 +161,10 @@
   },
   "eae9f0740f8de00f18d0c9ab": {
     "date": "2026-12-16T22:25:22.855698+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vUkNnV0EtUjdiR29vZVoxb29iU2JLWlFLMDhpUHZXdXJkMTYxOWlOZE00aVV1RERycjZxbHp3TUtEdlZYUF9mWm5POEx2ZUpJQnZnM1lB?oc=5",
     "title_norm": "dante is too good",
-    "test": false
+    "test": false,
+    "post_id": "6b230fe19d055cc19da5cb5f"
   }
 }
