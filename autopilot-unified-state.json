@@ -137,9 +137,10 @@
   },
   "4950c0851331e2d5df23fb86": {
     "date": "2026-12-16T14:39:01.598872+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE55TjFQbWtSZVJ5R1JFOFlMcEFEVkNLQXlwX3FPV0w5UkNkUVVHd2VmRk1rbVNVLWZINUNWX0NWczBlUF9v?oc=5",
     "title_norm": "mada",
-    "test": false
+    "test": false,
+    "post_id": "6b22a28bb8311d37fbc29965"
   }
 }
