@@ -201,9 +201,10 @@
   },
   "a627a8dad66aee8c35350d6a": {
     "date": "2026-12-17T15:46:30.716281+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kcnpMV25OZm56b1hqcDFuSldZdmVZQ0tiaGlTZU40NVB2d0ZvMno5YWhCQTlpTF9zbnc4ZUVaS3dlQlR5VTVERFlvRlhuajF0dGZFYl9EUkhrUQ?oc=5",
     "title_norm": "revenant got stomped",
-    "test": false
+    "test": false,
+    "post_id": "6b2403da43faec031b7b17f1"
   }
 }
