@@ -193,9 +193,10 @@
   },
   "85078103cfa82e4e8d0d9c5c": {
     "date": "2026-12-17T08:57:47.773444+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iX1lhUWRXRWhwcXJ6OXZmZXUwRG5hYW9vVWZENkJtU09DOHZla203UldWWHQzYUFaUnVSLWtuVjBxYjYzeW9yMTdFRHNqdk9HMS1kRG9iVHZpQQ?oc=5",
     "title_norm": "valorant is done for",
-    "test": false
+    "test": false,
+    "post_id": "6b23a41339c237793f9d8638"
   }
 }
