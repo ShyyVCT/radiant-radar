@@ -209,9 +209,10 @@
   },
   "b78ed042922fa3a42536234a": {
     "date": "2026-12-17T15:46:30.716281+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9TQS13bnNydm41WDN0UkI2Ul9iSHpwZV9EX0luTVViYTFSdW92SkFVZU9sMU1FbTFoZFU3Q2FLSGFNelRj?oc=5",
     "title_norm": "rntx",
-    "test": false
+    "test": false,
+    "post_id": "6b2403df4185d867b42bf2bd"
   }
 }
