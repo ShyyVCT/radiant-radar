@@ -257,9 +257,10 @@
   },
   "9f6f659421ea6603cad2ca60": {
     "date": "2026-12-18T15:43:20.191980+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSUFXTWpvaUhoZUJtOVE0VTk4Z2xnS3JFcW5mUFhMOS0tMXAtcUhGbzRPcUFQVUdJNDRKb1hsTlZUV2JyTkdNYzhYNmlUdFRjbFhLdEg2dUk1M1hSS245QWxiS21tN0RxLWYyNm1mTFhjSVBDZmZXQW1TWVR2MXdwaFl3TXhSdw?oc=5",
     "title_norm": "meatzn vs tbd vct 2027 pacific kickoff last chance main event valorant match",
-    "test": false
+    "test": false,
+    "post_id": "6b2554a1b0080467bdb334ea"
   }
 }
