@@ -217,9 +217,10 @@
   },
   "5a744b6d0175688057e94aef": {
     "date": "2026-12-18T02:42:35.561867+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa01TS1hhUXBzZXBjZHNBUjVxU0dRX3VfdXlpS2JsSGJoUUc3Nm1KTG9EbkI2TEFyb1BIWkdDYmFlSEJ5YTZ5SE1oMkIyX0FlSWtPZ3NIbm5LTlNBZmpIc3dFbFJkNUo3M2dqUzQ5WWtLcml5NE1QYXNUZmgyN2gwNkRVWXFkU2g3TXpXYjJjTk5XcndUeGNFM2tCQ01iQlVtSmc2WU9TRi1YYU45UzZLbmRn?oc=5",
     "title_norm": "sniper joins shopify rebellion academy ahead of the 2027 nacl season",
-    "test": false
+    "test": false,
+    "post_id": "6b249da3c0c7ba1de17067fe"
   }
 }
