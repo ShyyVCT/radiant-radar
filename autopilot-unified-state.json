@@ -305,9 +305,10 @@
   },
   "965b9d13d88393c30110a8e5": {
     "date": "2026-12-19T14:45:28.858213+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51MzI4UHVldW1FcmJaZUdJY0dGWVdRYzJUMVotR05lcW5IR0hXTTZDdzY3VUpvTzFOYnJtLWFRNDlQV293bDdITU5tdTRCQ2JpeXZRQlU0TWl5UGwzYm9sanladWdaaG1Tc1NXN1lnbzI3OElkRVlTeDN4Z0xrLTQ?oc=5",
     "title_norm": "tbd vs tbd game changers 2026 emea cash cup december playoffs valorant match",
-    "test": false
+    "test": false,
+    "post_id": "6b2698913f69accb1ccea8ab"
   }
 }
