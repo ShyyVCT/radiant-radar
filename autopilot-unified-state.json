@@ -281,9 +281,10 @@
   },
   "108067de08d9433b4bc54b2c": {
     "date": "2026-12-19T08:43:25.492192+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYmtEbUt0ODFiVjh2Qmh6WHJZQ1IxR1V3WElTcVBuMUNCeFo5MkxYWmhVbUVWVEhlT3VxelFMYkt2WHBHRmlqMnBvOExrWUJmSzJDUEo5X1ZXZklhWjliM0QwejJucmJpd3BacHdRMnd6MUNkQWhCRmxudldNWmJJWjR1UXl4cUQ1UWVLSTM0ZXFCT2RrRXBuX0Y3dHQ?oc=5",
     "title_norm": "g2 gozen and eva part ways after one season together",
-    "test": false
+    "test": false,
+    "post_id": "6b2643b1d0c4ec9f2a49b2e6"
   }
 }
