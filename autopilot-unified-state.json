@@ -297,9 +297,10 @@
   },
   "0203e22e1c94e083bdd946a0": {
     "date": "2026-12-19T14:45:28.858213+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWmdPMHhSeThMRnk0eGIxWkxBQWt1cUUzbkxKSUlBRFNCQ0lOdk9fU3R1TXNQNHpuVXJMTVJWWDNpMnVzMGptTVRyYUtqZGpydGxtQlRaZlU1Yk16X0FWX2tibTFfaFZpUnJlcC1IaXNaS1d5Ylh5S3N0a1B5azhiTENtdWpfc3c5VkZtZ0dKYXR5TWlWbHc?oc=5",
     "title_norm": "meatzn vs sharper esports vct 2027 pacific kickoff last chance main event valorant match",
-    "test": false
+    "test": false,
+    "post_id": "6b26988cbd21f8f7dd248643"
   }
 }
