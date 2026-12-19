@@ -265,9 +265,10 @@
   },
   "4f13187db5736ca0f6c7be68": {
     "date": "2026-12-19T02:45:16.997298+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEbU1IWmxZWDFlWms1eGhZeE9BVFpDWUxJVF9XOC1uT1U1VDNFQU82c012OWNkOHpnTWM5NC0tUjZ3ZzRkd2Z2X3BXX0tqMlp5UlJz?oc=5",
     "title_norm": "congrats to yfp",
-    "test": false
+    "test": false,
+    "post_id": "6b25efc147b676a50646541a"
   }
 }
