@@ -345,9 +345,10 @@
   },
   "c7613fc284545b34a0980aca": {
     "date": "2026-12-20T11:15:29.398547+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsWmpDbXFVODJidnQyOEppdE9tVFBqbWZNMktwTkZVRmJ5TGJ6WmhmZ2dYOURld09LYy1GU1M2WHVFOWpoUjZiREEwNFR6V1ZsT2pwUGNpdHA0c2RWckQ4bk0ybw?oc=5",
     "title_norm": "what happen to trace esport",
-    "test": false
+    "test": false,
+    "post_id": "6b27b8d6ba690c34a13def58"
   }
 }
