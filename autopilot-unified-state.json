@@ -353,9 +353,10 @@
   },
   "16fc314318d92d32eff6765c": {
     "date": "2026-12-20T11:15:29.398547+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmVnJsdjBIWHFVNGlhUS02OVdWbXg3anhOTzktNzBiUDdpOHdDcDJFeW5QN1Y3TzVBWWdDcUE0WEpIXy1fcHNJTUpUMGhveFV0bFNpR1d1S3J0N2ZPcG1pWnE4NVNNR3RjREFhcGtBMUpTWFJOTlRvSU1R?oc=5",
     "title_norm": "jl vs pcf",
-    "test": false
+    "test": false,
+    "post_id": "6b27b8dacdca2b4c2a7c8e7d"
   }
 }
