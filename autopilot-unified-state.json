@@ -337,9 +337,10 @@
   },
   "6d1222023f0c5030ea88bc15": {
     "date": "2026-12-20T05:46:30.761701+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VdU5sMThKaXNibkpXOGMxcXFfSWxBeHVTTEZZaUVSeFdkd0U0RE9LaUNwbjM1cWtiNkxXYmZBQ0FhbE5OcEttek5GX2xFMW9JcVE?oc=5",
     "title_norm": "sen summit fix",
-    "test": false
+    "test": false,
+    "post_id": "6b276bbd544619e160e66d44"
   }
 }
