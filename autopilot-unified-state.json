@@ -385,9 +385,10 @@
   },
   "ac30be7371bb563829a0f091": {
     "date": "2026-12-21T09:48:23.244361+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HSmFLd091QWduSGFocHdza0ZzSEJGSkRiZ1MyTFRNQ180Z0ZrbVVRNldaMXZVTW5RUXF6V2k5Tm5TblRCV0NVT0c5VjFIYlBCbk5VelRYSVJLWjUzcnI3aUxn?oc=5",
     "title_norm": "ins vs mrg",
-    "test": false
+    "test": false,
+    "post_id": "6b28f5f03d42667f0669ece6"
   }
 }
