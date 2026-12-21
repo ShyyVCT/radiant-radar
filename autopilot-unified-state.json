@@ -377,9 +377,10 @@
   },
   "aa64515d2663bcf175e88b99": {
     "date": "2026-12-21T09:48:23.244361+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aVDRjWG9OZ1ZYUk9BVjloYmhOQXpfSjhlUnZLcmRjWlBOWTVIaFJZM3NYTURYSFVFa0JkLVBKc1ZXYno4QmMzQ1lSVUdMY3VLOHlWOVU3S0FjeWgydjhUQTdoa3ZoekIyUF84cjZod3lRZWNudHVkM1Rn?oc=5",
     "title_norm": "flc vs bagu",
-    "test": false
+    "test": false,
+    "post_id": "6b28f5ec3d42667f0669ecdd"
   }
 }
