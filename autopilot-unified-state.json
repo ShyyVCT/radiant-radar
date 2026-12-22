@@ -425,9 +425,10 @@
   },
   "c3ce905349d081054dabe884": {
     "date": "2026-12-22T08:11:39.817158+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc3pKSU4xYk9PNUU1eVkzcnlmV2FYeEVYR1dFT2VuUmk0WWtjZ3hodHF6V3VPd0dmREpVbFhfR0dGV3E3WVU0eGd5dzRQWm03U0drUnk2TUlHaUxObUlyeFBUVlJuaGVDdHJnaXJPUjJvM1FNMGY2NFNJRzkyVDdUM0R3aEdGQWZFLU55QV9XY3hRY0E4WFV0ZE5kdw?oc=5",
     "title_norm": "that should have been me sato has champs ambitions with scary g2 team",
-    "test": false
+    "test": false,
+    "post_id": "6b2a30c0ff865ad6e847f81c"
   }
 }
