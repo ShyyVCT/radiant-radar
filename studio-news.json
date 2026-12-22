@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updated": "2026-12-22T08:50:53.040271+00:00",
+  "updated": "2026-12-22T16:42:27.563245+00:00",
   "items": [
+    {
+      "id": "1b94917c093c178eb17dcd57",
+      "title": "KRÜ rebuilds around world champion Darker, opens VCT Americas Kickoff against YFP",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbU9BRDgxWFM2Z2hGdTBBX2I1UTZ2YmkxTHRDbG5xRzBXUWk1eDhWbFNoT24xQ0hLSjZqNDJaeHlCa2RRQjV5UDlmOGt0aUlQakhKazdiNFo5ZmRuZ21YSWVEUzRrbmhIMjVHOEd1TEt0R05xR2tfR2Riczdaa2xNMmNaZlg0aENRRkJNU2ZwX2NVLXlqZE1XbkJKTDd3TDBlZlM0dktxQXo3cTVWS0FjU09sT3NOdFl0?oc=5",
+      "publisher": "Esports.net",
+      "feed": "Tier 2",
+      "date": "2026-12-22T06:14:33+00:00",
+      "category": "Competition / results"
+    },
+    {
+      "id": "57bcdb88e3ad49a7fbf96ec4",
+      "title": "VALORANT Game Changers Championship 2026 - Valorant - Viewership, Overview, Prize Pool",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZHF5OFAyTU1yUEYxVW9uWEpEQkozOVRnTEJIaXl1NGVjNk91TFN6UXZnV3NRWlBSMUhYdnFqU3FNUWN2bm8welJvdWgxSXdRNmVNQldvRXM4eDZVdy0xZVFHQ3hFZFQzWmhMX1gzNnVQTEJMV0RRNWRjaUhRSU5sb3ZIcG1Nc3ZqSGc?oc=5",
+      "publisher": "Esports Charts",
+      "feed": "Americas",
+      "date": "2026-12-22T05:43:22+00:00",
+      "category": "Competition / results"
+    },
     {
       "id": "d7261c2bb67a69667174a33a",
       "title": "Weibo Gaming signs babybay to its Valorant roster",
@@ -39,13 +57,31 @@
       "category": "Roster / organization"
     },
     {
-      "id": "96f98e99567fc15c2f8baabf",
-      "title": "Any Questions Gaming vs. A Team | China National Tournament Season 7: Finals | Playoffs | Valorant match",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV2VzVnNsWWhTZzA5dGRFMFF6a01RSkh5SlBDeFNySkxoLTV6YVgtM3NUUm1namwtMVRGd2VTemVrTGVXb1doS0RsQjVia2NGTjVOR09Bd1E0UmViNkxpOHB6Sm90RFVScERNM2dPVVpIeDlOcjlBN3pOdnRHYmJKWmNfcnFhcGdJcUxFWFM2RHJDQ1ppY2R1cTJYa3VINHcwdlFB?oc=5",
-      "publisher": "VLR.gg",
-      "feed": "Specialist outlets",
-      "date": "2026-12-22T08:26:23+00:00",
+      "id": "73fca5f6b07b475237dc8fc9",
+      "title": "GamerMarkt Reports Half of Valorant Points Codes Delivered Within 36 Seconds",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMEFxX2pSWkhDVFZXU1hqbHpna0RnODhvWW5UTkdZdlE1dUZlQUxLd0tLQlk2UUdxUHM5R3pDb0NnZmxmZ1gtYXZoNTFfbFlkVVJ4bDI0dHFzWTJiWGFYUXVFNGtxRjVpRWxNNmFHOFRSa0JtREc1LTVodC15OE5URWhESGlCTlFkUU45MnRteE13R2hXVEd0YUluVjZGV1dTQ2lhSGpGZFAzQUl2Q2x1d3o0UjY4TEh4VnZOVm1IYnRsa0ZfZ3lxZmFyMDhyZWxKd2NuVw?oc=5",
+      "publisher": "The Des Moines Register",
+      "feed": "Results",
+      "date": "2026-12-22T14:56:09+00:00",
       "category": "General news"
+    },
+    {
+      "id": "70ad4f36fd3ddea558361b4f",
+      "title": "VCT China Kickoff 2027 draw: bracket and opening matches",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVRER1YjFPY04tMEdzQXlxV2x0aDBjREo1S1dpR2xQc0ZMX1RaaHZrTF9ESnYtajZqVWo1b2FfQ3NmWXRxdENkajlWRlF3Z252MGlfQWJIWjF6OURzcldVc0NZaw?oc=5",
+      "publisher": "Pley.gg",
+      "feed": "China",
+      "date": "2026-12-22T12:26:37+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "50c4d352393efee46d063588",
+      "title": "How teams reached VCT China Kickoff 2027 through its unique qualification system",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4TjBLTG52T1lKSDVSMm9OYkh4dVJRSkFib2JHQjFYVEtQTElMcW44cksxdjl0M09pVEc3NWhHMVBSLVZPU0xNTTlJbWhrS2laLUJVX2Z1X2syQU85RGR6di1EXy1FNmtHc1pMdFF1d2hBZkZ2aHc?oc=5",
+      "publisher": "Hotspawn",
+      "feed": "China",
+      "date": "2026-12-22T11:48:45+00:00",
+      "category": "Competition / results"
     },
     {
       "id": "e85d39b7d74d4e628009c947",
@@ -61,8 +97,17 @@
       "title": "VALORANT 2026 Off-Season tournament recap",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZjd0ejJVT0tSbEh0UW9fUUdzaktEQ0l0Rk8yTGRCcy1GWmZ6M3Z0NFR2ZzN3YjZRZmhUZi1OUjRBeWkxNHRKYVl1YUg5d21BVktUT0sxeWFsZTZmb3JTY2ZaWEJETU1SVmxmVm4wdEZzV2xZT0ctemk5YlZwZktFcHlKU3k1QkpZVkR2UWF3?oc=5",
       "publisher": "Sheep Esports",
+      "feed": "Roster",
+      "date": "2026-12-22T08:00:00+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "b778fa83a37da2f3338cd197",
+      "title": "Red Bull Home Ground 2026 - Valorant - Viewership, Overview, Prize Pool",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KYUJJdVhqUWhSeGpSZmg0Vnd3TlVONlV6TERlemtiTHV5Y19VcGs2aTljMXl6SzM5SXgwZzVnM1JiWDRHN0hUbUpocTdaNmVMd1UzSFRVQzJna2tPeVhMUGFqTVEta0kteDRfd0xvSm9qa1R2S0E?oc=5",
+      "publisher": "Esports Charts",
       "feed": "EMEA",
-      "date": "2026-12-22T07:45:43+00:00",
+      "date": "2026-12-22T04:21:58+00:00",
       "category": "General news"
     },
     {
@@ -72,6 +117,24 @@
       "publisher": "Philstar.com",
       "feed": "Pacific",
       "date": "2026-12-22T03:05:00+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "e15e55bc2103313fc376d3c2",
+      "title": "Sushee joins Maryville University's League of Legends program",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZzlXZzVvT2haaktxa2ZidG5feE8tLXh4VUJJWHNCUWRJUEl5dE1rb1dPQUItYVZKNlVxUjcyMHg0bjl2NUJwemhXcVpwZ1RIV2taM1pEUEFGaVFrT0V5b2J1VTZiY3hTMUZvNHRacEZGWWpMTzB3NXJEcnprb3paU2ZqY3BsR2tNSXo4eTRfN1RCZEItQmgzTC1PSk9TTVlaR0Y2Ymp6d28?oc=5",
+      "publisher": "Sheep Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-22T01:54:53+00:00",
+      "category": "Roster / organization"
+    },
+    {
+      "id": "bba0c9db628231cf4ee81eeb",
+      "title": "BBL Esports vs. Eternal Fire | TESFED Turkish Cup 2026 | Main Event | Valorant match",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOU1TOVhNZEtHU2NDZ1JCTFZIUk1tUFJwbENlNTQ4eXE1bDU5S1ZlOWNvb1l2b0dmdTF3ZjJwcUFxU2NHaDdvdlhjRlhDMUdNZU5vb0dyNUE5a3QwbkpXR1N3OW9XcWNRN2NsZ0JJZ0o0SXoyS0ozYXItZlhNZzFKOHRMZ3AzTXNGd3dlZ0R2REtfMDZ4NlZj?oc=5",
+      "publisher": "VLR.gg",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T19:45:21+00:00",
       "category": "General news"
     },
     {
@@ -102,12 +165,12 @@
       "category": "General news"
     },
     {
-      "id": "bba0c9db628231cf4ee81eeb",
-      "title": "BBL Esports vs. Eternal Fire | TESFED Turkish Cup 2026 | Main Event | Valorant match",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOG4wWEdZamhQdjE3d1N4b2tVdkFQeFF1cmxybVpqeERHalMxYk8waEZXOF9WZ3o4Q0NGUlVuNHpFZ0tGMGgtSnN4aVFmbE9zRGNldUZhd0huSHJWd3ZMc3JTekE1VGt3OW9CMDJzLUpxYUJibnBCR25GRGNEY3hvNGdjQmhKM1JQanNR?oc=5",
+      "id": "026e21198c5a207c6a87cbcb",
+      "title": "GAM loads up coaching booth with Platoon and Aimix Strange",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUF9XOG04RHp2a3Rad3pLMkNrQlJGMW1vWFJsN1BvMVlzSnJ5b3J3NEx6R1FKSzBmSXk0LV9nMnZocjlnWjZ1eHZKRTI3Ny0yVm1DZmVLbGdLdDN2M3pVMjd3MzEwblBnX3NFRDNWQ0FwMGxPZ3BSdXh0QUpnTGxhVXRzVkJ1X1dUMjcxVg?oc=5",
       "publisher": "VLR.gg",
       "feed": "Specialist outlets",
-      "date": "2026-12-21T16:21:28+00:00",
+      "date": "2026-12-21T17:12:11+00:00",
       "category": "General news"
     },
     {
@@ -120,21 +183,21 @@
       "category": "General news"
     },
     {
+      "id": "972482874a8a00d67e1f15ea",
+      "title": "VCTCN News [2026 Offseason]",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KcmFnWUk0X0NuY3A2cWdqdVI0QlZWbDVjSzM4Sk5MRmFrRWpUeWM1YlF2b01qNVI2Sjh5T0U0X1U4Tm1sRUZ1d3IzVHhGTjNnTDlNR25EVDdjNmhRRnp0Zg?oc=5",
+      "publisher": "VLR.gg",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T16:06:43+00:00",
+      "category": "General news"
+    },
+    {
       "id": "cd81a4234266032095de087f",
       "title": "Sources: KillerS set to join GAM Esports for VCT 2027",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaFA0OFVsdGlVQmxQTEM0U3VlNFUzSk00djNxN3Z5RktueUpocjdULVNnal9VY1VmUXVFRERLX1R4VkhOaXBoenNqbFFlcEhrMndyVk5EeC0zSHRKd3FqeGVCdlEzWFFzX2lDSTAwSE1fbWxVNldrUFN2Y0NvMTJxbmZxaU9jMmpsTURoZkV5MXdDY2VxY0Q0NU04bEU?oc=5",
       "publisher": "Sheep Esports",
       "feed": "Pacific",
       "date": "2026-12-21T15:40:00+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "9e20f2252ba7328a54c23cb6",
-      "title": "Loversrock comeback",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oUkphVGU0OXV5ZkhJUW1OaWp6MEhZYW9nZG1FMTBxNGFLUGxvb1hNUDlVNzJQSkV3c3hwamM1V1F4cGZxbFFRNlpPVTNOd0VDYmF2cGdvaDA?oc=5",
-      "publisher": "VLR.gg",
-      "feed": "Specialist outlets",
-      "date": "2026-12-21T15:35:06+00:00",
       "category": "General news"
     },
     {
@@ -147,12 +210,48 @@
       "category": "General news"
     },
     {
+      "id": "bd5e7d940b1f01e2dd86b092",
+      "title": "Eintracht Frankfurt vs. FUT Esports | Project Blender 2026 | Phase 3 | Valorant match",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVGZnMGxGdE9TaWJJdm9xckhZeHdwRDEwcHlQeTROTHpTVGl6VXN1dWxPRlU0ZXNuT0RPNU1zWXpEWG9KMDhXdUlqbHJCOGR4THF5Q0tEbC15YUNXcHhOdUZPNVZzNkcxaGQyNU1RelFBS0IyU3pqc2JrLTNjbTA1dDFscjQ2X2JoU25ocw?oc=5",
+      "publisher": "VLR.gg",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T15:06:27+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "1a790d4ddf55a03ac93d2db7",
+      "title": "REV VS C9",
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNNFMxS3FVSzM1QTNPMFZTdTBjU0hLaTRpVVlnNHNhemFXOXpidExQcnQ1TEp6TDFCazc2R3h6SkZiSzl0ODJ3dWFEZlB6bEpvQzJnbFQya0hINVVGX2tJTTRodmJSMHpSbVdnbmFEQ0k0cUVjN0xranVuNFdpNVhhazZmMGstbXhzVWFtTWppb08yLVpBZDc0MEl0ZWoxMEpwZ1RkUi1TQmVqaFZCdXlTa05ldmtMODFIVFBfaWFtZGtkNzdWZEFXeWxRdE5id251U1UwbndBOTBjbGVDX1FFZkNIQk4wX3d4RzhKY2RsMUVOeGFjUVlpQ0dPRlBaVlNRcWQ0Yl8yaWxqTGdyV0RGb21WVTNUNVl0YU1RYmxVTXJCNDh5VjR3WTZQaGRIS1VQY004MUh5aHhFZFFzeWwzcWdxdFdpa3ZxcFZ0b1B6WkFBSEt3OUV4OTVJbHYwdVVZSHZDZHBOZlNMYm1XY0hKdnl6Nl9iM215akY0RTlRaVVTbWM1RnJUQkZROGNhYTg?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T15:05:21+00:00",
+      "category": "General news"
+    },
+    {
       "id": "fbf46c75d8e461d5686e335a",
       "title": "Valorant Matchmaking Changes Confirmed for January as Riot Puts Ranked First in 2027",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRkNaYzlDNkRhbUFlVVBEUnJ3aEt4NXpfcHpBX0VuTGxBWUEtckhLaEhsWXR2U1kta2I3MFlQdGRESWdITVpDZTNCYWZyTEs1c1FjZXJnZGtpeW5VajU3RTV4MUppaEdmUjcyQmNSOGJhcmkzMkIwOG11REJlT1ZUQw?oc=5",
       "publisher": "TalkEsport",
       "feed": "Roster",
       "date": "2026-12-21T15:03:12+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "05fcf75d2358aeb42a00adb9",
+      "title": "BBL VS VIT",
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPQ0lra2tVcVVpMGJjNVNpSUZ4MkdDNHZ6YVlhdHlLd2hObUZQVkVRM1laYlI3c01WcWxmQ1NwcFppbGI1ZGMtcEdaQk1MNkUyeXFNaEQ1enQwWU1RYVJTRW9nMVp1NHA4bFVNb3pydVlZSFdLM29zYnZqLU5EZGliRDR4S29VN0xwamROdmdzWkZzWkVQWHV4bWpKbk9US1U0Vmx4RHN4SHlKNlYxLW02VkktQjA0V0hVaTZOZi1icUlCX3YzVlpIVlMtcWgtdkVKSnRSdG5jRVVGaV8yanZvRnRCRWV2MzZNbXdaOFMwX3NMZ3hYbTNmWXVCRktyVWRXeXRIRHl4SXp4UEw2dTMzdklTWkVCZVhmZy1xanBteXZkeGlHUTF5am5PTVNMSDF2TVU1eXNtMDUwWUpZd0EtLXIyVFVEbHJ5ak9yZVU2OWlicXNjQ3ZmekJsWXQtMVFSSkN0dm1mYlZnMTRta3ljUWktZEpQVTF1Q0xhWEVhbGc4Y1VKYkFQdkhPcEpZSk0?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T14:49:51+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "a82b41a0fcab4f33a8465ab8",
+      "title": "G2 VS C9",
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOZWRoYkI0Z2ktMXVuWGgxc01yeW8tRW9wdVM5cVpRLTFNTHdvM3pfUTd0bEpiaTN5aUJIUFhlWTJIX3dkdDh5OXBkbHFNTEl4MGFHUXlkdksxOV9fTzVKdXM3N0ozekxVak5mdVZoV3V1c1puNGp5MG1xOFZvaW9XRWVhM0IycDlfZFJpQzFhUDl0MlBqM3IzSHU5NjcxLWFCQkUzX0FldnZhZTJrVzVkb0U2UV9DNW1PSFhQY0VoVW54VHpWMy1YM2tYaUZhSHcyNV9FaWRMM21sdjVsal9ZY3lpSGlpZ0E4R3FORkFDaG5QLWRhRzdZTmY3dFExNktQaHkzT1JzaU82MjZpY0lEbXQxOUJvcWk2aGFsM09fME1UNEJVWUdUQUhHcUYzWm41eEo4S3lLSEtCUGJOZS1BSWRBY0Y2Zzd0UXEwc2s0UXJBMGt6TnJzZW9DeDhYQUU1ZHg5ZjJINjRLOHNHQUdHQ3R0NXhxTXVtV2R5bzV4aFdQMUR4MXFGMUxfeUN6eEk?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T14:48:27+00:00",
       "category": "General news"
     },
     {
@@ -165,12 +264,30 @@
       "category": "General news"
     },
     {
+      "id": "617faa897f0f2f5b51f8d73c",
+      "title": "ARG VS ELL",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05Z3NrNXJVZFBaQy1wNy1NNW1YZEh6bkZCT29fUFVwYmR4Q2JkM0RIWk02Y0U3c19oTklRUVBxbXhJZUhEbVR4UXI0YmwyRVhQY2JUbzRVSXBuU2hoVENIbmF4Y0tnOXhGaUhsSENmd19lYnB6a3JHZ0dB?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T14:15:42+00:00",
+      "category": "General news"
+    },
+    {
       "id": "4029467bafca73a65907e415",
       "title": "Sources: Suka set to join GAM Esports for 2027 VCT season",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ2ZSVEZ6b19iQzdxd0ExRGJ5dEZBU3M0RUNPSXVDaE9HWnlxdlViQWtYaHN1dVJGeXE5WG04Vjg5Y0Rva2hWRDJFNVh1cnhCTWtKUDk2cm5IRWUxN2RLYjV4R0JyVDZtS29IWXFvUmw2eUdYM1JtTEprM1F1RzNSWTdsM0tRSmJqUlkwdnAtQzlvbDVHTTRGRDhDblNjZ2M3SHc?oc=5",
       "publisher": "Sheep Esports",
       "feed": "Pacific",
       "date": "2026-12-21T13:54:43+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "d20eae117a918d8b7a4c9161",
+      "title": "17 players won't return to LCK in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUjRSNTRNMktONHNwbm1uUllzYjJLakM4ai1XOVY4djJJNTEzdHRvX3hUMXJJaWxEYWx4UXdMZFVfWE82QU4zTk84MGlhbFlSbEk3VVdUYWZyMWk4a0NWa3pTMXhJbjFuQkJ2MzVuYUdTdGg4TkpWTFpjRkE1SkxfLWhTUWtSSzNRVXc?oc=5",
+      "publisher": "Sheep Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T13:43:35+00:00",
       "category": "General news"
     },
     {
@@ -181,6 +298,24 @@
       "feed": "Specialist outlets",
       "date": "2026-12-21T13:10:00+00:00",
       "category": "Game / cosmetics"
+    },
+    {
+      "id": "011e69036c4b495369998c7c",
+      "title": "Weibo Gaming announces BABYBAY and Razziss",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SZXRqU1A1a2Y4OVo1RElRc05ZOEFXMjNRSzhLR0t1QTNfWTJzTHBuUVhXY0hWR0hpaFNWdGtvXzJDeVFYeW1ISEpyR21fWjd3NmRheXlzYzZsdGF6OXM1SjhaOWF1X2FuUlpVUDV5eVhZb3hiQmNV?oc=5",
+      "publisher": "VLR.gg",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T12:48:34+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "9144cc2b528bb51ef93bae10",
+      "title": "SAD VS M80",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96cHMxWjZVaUFXbXExMmJKQk4tN1ZhcTR2aHI2Qmc2TE05ZEExYko3Rkh4a2tpNTNETGpIOVZ0TzZ4WmJQbUw0MzFXV0ZRcHk2QW1SVV9IYVRrOE1CLWxLZS11ZDE1MnhOLXc?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T12:43:57+00:00",
+      "category": "General news"
     },
     {
       "id": "0e6c27e5d68acba34756b316",
@@ -196,7 +331,7 @@
       "title": "Razziss extends his contract with Weibo Gaming for VCT CN 2027",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTE9IRWhmNXlTMGRLUV9NTXEwSHUyT0VndVE1TDN1Z2VFUjcyelFFUlByRkdqZ3VzTFM0ekE2YW5vU1A3eGlzS3lndHphQmNSeV9iV0kyblFOWTBsMmRaTkw2RjRLVWJWSDVacHI3MzdrT2psN0R1b2daNHo1XzBWQnFwMF9ULVQ4UmctVVduOEJZeF9JeXR3QU1XVS10aDlwQlUzRDJKOUlMdw?oc=5",
       "publisher": "Sheep Esports",
-      "feed": "EMEA",
+      "feed": "China",
       "date": "2026-12-21T11:00:00+00:00",
       "category": "General news"
     },
@@ -208,6 +343,51 @@
       "feed": "Roster",
       "date": "2026-12-21T09:55:47+00:00",
       "category": "Roster / organization"
+    },
+    {
+      "id": "04ee190dff9fbc1653cf66cb",
+      "title": "MTV VS OAS",
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQZTNpZmtHdXByRG5qWEJITTlDTjh5Q1ZKQnM2WHJObDlWWU9URjVYVkhGWm9laV9XRDVaRUhjdTRuX3NRZHA4eTh4Z05uWlFtNHdOdC1wMGZscE4yZFhiZlJ3WUdzc2ZQRXlyUlE2Uk9wU0xUbFVQcUJreUlmcG1BSHlUWTB0VElqX0VEaDVBclBGbGhZNnFEQXduTmVCTHh4ZUtMNGRqWTViN2o0al9qNkR0UE1ZQ182UnRQS0xBRmVKVXVLTUFaSk9RT1dGNkFmemk3a0d6YnlwNjRzaXVWQmtFdWNCV3dZdXZaYWF2MXBzQkJQdEdFNnp1LUdjZnk0bWRYbVJuOWQ5bkFzR3lHNk5GSnZvMnhJT2VzM1B1YUljZmhXZHVnZ1VPc3ZaQi1iSEloSDVlZ1hxU1FXd3VwYW1EN1BFeWc4Z2FIazhpV19LdmkwZ1JJLVNCdmx0alhnREJDQnRGcmlhalZFT2EzdzlvNjNQdmJ6WC1zYjZTUEVyWTUwdUpJYW5WN2ZIeEU?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T09:53:53+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "5045b362dd6532a7e859cfb5",
+      "title": "VIT VS BBL",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzcHhXYUJIbnZBb0NTbi1jbGo4ejdPekdmdW5qc3UxTUc1RWxwMWNZbDE5ZXFQNzJsMGlFUWhyQkpNMUVnQ1RFcU4tYVVaekpwQTNnVTZqNFNsaW1xX09SU1prYzl4ZEFuclE?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T09:51:04+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "fc9652e31cf0f7068c4770af",
+      "title": "TPE VS GODL",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NekxJRlU2Sk9IOEJRVXkxTWxQTVQyRzFCMXU1MmEzQnVUQjNIWHJ6WWNRSTJTdWlLczFiVmpPYUtDT3ByV29GLVVrYTRKSElZdS1nQ1NHYnVhUUtUUjlPQVVZWDgxckxrQmc?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T09:48:43+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "98c054fb207f830889c23df9",
+      "title": "MZP VS HGE",
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOSGxJMUJZVFYzY2NWMDkwNjlFOU5jRFNJeHBPTi1JVEFnLWZTR2c5b2hkckNYTzdvclZNNm5yY2hvRTBuTmRkWHRLMUVtNG1qeVp1aTRyNkZ3ZUdBT2RRLWhmbERwb3JzNW9fSmlQNkhFaHlKWFZ5Xy02OXpUQjR4VERuUXB1U3F3VE5TcEVIM2IwUkZpZXpBZEcyTUtjTUt1cjc0SVhSWUpiWGpWeEVvejVLRTBJM3BoZjZXM0VQdExFSjRhV2Z2d28tS3NuTGlMS2w4QjZ4MFp1VWJqYjBrZS1DLWdXVnp0bWN1TnVibDFRUlBvQUdVYmZBY2ZvNmZkZkl6cExzRTlWVnRwcExERzRGSnhSSDBWeGFGeWREMGJHT3pQZUh4MHkyTVZ2U3UwRWgzSklHcEpNaVlMQkI5QXU4VHRHVVN1VHB6S0tYSEI1UzhwRmtBbjdaVzdsWTNUR2Rsd1hDNloxTjBHSjZWcklKWWRsM1dOS19xenZOWTl6VFdVa3N3eEhEMXB2VVU?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T08:44:59+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "a8451febcd3e0706eb61bc13",
+      "title": "XLG VS WOL",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2amVSbXB0bVh6S0JxSk53Wk1FNUV1OHdDdkhVX1RFZ3pwMVFRTnpLeFpIMXpYRThjWERab2lKa3YwODU0YWNRNkpHUldmd2o2YjlNdng5Sk5ERDFGM21Tb2tZYVFrQ3dha0NtNmh5NHRpd0QxTDI5SlJB?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T08:04:36+00:00",
+      "category": "General news"
     },
     {
       "id": "14809a794b496adcfd55eaaf",
@@ -228,12 +408,39 @@
       "category": "Competition / results"
     },
     {
+      "id": "10f9f9e0f81ffcaaf896f713",
+      "title": "AXL VS SRG",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kaXBVdTZIMVF3Z3JZX3dHbW44enFmajVSUkJ3cFVfRDlOMC16ZXN3eXhPZ3pBR3hWVTZJZnhoejZrOUF5N1paOVE2VmJHc1phMVoxTzh0MURsZ2JPeFB0WWl3U2htTDVMU2E2Um00ZUZBQXZKczExcg?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T06:52:33+00:00",
+      "category": "General news"
+    },
+    {
       "id": "4fbf1bffc252adf5994df6e0",
       "title": "ZETA VS RRQ",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5d2NZYTBPbncwQUtEVkM2M0lWMml4R1VaMjVmamxwUEpjTGx3WmpUeXdNSWpuZi1TbmI3clJMdURBOFFvSHRnSkFyU29TVzU0RVkzYlp1b2I5TUhRcWdPcE1pOXloX1Z0MXc?oc=5",
       "publisher": "VALORANT Esports",
       "feed": "Pacific",
       "date": "2026-12-21T06:45:07+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "951f9dabf4126224f1e503aa",
+      "title": "Karmine Corp",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQzU4c0NoX1VFNnEwLTBiZ0tFQ1plRkpOcE9zR191LWlPdFc1aEREMzd4UktJWjA2T0pHYzF3X3pTcEFuQ3htaDktS3Uycmp0cmdMWlZ5VmIzVTFTX01obUg3azZCLXR4a0xz?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T06:17:33+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "914e9c9212f65b3f8872f176",
+      "title": "FULL SENSE",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LNzRmN3VoMWZ0WG4yb3BRQUZic0J0c2FESldBRmF0U284RWlpeV9XNHRqYjNtNzdrTjZTNnRCa05KU1pWZ3JpWGFwUUZEUmFIazFoMWtOMDUxQkNCd3BlemdHT050dTdH?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T05:38:16+00:00",
       "category": "General news"
     },
     {
@@ -246,12 +453,66 @@
       "category": "General news"
     },
     {
+      "id": "21e456c53da69aef774c58c5",
+      "title": "SL9 VS GEN",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jMk95SjZXZDFJaDRMZDJTQ1F5clphOGl2LU4tQTVienZsZ2RjWWpqX0NKRllIWFdNRnk4WmFZX09CZDdzX3NMcC12Mk1qMFplSm5yamwxNnZDLWNmVDhLaWl4aTQ2Qm5HUlF0eHZuQlp3WGhZU2FEMkJn?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T04:54:21+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "15ca240d18b88d4f12062883",
+      "title": "BBL Esports",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zNDdJZWUtUVFDcEJIMmRvbXJzcEdVNlpSR2JCZE9WMzJpaU0za1FLUWRiM2NSLTR2SlBTb3pfWThZWFR5OURJM1ZzZ0JHSjA4dlVZaUliZTRBNDhhNzVJ?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T04:19:37+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "170e3d1dfc6f590dab680c7f",
+      "title": "LOUD VS LEV",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CVlFlYzREeGdITGhMcTJoN0VIZ3F1QzI0NDFLRGRoTGdiaEVTb051ajF4bTh6aWgxblJFWlpCQzJkVnN3N3oxeFZ0V1MwLVhwcFZlM3VRdi1HSW52YXpZZ20tODY3NDRYTFEtZzM0aWFveTVPRjNlX0Jn?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T04:19:33+00:00",
+      "category": "General news"
+    },
+    {
       "id": "c5c8a85cd45f5ee65d859acc",
       "title": "Sharper Esport Beat MeatZn 3-0 to Win VCT Pacific LCQ",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbFplZm50ZUtwQjZYOFVYZU40eDRGel9wTjRXbWpkNktYQmo1N0hmTFBvT1pydkZEaHlNeUdXTmtJYmxOallITWYzNWRKSXgzX1MwbE80QXhyOTgyOU91QUNFelctdGU3Z3p1bThINmhzQ0FRdTU1M1hJMTRkTnphV2RJRlpWWEdxU1dBaFF2dmtlM05UbDRBaVNNRQ?oc=5",
       "publisher": "TechnoSports Media Group",
       "feed": "Pacific",
       "date": "2026-12-21T04:14:27+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "b393b80f944e92a363020454",
+      "title": "Team Heretics",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02U3djZkp6OG5vT1FmTHE5MnN3YW45b090SzlTOTNTakI0bHd5RVZMdVNsSGRkcmZ6bnlZeXYtamtDVjRFYk56cnJaUC1laG5ZV1pkQk5VVDJsZWZxMUpFM0l0UDduZWJmQWJtXw?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T04:05:10+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "cdb27ab1d9b2aafaac5076e5",
+      "title": "DSY VS PCF",
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPNzMxRU9qdWhsdXJrWXZ5T2E1SEtFVHBkbU9tS05IYkNDOFl6NFJjV2hMa2NfRkhBbldwRlFrX1ZTaGZEQXBON3FuNGlDcEVoNll3VGxfX2c4eGlCb3hON1ZFeVIxTkNMYWpmVkh2YjNaRTFYSGdLc3NkM3lZRk9qSHNPOEhvTnlTMWN2TWJza2lNS3lkR2VoWS1GUy1weDQ5c1cwYmJZMHFGWTB5MVlhbnA3UUZUSmlfY2VkX0pnR242bVdGMU9oR3Q2V1RPTy1BaHZib2M5RERjZEdiVEw0eURxM2hPWkk4aHZhVzc0RXRqU1EtbzgwN1lxUHkxcWZvVHZUQWU5ek8xV2JMc1VFdENER2tST0V2dlQ2M0xsWWZDdGh1a29iY2xRNFIyRjJQclpFcDhlWHB2cGpzMGo1YkM1UmRrRWRRMEQ1QVl2N25WMU9rWHZmV3FwUUhlZlhWU0UzZHQ2OU93NTVfb3VwVlgtUlZjaXl3QklzV3lCNVNIMTRtSFcxSTVXYkZvSW8?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T03:42:46+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "3871855f0814cdf08298621b",
+      "title": "JD GAMING",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBydmg2NHAyOEowM3ZFMHJPM1hqVXJtTlBxUmUxNUJHcDJ5TGp1Uk85cGJQcnBQeEFyZWp2RlhnTXR5ekJEQlJnUEVhY1lsZmxuZ092U1B5X2xfR3J2LW11OHpXVlI3Z09nT2c?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T03:40:53+00:00",
       "category": "General news"
     },
     {
@@ -264,12 +525,57 @@
       "category": "General news"
     },
     {
+      "id": "6cf07f34c71a4bcc3dbd1a57",
+      "title": "GE VS NS",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12Qlc4UnNIMHZTLVhNYzdFTl8xNlFHQkFWV1hOSkxpR05KeUo1d2lGSXE5QzJ1dzAtR1UzdGVjY3dURVVlbkI2emIyeThFVE5peGgyRmtwd1V3YkhkWHh0aGdsQWQ3NmxUa0ktdFFUNmV4OHF1OTRtQmlB?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T02:15:09+00:00",
+      "category": "General news"
+    },
+    {
       "id": "8fb42eeb817e3ecaccdb8f25",
       "title": "Kaq0qa",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ZbXZLcnlOMmVmaUE5aE4zejVwcE5aVmFYUGw0LVlvcmhHVjE3WVhqYWg3TUhZZmpWZUZGRXVlMHlPcngtNVdZ?oc=5",
       "publisher": "VLR.gg",
       "feed": "Specialist outlets",
       "date": "2026-12-21T02:04:03+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "0a037617b0f90ec1efd77dc0",
+      "title": "INS VS MRG",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HSmFLd091QWduSGFocHdza0ZzSEJGSkRiZ1MyTFRNQ180Z0ZrbVVRNldaMXZVTW5RUXF6V2k5Tm5TblRCV0NVT0c5VjFIYlBCbk5VelRYSVJLWjUzcnI3aUxn?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T01:43:28+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "dd9582dfea8fc85961aed467",
+      "title": "PRX VS LEV",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlOXh5RVNVQVBGajUzYkJzMWdQem1NbEFNZGcyeTVySklBUWJsbEh2T3lXSWFMR0FwVUswaXVpVms4ZnBrX3JRQ3MxelJTcFhrNEtfOGo5aTBaVHoxdDN1cURyazVWQ3kxMXBMZFowUUhYN1BiWlRqTQ?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T01:40:06+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "ca0400307c9d11cfc1c5f8d5",
+      "title": "TH VS VIT",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16Y3kwZDJsblJNSmZGbkJEam5qcHBzVUNuRV9LQU90N1JUY3Y2NVFoUjJTaHBqaDJpa0JNNXZLQ1h4SGRBMHoybm1YUDJjSy1XTjFBMWJOazZubm1zODZ4XzlnZ2ZaTzYzaFVBNVFrTU5HZ1VqbG5SYVR3?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T01:12:37+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "9c7101318b5ecfa69afc1e13",
+      "title": "BAR VS GX",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGWEdydHZKc3h3enU3Z2RLd01kS01ibGN3VjY0TTR0MnFEX19mNDZJZ1VRaldja0tTNVZQVzUxMVpVdV9lc1R3R2lBNkRPX3VKZjZrN2dLa1BGbTRlLVY4OENSc18xVWVwcnc?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-21T00:49:52+00:00",
       "category": "General news"
     },
     {
@@ -282,30 +588,12 @@
       "category": "General news"
     },
     {
-      "id": "ddf08203386dd6012a6f24d5",
-      "title": "DSY VS ZTA",
-      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNdnZ6WEI1bE1ESW9mZ3BLSnk3MDd0b2UyNFgzQVcxM1JTMm9KU0s0MjFZdGt2dHBVMVZGTEoxYlVXenRQdGFJQ0VSWDYwR1FyTnhjWG9kYVlHTjUzYzYwalVmaEtqeG9uZWFCMDBvRU00TE9tRlhDOXVjLUhQZkpqeWdoOHo0TG5GYTBhRC1OMHFiOHVxcks4LXNpTm9tTGpkRnp4V0hvakNiWWs0dWh2Q3dJdkhJajVDRzhLZ19xUFhyY2I2QmthcmdvcTF6LVNnVXBhcmtvTmM4bFZ4SEEyM3I0N0U0dkpEMk9jTjFBNzdxVThWd2lreUpMazNqOWxvN2k3NlRMOExpRURmdW5jbEJLOFJjZ250M1hIa0tCSXlsc0M3VkVHMWRhWEVMMmI0Qm1NeEZ2YXRUZ0o2M1Q1eVc2OWVfeDZYajhTRUJ0WHZXa1c3R0pnSnlJbXllTU53YzJGQXF0amdfQkhVNFVGUm1ESGI2MmZfaUs2dlZhTlFwUDQxZmNOVnFSVlpfVEk?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-21T00:25:29+00:00",
-      "category": "General news"
-    },
-    {
       "id": "35064fefc1d10233d29104b9",
       "title": "100 Thieves vs. FNATIC | SEN City Classic 2026 | Main Event | Valorant match",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YalJWRWVGbHotbm5rNEFSLTZSTE1keE1wVWRTWDRQTi16NHB3aDJweEpmTXQyUXM2cU9ZdUNKd0xpRUljTF9XMEVjbWdWLW0xODAwZ3ZibEVJSlpoUWx5WHhRcGVfTkt0X3V3QTBnUGZIZzR3ZnN2SXJwVlA?oc=5",
       "publisher": "VLR.gg",
       "feed": "Specialist outlets",
       "date": "2026-12-20T23:36:23+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "86ea2455aadf9960efcc69b2",
-      "title": "NAVI VS VIT",
-      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxONHZ3ZV95VkkxX0xqaUFabF8zVnA5QlpxdVlhc2pfVWsyU2N1aFJ5T0tOQjhrZlUyMmpSRW9JMk9JaE1kWlUybFJ2Y2tVanV6RGxfOWFUTWxvcFJPSkRfbndaaTl5MVZDYWJnZkEzR0M0cEtBeGRnMVdvc294a1UwYjhUZnJ0UlBVaGV1Um5ySDkxYy1rcVVZS3Zfd05Qek5NZjRMeFB6bWxHbDJqYTdFY3FzS1lnYnZVcHRwcVV2T3FfUTdSSDN3VGlGNDNqWktNeVpmSExxb09TbEVPWHd2UWdaa1BwdS1Rdkc4SjdDVnpOZEhlbnI4V05rbnU1TkZ3NGFlRlJ5UmRGTm1SVUUxVDdWTWJVTGVxZWRob1pia2RnamNOYkxtcGh1S0pYdS1QNFBIYThyd0JCNE4tLTdtV2JkSFhyNFBqME93SWlvaHpFanFpaFBFZk1tN3JrYkNSWGRJdGhvUHdwSXE1dHc1THRXT0ZPRWU5bEJkUmlzMmh4blBnZGR4NktsU1VuQlE?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T23:24:37+00:00",
       "category": "General news"
     },
     {
@@ -318,12 +606,30 @@
       "category": "General news"
     },
     {
-      "id": "2bb464412fe28cb5085cce91",
-      "title": "PWE VS HKUF",
-      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPOWtxY0dZalpvUkFQcWV5VWcwc0xEdE1tLWt0eEY0SlZlNkYtcWpDaDFfVEhDTzdQZXo0YzJ2U013RlkzMV80Y0dsTHh2Z1p1ZmwyNDJCS0JaV3pWMmh4U2lVNlBjU2k0VDZBaXpKMUF6S1J4aVlwbURId0FRWDN5OG1lUTg4ZTZyR3RScEhJc1pFUUt4bE5vTUxkTkFNcmV4OGZvOXRyQ0twd3JkZ3U1NHdXTkUxOU5LdkY4d2doVS1zZF9QRm1qZUphTFhWVG5QWTVYa2tuRXNCTlJ1a1ZvanU3Y3RwTEVwdzNSTTVGOWxmeUJpV1NnRXVCcEktN2Z0azZrYkxKMFpSTHdBQ2tjeFRSTzBXOVM1YTVmRjY2YXo4d2NCOVVZYWpmekN2ODJnV1d5VktRYkVBWEdScVJsU0lrcVhMaG9YRWpOTENlRTFIV0xsT2oyWlZWdnNiNWwzQUhiZ1RaZ1FWVzNPTE0wRHdqRXpDR1VrZ3VTNFlleUNoQVZ3UFBic1ZZVWpWNkk?oc=5",
+      "id": "d5e8b8e4569f2392f5204c35",
+      "title": "NRG VS LEV",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zT1F0NU1hVTVaMFhnOFpveHBKTmxqek9UMTNzRGhZNlk3d19Ra1FoekNHaTZxYVg5dE5MZ2JyTGs2ckVKZDBycW8tdXFPVVdNVTVkY0FhakZwQThHQzhNSmtDVExWam9IOTN5QnRYZ1ozMU9aLVJWeQ?oc=5",
       "publisher": "VALORANT Esports",
       "feed": "Specialist outlets",
-      "date": "2026-12-20T22:20:40+00:00",
+      "date": "2026-12-20T22:05:36+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "219cf7b5c8573f93baf9d46e",
+      "title": "FNC VS FUT",
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQLWNXd0FHcUhVLUxYVFpPSTNETTJIaHQ4SVZkS3lLRFBqZlQzTTB1czZhd2FCVE9pMzQtV3IxcTZ6M2F1LXYtU2wwV0tNQkNaLUI3REVTMkVKNXJMQ2hHTlhmWkRUc2hjcVFCVDBnQ0UySXctQWpkVnhwUDZRSzdNOV9PVXFfT01XRFpvQy1xSGNtS3dOQWpncEZCMEtjTzlRMzQ4cmNzWGNXTjZvMG85XzExeWVDSHJkSTFkV0tXYlhpcE8zMHZtUE1lbGNPTWthNWE4eUVTUk5ySU4zTldFczhHUlAyX1BGdHZXNDl5c29weW0xSm0tNXNidjJxNXh3UDdMaHdoYklWT01QSEVOazdZM0lRcTU3QWh6VVk3Nnh3Q2lycWZGMVhYc2x5UHZCU0FYZjB1ZHRSYmZvZzBMR3VBQVpQc2ZrdVdEbFNISG9oLXpsZktXczJJdDc4WURrQUZrN0dPWXdGMTdnUm5yd0xLYXBGRUI0NUJRalNxS2hNSUl5Zl9MTE54Rk1HRFU?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-20T22:04:49+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "5ea63e7d539a6a216e805328",
+      "title": "KRU VS LOUD",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yR2RkT2ZDTFBIOGpIXzhCUWxJb1c5dkhyYk56MjVyQWhBQWNrSkk5dkE3MXBENkp1NzJ3VlRoRXI1bEtpUWVSQUlqcG5Ucndqb3JIRXBuOUFVY2wyQXotWjk3U1RzRjdvQ0E?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-20T21:59:29+00:00",
       "category": "General news"
     },
     {
@@ -336,12 +642,39 @@
       "category": "General news"
     },
     {
+      "id": "e3e16a9ef8373d45190769d4",
+      "title": "BOBA VS ZETA",
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOSW04OE9kelpwQ2x0Yk9ablFyTFU0bHNUeWk4NkYyZmg4VnJZRDV5a2hIempYUXZ5MnF2eDdTMWJ6N19SY1c5Uk9aUjA0Mm1CUl9xWFZzbzlLNkc2WXktaWJvbWludmM4cW5kN3JnZHEzaHFqQThsZEYtanVGM0VHQzBldWg1anF5cjk0bnJLT3Vpd2pGa2F3NVY5MEhMYTVMZEczZ3Y3SThDQ01QUHB5OF82RFlSb3ZEd3djdmRvV255Z3RWSXFLWk5fYlN0bU5IbUVGN2Z4X3llN3VaWFNzU01MdDQ0ZkNpd0o4SjN0blhLOW5Hby1US21sQ1JPUjFHcXpmMGZDWjJPWFhkWUhRem90T1E2WUlDX1pGMF9nSTBwQ0RYNUhSRjVOUUxKX29mNTFoc3NYTVBhR1o0eXRhODJXOXU2YWk1em9WYmxPZ1pwWTl3QWluMXlnQ0o3em5JYjE4MW1IWTNUZXUtbHA5Z3J6WU1yakticlc1NkpnQ0ZEdnVpdEx0eTR4NEhaSnM?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-20T21:40:16+00:00",
+      "category": "General news"
+    },
+    {
       "id": "299593c65612ce4a70eb05ec",
       "title": "C9 VS LEV",
       "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPUkZJS1JhTWc1Vm5nSGVpTDU0TFB2eTF6bnE4NWFLTTZ0bDd3UUhYd2hFV3JhSjd3d3A2TEs3eVZOdTlFTHZNTEFGLV9BY01BMEpMSWRZQjV3TDlCMWdYeVZIRmkzdFFReXJfOG5ZVExJb1Z4NnE3SHNsNldZQnM1N21jd0ZOc1pEd2RXVDBOUlV4eHN3Z2Y1NU5ZUWNqR0RBR2d3clplX1BfeElXSTZqNUwtcC1pdG1mTkFIRDNnYTN5NDZJNU9RaDRuUEdFM0FWQjgyamU0MkFkeHlZUWE4NnFfUG11cldpVnlpRktHOS00ckxNTEJINVBtc3JTZHY4UnlrejdRSk5VNWlHWG1kdF9MVjRvR3FkQTFHeDlPbzZqQ1Jmb3N0ZWpFNW5aME5tdXZFOG16OVViUktuY2RfaC1DV2o2MHhrOVhYT0VQQWFudTZJRWUxS3RIckNqQ2JMNTlMVWV3dG5ydU9yR3pjdTlsWnh1Q3A3MnRoQkFhQVBNZzNueUJBYmFWOG93RFE?oc=5",
       "publisher": "VALORANT Esports",
       "feed": "Specialist outlets",
       "date": "2026-12-20T20:44:29+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "225361b73668846e6a1084ba",
+      "title": "TH VS KC",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5MTGw5aUx6R0xzRE5NTVkyT3RXWG5nUGpqV3Z4OHhiSWVJM0N5WkNTa2J2N0NVV1FaQzVIbTh6dUVtVVhtbDJTNUVnRnZGVUVtV0F3WFNjWlhCX09Ga2xJblRQWWNMWnNwdHZ4MlhLRW5TWjdDUklXYkFR?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-20T20:31:37+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "ffd283e6539a7a3c654ba868",
+      "title": "RVL VS BME",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SVWtFallfZHNyYzNhMzhxaUlWQkpFRDExQUJaX1ZUN2lJdU9yYk9renlfcTJCdVVrcFEzUDFVSU80bndCOTNZRkVTLUcwN1hrby1hV1JublZJRnMtVjRXdlQ5b3dBXzhnSFE?oc=5",
+      "publisher": "VALORANT Esports",
+      "feed": "Specialist outlets",
+      "date": "2026-12-20T20:02:45+00:00",
       "category": "General news"
     },
     {
@@ -354,6 +687,15 @@
       "category": "Roster / organization"
     },
     {
+      "id": "edea4683e2a7271a0deacdcb",
+      "title": "Lazy Sunday Tournament #1: Brackets, Groups, and Standings | Valorant Event",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tNzVpRDg2dS1NQ1NPSXZvT05qMGk4LXJPbk9EMVN6ZXZyR1AtYjVQT1dyNzJHSU5PckdJcnk5V2VCM0diaVVWTkh4Zk9zQ0RNMW5KdXVkYUFreFZZMDVjY0kyTWU?oc=5",
+      "publisher": "VLR.gg",
+      "feed": "Specialist outlets",
+      "date": "2026-12-20T19:05:51+00:00",
+      "category": "General news"
+    },
+    {
       "id": "ea6995a420dca3e59faa5101",
       "title": "Regular Season Groups | VCT EMEA VCT Challengers EMEA - Stage 1 2022",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYUpuX1g1b3htc0pNU2o3SVpJVHFCcGdiZEhIblF1LWRaSXl2OFFUQkFQS2lKWk9yTmNRSFNXVzVWOVJSNUxIa0VsbGhKUGpYSUlFMW55MGpTVFlRODNkVVdVR1JzeFV4OXpwZHAxVlRpS2trZE1FYUxqYkNHcWpjLXVBbENyMDAwM2FuX1RKeTFUdw?oc=5",
@@ -363,12 +705,12 @@
       "category": "General news"
     },
     {
-      "id": "9ee72c4bcdd2ae7bc803b1e9",
-      "title": "PRX VS NRG",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9iZEs2UHo5cDVFU3Y0bW0tSDgzM29hSjllVTVaczVyQnpTQ01EXy1wWWFKNkNJc181djhudWhhbFFRTDBvMXREbGdVbjBWNXRWa2hfRXNxMGlad1N3OExZZFUxWG9LZkJ3Q2xSbV9JZEJqWmpsdmZQYg?oc=5",
+      "id": "13e1ff3961ed43b9f63bc7ff",
+      "title": "ASTK VS NSP",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWQkM1ZVVnTm9ZN1AzanVFb0UzdFFtaEFkOXVpMzRMbFA4eXNpTVdJdlpqeWdpZkV4blh4OXEwVzEtYUN5SVhRT3AxYWVDdWJuR1VqZUhRU0NvWkNiREVidEg0QjRJdGdndnd5di04V2Y2eDdQeXA4NFhn?oc=5",
       "publisher": "VALORANT Esports",
       "feed": "Specialist outlets",
-      "date": "2026-12-20T18:38:38+00:00",
+      "date": "2026-12-20T19:02:05+00:00",
       "category": "General news"
     },
     {
@@ -426,48 +768,21 @@
       "category": "General news"
     },
     {
-      "id": "4316bf7e217629cc5a4af8bf",
-      "title": "M8 VS PCF",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05ZEhPX0t4VGRyRWYxYzJKRkZ4RVVOb3BGUlhDemg0TVBUZG5FbGtGRG9WNUlTaGwxZ3N6cjY2Mm5uaEk5SHVmWEgtU3doSFFUVzZOS3NoMmdWc2VBbkdxZjM5RXQ1TVBmX1Z3SmFra3pVemxyakNXRg?oc=5",
-      "publisher": "VALORANT Esports",
+      "id": "96f98e99567fc15c2f8baabf",
+      "title": "Any Questions Gaming vs. A Team | China National Tournament Season 7: Finals | Playoffs | Valorant match",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV2VzVnNsWWhTZzA5dGRFMFF6a01RSkh5SlBDeFNySkxoLTV6YVgtM3NUUm1namwtMVRGd2VTemVrTGVXb1doS0RsQjVia2NGTjVOR09Bd1E0UmViNkxpOHB6Sm90RFVScERNM2dPVVpIeDlOcjlBN3pOdnRHYmJKWmNfcnFhcGdJcUxFWFM2RHJDQ1ppY2R1cTJYa3VINHcwdlFB?oc=5",
+      "publisher": "VLR.gg",
       "feed": "Specialist outlets",
-      "date": "2026-12-20T15:29:17+00:00",
+      "date": "2026-12-20T14:30:15+00:00",
       "category": "General news"
     },
     {
-      "id": "db259774f7637dd99cf9511b",
-      "title": "FUR VS PRX",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XbW45ekpXaTNEdHA5ZTUyckZHeEdvYzVsUUZLZzBlZ0U0WHdBck9GeFNvM0EzakVadmpVRVZELVdrXzQ1Qk9vV2JNZHhCREJiZDlTbUN3MS16NDRJeUZCWEV6akxTeGhuMjlKSUxVdF8wZUx3WFBDZGpR?oc=5",
+      "id": "a89213657577e5027e7af517",
+      "title": "KC VS GX",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZMDJDU2ZEa29rbW45WEExekpEZVVzNW1TQTNXcndLdVM5OW03OUFWUmpmM19SMlJZeTdGOHBsd0p5eGdBdkFyVEM5eHBzdVZHdmJNejFoclJmZTdPY0NUYnpGdFVJVjB2anFjV2FaeGRqTjRCSExkY2R3?oc=5",
       "publisher": "VALORANT Esports",
       "feed": "Specialist outlets",
-      "date": "2026-12-20T14:56:45+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "2cc5ec97fff3cc967304aec4",
-      "title": "SEN VS C9",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyRk0xczk2d0oxaEhJX04tNkx0RVBkQmpOeUllUHJJN3ZSNExJRUFoSXh6V3R3UFExVjdSWVhELU9iQXJnRUtTNkpYYTJnMnRuejhTUGN0TlhONkR4LTlOVkFacm42eUp2QjFpT3Rpblo2VE9QT1NSeg?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T14:03:26+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "609e6dc5c5eec4cc47b74919",
-      "title": "FUT VS KC",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aU1RneVBRb0pLdjJtVFY4a3NQNzZXWGdOM2MwT2Noc0FrZHk0RWlzWlJ4MjlWeW9jWEtQdHVzbE83MnJTTHJIaDk5c1R4QmdtSzZ0dmlEYXhSM1JYeElxU3U1Ujl0ZnRXb2M5N2NTZ2E5RHlIRDl5bjVR?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T13:00:35+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "22c41fdb2a2808422db07229",
-      "title": "MZN VS SP",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMTGhlOUJ4UEJ4SlduWlhIb0QwQ0dNZzhlSGpfek5xcEx2VnhTNUExVGJ6YjZ2OWY0M3pfMTN1V2tZWkdNVEZWVHhWNUVJTWI2UGFQNmF6cFo4N3Y5djFTLWxEZW1sc1M4T0E?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T12:56:48+00:00",
+      "date": "2026-12-20T14:04:38+00:00",
       "category": "General news"
     },
     {
@@ -507,6 +822,15 @@
       "category": "General news"
     },
     {
+      "id": "34e93b994eb7861f14671cf4",
+      "title": "My Pickems",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1hVjFGM2VhRzhoQ0l0NUN0cVZYa2xSQ0ZTRXdzYmNHYkE3eVBhcGpHVXZzQU16Mzk0SzhzR2FmY09nbGNFYlJ0M0JuSTc?oc=5",
+      "publisher": "VLR.gg",
+      "feed": "Specialist outlets",
+      "date": "2026-12-20T11:30:14+00:00",
+      "category": "General news"
+    },
+    {
       "id": "d9d02151770775686cc9a177",
       "title": "GEN VS RRQ",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wSGl6bHlkSnFSb3ROR1dyakNtc3RVa21oVTVOVXNUT0tTU2NHSVFQaGt4ZGItRE5Jdk12a2VLVWxJN3NmX3dvY3lTNHFjNEd0cm9LRWZRSWlpc1hPQk50aHppRVByb0YySkRPYVdnSmV0RGE5NE9wZzVR?oc=5",
@@ -534,13 +858,13 @@
       "category": "General news"
     },
     {
-      "id": "84598ed5953852739d5f71b9",
-      "title": "RID VS QTD",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxazFuc2N5NVJjTEl2Ti1ISmlzWHBNTVl0aVNZM0dnamowMmpRdXE0R25VN3huNkQ5RVg3UmVTSHNRRjNYTjVKTkFFZE9ZbVJ3NVpSajFRTFhYb2tvTll0MWluZ1hGNnFFUENPVnFVaHhNX2hkZlhZWWdn?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T10:32:36+00:00",
-      "category": "General news"
+      "id": "5a95a8b5c880d316c8373197",
+      "title": "Sharper Esports become the last team to qualify for VCT Pacific Kickoff 2027",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcVAwMHlMSklSMGtQSll4NC1sa3lNRld6QXFScmVSU3Y2NWJPakFEb1RyU2Y3ekdoNWVibnRfTG96ci1tWXRac19uLVAtWlROTnh2VEZhOHEyX1BpaWNxNGNNd1k2SXJQZ29mMFc4Nk01SzdPVnFfMFB6ckdmR1hRVXZrM2ZBMjZWc25uQmVvdnYyRktsTUpzRU5xVEhTenZIa25oOXRNck92SHZBazRBN3BPUjRIN3BsOGZrTw?oc=5",
+      "publisher": "Sheep Esports",
+      "feed": "Tier 2",
+      "date": "2026-12-20T11:05:00+00:00",
+      "category": "Competition / results"
     },
     {
       "id": "2275651fa2b7d6d5844a77dd",
@@ -552,48 +876,12 @@
       "category": "General news"
     },
     {
-      "id": "c3913783d54b9bad1fcf1d6a",
-      "title": "WOL VS FPX",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kaWxvemRkWHJDR01qRGJhTWlKUTJqWUNyUWtUcGxFSG5CNURhekc2Z285YlpmamdFaXhwOEpaTkVlSV9uWmFpSUh6NW9ITENoZUhmWGRrVUZxa3hIUzV1NDNTYlg2X21aQ1E?oc=5",
+      "id": "d6f54df4d84cd8edffdce211",
+      "title": "JL VS PCF",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmVnJsdjBIWHFVNGlhUS02OVdWbXg3anhOTzktNzBiUDdpOHdDcDJFeW5QN1Y3TzVBWWdDcUE0WEpIXy1fcHNJTUpUMGhveFV0bFNpR1d1S3J0N2ZPcG1pWnE4NVNNR3RjREFhcGtBMUpTWFJOTlRvSU1R?oc=5",
       "publisher": "VALORANT Esports",
       "feed": "Specialist outlets",
-      "date": "2026-12-20T10:31:52+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "e51cd1eabf9df95853ba1b6b",
-      "title": "GMX VS VIB",
-      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQLVg0N1R4My1yYzlYMm5GNXZWN3JDNVBVM1NpcTVsc3VwekNoc2xsSkR3cUJhS2xyMUplQlc5Vk5GaHlNRXdoQmd6X1lSR2FCQ1A2WmhBbm1DOUoxckNoRlQ3SDlSb05VODhJVG4yTEh2MUJlUWFoVThpTnBrcWlfWkE1N3dRMzBJbHJkU2ZEQUlKTEsySUFHd29XeW5DcDFMWGtuOHhVMVQ1QXdGMXpaX3B4UENGZUw2TzFPd0V0S2w5RzZtelF0Sl9QYUs0Wk9WMnZuWlJfdE5nVnJWbGh5cU1QZTVHZTBfYjZUNllRN1BYSlVudzlXY3QzdUthekFyR1BYeGkwS1BoeGJQdkl2NnBzZklIR3Z6Q1FsUE0tU1ZRdmJRTGw5Uld0NDJ6clhXTkpTZy10bDJrWXFTdzdkMmdGbVlDTzF6ZWJQN2lRYXg3bGMwemtHUXpXTW1FUk5MNXZTYVJKbGNab2lJU3JTS2laMHNYbzYzeUI2bEdGd2xGTE5uQzhsZTBwVmhmVnc?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T10:11:32+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "6e7ccc697902b7eedd066399",
-      "title": "TH VS M8",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sN3M5Nnk4YlZzaV9oT1NWaF9PQXFrNGZFYi1CSXVKSnQ5NUVpbGJiSWF0dENmQ1VkV3JMeGhTVTh5dlRJQ0Z3bDltR1dubDMwTWMyQjdzZlcxanZrVGg4NUUxOFNyMl8wYlFteUVkNmlIdjVkM2ZiNQ?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T09:20:12+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "85360613db866aeea8c02d77",
-      "title": "YFT VS CUBE",
-      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNUjREOExtSWdWMHRqR2N3VFB6TlkwMl94aG5PWXRSZV9LZklVeE1QdGUyd1JTejRtaHd5T1dKb2wxZGNzS040N1A3enJoUV9NZExQVUtmS3hUT3llOVlZV2w2c0tRSHAtdE5ZTklzdWpJUGFQcWdTdEMyUG1BeVJkVUszZVlzSEEzdTJ2MERSYkhDUGh1WHZNdHhLZzdLMmRQWEVWVU5nSTFNSUhOeDRSVE1UZjlJRkJhemFPajZ2Yjg5NkVMT2I4WVBJQV9UdGJlQUs2cHVycEx4dE5KcVpXMHpwODhUUTZSWjRxMjBnd09ocVpMYVd5UGphdm1NMmxySTN5U1RzYUQtYzMyX25TZjhJQzBGYXIxNzNfVTRNQU9vMExDcUUtbUV0Z1dobkdvd3J4VG5rTGhneS1tajhYdzBya1JlZFJ1TE9zeUdPWUlLYzh2RXpYMUgzempiQmE2R0RnN1RvZGlYb1JXS2RXSW40d1ZCY01WQVEyYWJmSktERkk5RmNzQTkxWlhUSTg?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T09:11:32+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "565b9a5716060fed0b19b545",
-      "title": "Sentinels vs. FNATIC | SEN City Classic 2026 | Main Event | Valorant match",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wbjFpQ2doZk9lMkFGa0RiZkxUV24tN002SFk1Um9Db01QZndsMXhHV2NXQU1ZcTdINEVpRFNnOFJTVkIwUEh2S2E2WDlQUWpnRWxSZGYxTjU4dGlDamRUeDgwNEtwRnBvUFZ4SHJZSkxSRmlLM2l1cUln?oc=5",
-      "publisher": "VLR.gg",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T09:07:29+00:00",
+      "date": "2026-12-20T08:33:47+00:00",
       "category": "General news"
     },
     {
@@ -612,294 +900,6 @@
       "publisher": "VALORANT Esports",
       "feed": "Specialist outlets",
       "date": "2026-12-20T08:01:32+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "849f0049dd6fed0e2115016f",
-      "title": "M8 VS KRUB",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Fd1R3OTZ2Ykh6Q1YybGRoQVp5ZDROQzh5bEh4N0dqaXNMbmpZRDBJSXEtX3NmQXR1aE1CVDdpdnp5SDBNaWdnS2xiSmNZQ1VfUzl0elQ3YUI0VUNVYVVHb1FCa0pVeFkzZHZDRm1fTkVpUWthbWR3SzBB?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T07:22:24+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "d9cb6c11bff80f582677e574",
-      "title": "NS VS G2",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1DazA3dEhYLWFhRWM5ZzQxWkNqdnRLUW41REtxRHUzLTZrSDB0SmxfYnUxX2ZMclpPeWt0OF9CckM3RkVOcjJCNnh0akVIdVRJTDBmNlJfOWhmVGlTUTdpdndYXzVjLWJsRjE4Vk9XS2RiaFg5eDRBaQ?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T07:22:06+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "faab374ec9c6992a537e4ce2",
-      "title": "VL VS RRQ",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NZ0QyblpZdWtBcUVodzJEbnN1azk2NkxFdUVjUVdJcXhqZ0V4TEVLYXhkVFFEWllrWVB4ODIxbHF4T0NDYjVwb242aWhJMHFzODBRUlJDM2E4bTR1SWE4SDFuUzk2dDdZWl96SEJYMXRZTUZMbjRTWkZB?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T06:29:26+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "53dab399953e8cba5502c12a",
-      "title": "Crazy Raccoon",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wSVVFcmxpc2tjUGh3elB0NWdGd1JNekdNRDJ4R1AxeUFDMHBibXNzdkc1SGh6emI3c0tLYy1GQkNscmpERlNMR2NobnVUR0VoVFJkcU1JVjF3TnlmMkxUNkRwckxPaUdkVFN3Rg?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T05:35:41+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "70abda792f8fec98709509f2",
-      "title": "NBG VS NRGA",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zcGxQRXBISEdpRWxlM3NYNk9jZmpac0R3ekpESHpaLV8yWGZ0d054U1VKNGlwRVFXQ3Y4eml0N0daNjUyU09VdkdPOUE1d3ZuMU1TdHFJQ0lUOEhHbjkwenRBMXdmVmRXWHc?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T05:28:23+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "6997ed9475c75dac7f9423c3",
-      "title": "FS VS T1",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JR0xMSHFtcmZLWDN4N0U5Q3VqVzZZbHM4WGVuRHcyQmx1U1dSRFV6OHdESjZsbnFQd2g4MzdGT1M4c0U5RnYzalZEdTVfX1l5VExLUUV6NldwdDdxQ0p5aVlLV2l6d3hjYlE?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Pacific",
-      "date": "2026-12-20T05:04:22+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "4c077e730a5dbe6fc3c24815",
-      "title": "NRGA VS SAD",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kNmJFa3ZiUWFGbjhUUEhwV3czLXhMRS1hMDktd0owYjFBdWRTV1d6V3pDbXJoZXIwZjV4eVI1R3E2UVZCaHZtXzZlSVdXRXlFS2lfRmNoaTgzRjI1aHRDQkpDdldNR2pLT1E?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T04:23:41+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "f5c5b170ba5083328a6e5c47",
-      "title": "LOUD VS NRG",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aMkEzZTFDU25zSnlQczY5MHJkbFBlMld5NkZKeDRVc1lyWGVjcFZGM1hfVkVmNllNTGFGZE9HQUx3ZFdDb2NjdndGeVZQbkQwMjhKbDI5Zm9KZGJ1dTBPWkFLUG5EZ0U4UkE?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T03:00:06+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "0b6b5cc2cf45babb89923dcc",
-      "title": "JADE VS BME",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWTU5XcWtzNXhaNnlLQ2U1TFZYajA5NUczYVZjYld5T3VXeDhmMnB3Y3k0YURGYUMwQ196RWJjU281WHlmQXdaR2NhbkNoUFFCX2FxWUtsdHYzZDM2eVYySG9rR1o3U2ZGdUE?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T02:33:07+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "db8084deb7141207d950c868",
-      "title": "VIT VS NAVI",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVelZEUTlWTWF0blc2R3NRZC1OaG00M1o3SGhRVFZQRmV2enRUMzFwN2JRblNIdjVIVVNwbk42enlSLVBRSmVycmkwdVJ3VERkRjZJVGY4RHVjakY0UDRPbGswQXgyWktWMTgwM2V3blRLcVRsZXVEdg?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T02:04:09+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "5d3431f2d76681f844fd252f",
-      "title": "M8 VS SRG",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zWmZxMTUxcmlDNFkzcmFLclpydnprT2F6a2duMjBNZk5xU1I5WWkzeHVBeWVYeURualA0TTFac2paNF96VkFwY1R3OWMwUnJMa2laMjNuQXJTeW1qdVRCVnVlS0hXSWNHNW5jRWNONGJXMkt6eGpmMnV3?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T02:04:06+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "0715cb412febfc71fff0834a",
-      "title": "BOA VS MOUZ",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pTGRzdEYzSVc0ZTdRZVN4NzZyNEV5XzFkRFRXYVg0ZEZLQ2h3ZkNOVk5iekc5SWVVc2NyLXFPTXBUaENFVXZJeUtBUzY0Tm1JaXZUcDhGa3dMTksyVkY4T2gwXzBXSnhNNUdjcVRzZllEdXlFLWhpQXB3?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T01:47:47+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "2fed37eed315799a34462df1",
-      "title": "NRG VS MIBR",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0MTNXY25QYVNScHY1SU9MeUwwRk42ODBHVHY5ckJJd2xJY0tSR2pTOVFRLUhLckRCSTRTVThEajd4YTRseE5LSnYxZHdMNTM0Mjk3aWMzYWMxcy1wekNxZFRvVnJfUERrV0E?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T01:27:21+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "64e10380a61e023176d48e20",
-      "title": "MTV VS NAOS",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYU3o2Ti1OSVVCSk9RT0hPbHlIWURWaXB6ZHZGNUxiUWVHVnlhaWZEYU4ybHBLXzg1c0R1Z21iMkEzMmNYcVNSZWRORnd2SVhSdW1BWm56aHk0aUJFRzhvMDhzNGdreGRPdlZ4b1ZSc09SZzlGbFBZdWN3?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T01:07:24+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "675c76b8d33a901482137952",
-      "title": "TH VS PRX",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9VRFV2T0lvXzVmOV9zeWNudlRXOWFkTEZYcTAwa3puaGJLOGlOOWNMZ1BXcWs3WEtYblJlckx6Z1Z5dWxmeUZsbWhGdUs4aXZjR0k5Rm02M2FCVjJwRmFfLU0yWXlOOXpqYl9oNjVBT0tUUEpBbUFVZw?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-20T00:24:20+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "4ba0962437fbde7ba8d54eba",
-      "title": "FNC VS SEN",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FVnFXWERtNF9DZmFoVkZUMjJ4UU82ZjF2QUxUWUxXQjNMQTZuLUpSM3U3QWc2dG1rSUpYTXdGTnZTOEpLYW83Xy1VMHBDTENYZ2hhQ2JDU3pqeVJCam0xR2l4cDJpdGlRWjZJQ0VVV3VWam5HQ1NuZw?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-19T23:59:42+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "d212b5ce52d5d0e14b0d6f4e",
-      "title": "LEV VS G2",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94MjZLQlZQWTdHNkF1b2U5NHd1T2QyMzlvSE1xV0RKcTdxOHFhYjFDMWNaWl9BWkZzUmp0czJWNUhxSzVxbnl1LUhfUTg3WVdDbUN0LTlSVEVvcy15eHl5SkpyZ3gzbm8xOVE?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-19T23:28:47+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "6cf07f34c71a4bcc3dbd1a57",
-      "title": "GE VS NS",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CZmNuX1A1dHo5Z1lLbHhhM0dZMlJIOWRCbmtZRFZPdy1STmdpb3VnM0tKbjQxQ09JM0RSVVBMUG1RWWZsRFNnRVRaMzlJb1NKUkJ4NUhFbWgyQmI0Y2FqZjBTX0lZcHQ1Z20tOHIwdUVkSVo0UFFtY2h3?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-19T23:22:48+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "386de66a16372d725585bfec",
-      "title": "C9 VS FX",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UNUZNQ1Q2ZmstYmhwZ053dFhieUNEOXNONXBGZ2lLWEplNjZMVTJJOXZKVXVSd2RURUJOZy1jU1lveW9Qam1YZjF6RWVxZnE4TURfck9scW5jU09zbkRvVnpZZXNyaUNtTGVmc09ITUhmRmlWTUpNOVFR?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-19T22:32:53+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "9bee02c425a01998e1490364",
-      "title": "Nongshim RedForce vs. Rex Regum Qeon | Gwangju Esports Series Asia 2026 | Main Event | Valorant match",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLUhqOHZLbzB1akJ3WlR4dW11LVRUdF9Md3h4LTlhdXBkVmlQRWk3blB6ZzRuOVpSRkxuQy1JMEYzZHltdnlEX1BqSFpEa0k2YVJYT1QxMWx0XzhpM256RldKVXZxXzRkWlEwaTBjaXdmZ1RrZ05aakVOOFhKUko4SHJYdVFLMlozZHAxUXV2UVR3QmdmZi1PeURjZDYtQQ?oc=5",
-      "publisher": "VLR.gg",
-      "feed": "Specialist outlets",
-      "date": "2026-12-19T22:16:40+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "869bf82d4e2b270ba9d6b3cc",
-      "title": "DXG VS FKS",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pejBOdDB3WkkxUXJ6cEFXNlZhaDhpN0cxWUwyeXM3QmtEM2tSc0pXRFg0ZG0zOG5vd3BaRTFpS2dJSXRDb0ZNMEpyLVlPNG45TnBsdnFkUmtLN0YyRUtncUYwWGRhXzhLcmc?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-19T21:56:22+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "4b690449684159852eb0eed8",
-      "title": "WIWI VS FSU",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JQ3lLaHdyWmktOGJSNTZiTTRhN0Y5aUNrSVZSVE5vdnM4aF8tM3hwZzFqbTU1Vk1wSDFyc05iSFZpMUFjSUtNR0JaRzh2bXBqaHlWZ0lZOU92SG9xTTRJcE9aSi1kVVFTcEJVeU0tSFZGcl94a2dESlhR?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-19T21:28:00+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "2cf748de3eb793e47e17a63d",
-      "title": "RC VS QTD",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMVDhKSUlIZ05VNFQ1eklGRElKYTZMWnRwb1dPSkYxdTN3RV9iNnBlbTFwS294dThEaldqWmdnOFNndnhiRXk0UVNlcXNrbDFhODZ4YS1uaF9kTWJfR0Jja0JkRGV2SkJ5dGc?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-19T20:01:03+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "0654d4c96240d37aefd93ac5",
-      "title": "SZ VS MRG",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mc1hBTWZzNUhyTWRUd0dMUWpaTVRJOGVpZmJYdVU1ajlIQ2hoZ1JXQVFINzZDS0dCdklVaHNpTW55aGF5UjNIZTNYT2MtU2Z3TGFPQ0JYdjJQS0l2MExmalNFNzMtY2szSmc?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-19T19:59:59+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "0f72ccf87707082d638420d8",
-      "title": "GLS VS BAM",
-      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQVXhIWTFFZG5JWEktOTI5N1p1d01yYjBWOXpmQXhkWmlXSkpSTnUyTGhzOHNnbUloeGVTUHhUak9ISDJXYzRJc2pRY3FmUF9MT0NmRHNHSkEzY3BJYU1YbkVHdDQ1Wk5YNnZHdzhTZE85M1djT3diQVZOa2JpZzdIU2JTcWJuZXFjdTVxSGVqWWJtN0lWR1ZfbTFBVWl5QTNpbVdDUUpiUkNYek55QVpVVEJ5U2JlRmlEMnRlU0lYQ2xqSlVhcGhENHBkekViaW9tTGd6aC1KOGhYWHJqNVhiUmE5T0Y0aU9xcG5CRlNjajdoMUppeTNYT25XR0wxYmpMN1IxTVY1MUtTcG5jN1Q3YkZQVnlHWktWbjBXT0NjWGRNb3FCZHRTZjNsb3pIbUlZbFc5SVdFLTJOb0lvUEU2M0pyVlBYQno1Q0pVd2xnd2RoTGctWjIyWU8xY1FTS09DWGcwMnVkYVBETUF6a1liX0puWnJnMmc0T3ZSY3VnS1c2Y3NDekVuSUhHTTNnY0k?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-19T19:41:18+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "093a581fbece51ce7c5600b4",
-      "title": "MIBR VS C9",
-      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNSlJqRF9wR1JsMExfMGVLYnhVZGE4WWVqNjVHU3ZfeDVjSDIyNGtISWI4U1haSmd4ZGFxWDhuakt3aDlIYVFmY1NlN0J1ZFhlb2R1eTZYYjJzdVM1TldXV1VLd1htWVNQYkRsX1dfalRqSWNnNlF5TXhwSExVZHNoU2xMUXVDZU1ZcGpaOVFlNWZqSnRTc1NUdTBHNUNWbVh2d2lVRjVCdHhISFIxRnpfeVBWOW00M180YkdHN1R4STQ5ZkVIOVA4WWxwNUVKcG9Qa0wwdm5Sck1qWjBaaWNTb1ZnUVJJMzVlUnFxRVNmTWxFTGp3Vm00b2JDeFozVmdWN3VQS2FCWGlHYk1MdU5RWklRVFFvUlA2VE5xRnhlRC1IX3BjNWpDOTlmTGRKbTUyVVV5WUpHT1RIR1k4N0ZPZkF6UVFRREJoU2Z0X25xUkd3aDBLQUdpajItaTJZc3Y2UHFLWVlSRXpNWGx2d3VhOW5xaTc3d2JJazlfX3N6VC1ucVZGR0Uxa2c1c1g3bTg?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-19T19:38:40+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "561bba0d916e0010fd772b4a",
-      "title": "PRX VS TS",
-      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPTWN0MjNyT3JfVjZRQ1VWTWZhcWRnZENQZE9zSU92RHhya0VYN0JrUTFRZ21DdElBUG15S0E3TlB6V0N2bHBHU1BlWkdvMWlvRzFhMHJxejJKM0dOV0pNbThLb0pxTWFGLUF3NWxWcjhYU1dmMHd3UDc3a1A5R0RwNDhBVFVQaFFLeFdrUmo5S3hZRTBDWVJrbFI1aF9UMnBKRWFoRjRBQm5Rd3hhR0U4M3dyYkZvNEN6RWhhXzQyajVqdFpZcHdiWm12aUF5YUZMcEJGOWE0ZXkwOF9BWHF0VFJiWHl0OUd3d25maGVkM3hJTDY5ZzlyWnkwaGdUbTNCR0hFUEZidDVieVREY0hWWXJzSEhKRXJvQW9tcHhLenZBY1k4WTZqWUtoWDN5OWFOeGdFdWE4LWdxQlpMVHlrMjJzMm8tOGc2MmFmdFBfUUU0bFhxaUp5OW0wVWJYeVlRZXBjbTJNaFdWT1ZmTFBCdk13OUpvYXRuUkt6dnBXamlwTkE5OF9Lbk9aVWFlcjg?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-19T19:27:49+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "f24330990ae0a9ee17af7e74",
-      "title": "NRGA VS SRB",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LV0ttWVF1aHBrX2dNQWdjOHpDcU04eFZuMGNOT0o1R1lMMWg3ZjRWZ1BhbjhCOUlpZ2VWREd4N0tVdldWakoyTXNBaE5qc190UXZQU2xaOXdOc2VKdVFqbmF0LWx6OVdoTkE?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-19T19:24:30+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "0ee56a2ca340a128d91f2ba1",
-      "title": "YFT VS EG",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5MMThjb05aLUw5X01fSUdKT1hwSDQyUXFtVGowQ0h2aUhHNjBBY2Z5Yl9RN25UZm1FWEh5d2hRX2hYUERBOGgyNUZWU2NiQXBrVDBWZTNTREkzdWkxOUdTb1FqTjZ6Tnc1a2dMMFprc0lnMVk2Sk8wSEp3?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-19T18:26:44+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "533a023c1d08e410029f870d",
-      "title": "FUE VS STA",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GV25vRjBoOG5hQTV2YkpJUF93QjliSXo5Mm5VZm5FWTJ1YXpMZ2ppNUh1OVVSajBrZHI5cXFvSTBpWmpMVXh4SWhzVmhwS2U3U3VBLVVqdFdzOTQxY0VncXRDMVhRQnA4WUE?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-19T18:26:34+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "924b808f8ba5e3d6a7ef42e8",
-      "title": "JL VS EF",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYWFNZOWNOZjI5MzY3UlZmUXVBMHkzZ3ZmTHl0cVk0Ym90R2ZEWUFTWldDclJQbTd0VXE1NGttRkUzeWZXb2FyUk9ac2VkeTZFVTFZbVhaX2Q4QWZUcjl2bWFWejRRUkZHNVE?oc=5",
-      "publisher": "VALORANT Esports",
-      "feed": "Specialist outlets",
-      "date": "2026-12-19T18:01:59+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "98c2fefe0f40caeab33c3e6c",
-      "title": "Sharper Esport beat Kryon Esports in VCT Pacific LCQ",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRU1UOWdnX0VVTEVVUGFCZ0tmeVp4ZkhPXzg4SUpzYU10QTRwUEMtTzJlRFV1Tlk1SWdvRjlZS1FhZjJSYnlmRVlPVWlDTkNwajlBZmVHbHBZU19zNnFHTWFTS2FXaVVtWHZWTXlzR3ZDT29zZG5VOWdDZm4xVjMwdlpoWGVocUk0MlVWTy1vVWdselJl?oc=5",
-      "publisher": "destroy all fanboys!",
-      "feed": "Pacific",
-      "date": "2026-12-19T18:01:50+00:00",
       "category": "General news"
     }
   ]
