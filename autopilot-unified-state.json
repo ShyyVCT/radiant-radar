@@ -449,9 +449,10 @@
   },
   "5af9212f6f5deaf2bee2be4d": {
     "date": "2026-12-22T15:50:31.354483+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc1ctV3NVSzZoQjFDbFFkbldYOWZQNWZORGRWcE1XYWc4ZnlFQzJTamZWUGZTUjN0Vmh5c1ZyOGtDcG15TXEzb0pQZGUwMXNIZUZreDlrcGxiUHNObDRtSEUxSC0wczF3UEh5YUhwTDJFeVdidnlHMTljWWpwOV9NVzRxTHZyMUV0THBKMg?oc=5",
     "title_norm": "gam valorant roster for vct 2027 five and coaches",
-    "test": false
+    "test": false,
+    "post_id": "6b2a9c53b3666b0b01a616de"
   }
 }
