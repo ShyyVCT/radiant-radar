@@ -497,9 +497,10 @@
   },
   "7ea693621ee267afd611c41e": {
     "date": "2026-12-23T20:47:29.995098+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbDJzNGJpODd1WjJoX0NBNmY3Z3BhejdybkVMMEJPU1ljdzN4ejZUd2dNS1NuVGZKaENudkdkRmNzaFdxaVZjZVlxZnZvSWI3Um5KcGVPbGJHaHZUNkRPbjhXXzQxUzg3d19xRmNETTVaMDlRb25BdjZXSmJMWFFCZldTYy0waU0?oc=5",
     "title_norm": "vct china 2027 kickoff draw revealed",
-    "test": false
+    "test": false,
+    "post_id": "6b2c336a852c5fa7bd7cf287"
   }
 }
