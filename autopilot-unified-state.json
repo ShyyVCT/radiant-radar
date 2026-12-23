@@ -489,9 +489,10 @@
   },
   "faecac571142d03d491af11a": {
     "date": "2026-12-23T20:47:29.995098+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN05GWFV0T216MzhXVEJGd1B5MWl1emNOZnBuY2o4emtjTXNqUzNDNzZLTFpxdk5WdWFjd1A5a3B6U0xfZWZCd3FQT05oWWRObHRPMmtDdDNPOExSMjV5eC1JLXVtUy10V1ZPQTN0bkhRTmZwN2JkUnJLazBYVEFBdWpzVVdXYkJQbXZMNFZtM1BCX1R2U0N4TQ?oc=5",
     "title_norm": "gam esports completed roster for vct pacific 2027",
-    "test": false
+    "test": false,
+    "post_id": "6b2c33662880381f1911851b"
   }
 }
