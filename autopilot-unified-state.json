@@ -481,9 +481,10 @@
   },
   "ffc4b98553a729f1316f90d3": {
     "date": "2026-12-23T07:25:30.275031+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZjd0ejJVT0tSbEh0UW9fUUdzaktEQ0l0Rk8yTGRCcy1GWmZ6M3Z0NFR2ZzN3YjZRZmhUZi1OUjRBeWkxNHRKYVl1YUg5d21BVktUT0sxeWFsZTZmb3JTY2ZaWEJETU1SVmxmVm4wdEZzV2xZT0ctemk5YlZwZktFcHlKU3k1QkpZVkR2UWF3?oc=5",
     "title_norm": "valorant 2026 off season tournament recap",
-    "test": false
+    "test": false,
+    "post_id": "6b2b7774c6a47845f39fb817"
   }
 }
