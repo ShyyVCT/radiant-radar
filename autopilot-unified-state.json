@@ -457,9 +457,10 @@
   },
   "a1cfa5e7dbf280090fc2ca03": {
     "date": "2026-12-23T01:20:24.689246+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBlZnQ0U2lqdkxPX0QtOXl1SzIzWThEbzBGRy1HY3NYajVrcEJPWEVfa2FtTExUX0RDS09Cem9obDlZWElw?oc=5",
     "title_norm": "rose",
-    "test": false
+    "test": false,
+    "post_id": "6b2b21dcc966e5f43cf94f86"
   }
 }
