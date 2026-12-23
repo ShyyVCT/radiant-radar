@@ -473,9 +473,10 @@
   },
   "cb47e17793dd07f1a52694df": {
     "date": "2026-12-23T07:25:30.275031+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVRER1YjFPY04tMEdzQXlxV2x0aDBjREo1S1dpR2xQc0ZMX1RaaHZrTF9ESnYtajZqVWo1b2FfQ3NmWXRxdENkajlWRlF3Z252MGlfQWJIWjF6OURzcldVc0NZaw?oc=5",
     "title_norm": "vct china kickoff 2027 draw bracket and opening matches",
-    "test": false
+    "test": false,
+    "post_id": "6b2b777098f7ae54e5c62f66"
   }
 }
