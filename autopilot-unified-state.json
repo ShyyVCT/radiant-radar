@@ -521,9 +521,10 @@
   },
   "8d3e080585eb9d6589d49813": {
     "date": "2026-12-24T07:21:21.507352+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15cndMX3dQZjFka3RSRkhHWURTZlp2MmlrSml0dHpuNE42ZzVCSDY1R0tOQ3N5a1RCQ2Y1ZElYQzlKNlJudEVhM2xjYVdXdWpBTFM2QQ?oc=5",
     "title_norm": "predictions 2027",
-    "test": false
+    "test": false,
+    "post_id": "6b2cc7f6f3f624c49fc5d9c7"
   }
 }
