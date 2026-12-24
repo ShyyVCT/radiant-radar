@@ -537,9 +537,10 @@
   },
   "258adb5a8fd6e6da06c22287": {
     "date": "2026-12-24T14:58:25.612762+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kRXY5ajRrQWVKMDVUaFd5V01VUzM1ZXZHMHFPT1dvNUVzY2JKMld4RmE0QmVwUUlBSC1XVEJ3VngtSG0tZ1lWSm1zV0lZOF9BOHlPNjBxaGJySmczcVJyV1lfbGxFRWp6QUkzODNCOTRqc29BRnJ3ZFlscU5lUG8?oc=5",
     "title_norm": "esports players that are fans of football soccer",
-    "test": false
+    "test": false,
+    "post_id": "6b2d331561e424a9f89b5a5c"
   }
 }
