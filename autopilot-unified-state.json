@@ -529,9 +529,10 @@
   },
   "540c1f444fdd9b3c86cebaa7": {
     "date": "2026-12-24T07:21:21.507352+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVVNhUTRXVWdJaEhXcUE1ZmpERlhZNGg2Q19nVlU1OUJJUXp6Tkc2MEpDRkV6bTRsZWJUUXVQSloyUTZrYXFFNTJFb094US00VW9RcFJreThHOXE4SzZuY3U1eEwyZllSaEt1cWVfNFB3ZGhrb25yaVByQTJSR3pCSGxSdjkzM1hnWGl3NU5VeDJJWEFaQmVhYWNZdG93b2dNRV9NOWNnREpCU2s?oc=5",
     "title_norm": "12 teams secure direct invitations to the 2027 lfl winter split",
-    "test": false
+    "test": false,
+    "post_id": "6b2cc7fcf3f624c49fc5da0a"
   }
 }
