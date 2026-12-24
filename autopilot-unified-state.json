@@ -505,9 +505,10 @@
   },
   "74d92bc893377485b8f71ba3": {
     "date": "2026-12-24T00:58:43.228903+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wVG94OFo1RzNTZEV6NGNwNVBEMXo0Qlh3dEhwQUhRbC1UbVp3V1B6ZFRXb0RlMDB5SEFLRENqbk1BRUpwYzlPU0lTUWVKVWR6aVNvUmdMcDk?oc=5",
     "title_norm": "lev biggest problem",
-    "test": false
+    "test": false,
+    "post_id": "6b2c6e472880381f19256155"
   }
 }
