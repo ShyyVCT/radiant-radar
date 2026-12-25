@@ -593,9 +593,10 @@
   },
   "d719f57f7711da5f288a83fd": {
     "date": "2026-12-25T14:44:43.279063+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45eWtZZW5rU3htTDloVE5NNVVxbWxnVFc4TjVvbVptLS1ZM0RjUE91aFJYRi1Ga0Q1Q3c4ZDd2WlA5YUttLUh5MFMtRUE5YTlIcFRCTC04Q3N4eGpSd1ZTWVYzMjdSZGZ5MHhuM0NhRXBMb1E?oc=5",
     "title_norm": "thoughts on upcoming valorant shortfilm",
-    "test": false
+    "test": false,
+    "post_id": "6b2e81639150bd720a4756c2"
   }
 }
