@@ -553,9 +553,10 @@
   },
   "5ab3dabacaaa0e0305a09dc0": {
     "date": "2026-12-25T00:46:02.590833+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80X29lc3lPZ0pnV2dfR1dWbUQ1eUx4YmVzM2JCcDIzeVdrdjFudVB4Rnk1ZU1POHc4RVYwaWxKQmxLajI2TGowdWVuWjJQV1c5eXc?oc=5",
     "title_norm": "bets debut oat",
-    "test": false
+    "test": false,
+    "post_id": "6b2dbcd02b0a8710749d8eb5"
   }
 }
