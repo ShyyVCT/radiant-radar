@@ -577,9 +577,10 @@
   },
   "5ce1acfb5c1ce3cbaf138efa": {
     "date": "2026-12-25T07:07:46.220907+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vZkREV3g2NXdncDdDVlRZX216aUxhRThoQnNpYlhpcUNXNFN6VmxDQW94V1h6UlJMbW1ISmFQdW04ZmJ4NDBKd2dLSzZHTk1lLVUwYnh0N3JZTEdRaDZpbTFMYzN1WHRBaG1aWGRFajB0OURRdEw2Zg?oc=5",
     "title_norm": "americas kickoff oq recap srb 2g 9z and yfp",
-    "test": false
+    "test": false,
+    "post_id": "6b2e164b2b0a871074b6fcb7"
   }
 }
