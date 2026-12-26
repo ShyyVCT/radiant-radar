@@ -625,9 +625,10 @@
   },
   "c2e7d899080c8701623e48fe": {
     "date": "2026-12-26T06:17:49.628173+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ud1hib1NYWjhMNDBZZHdHX0pyMm9TWUdzeUs5VmRaWGtEcEc1SGFidkh0eTRqTkhNUGFQdk1lcnVrd2JNT0FGdDExNkZPcHJQRzlRUG9LZ2tXQkV0R2RrMVpxeUpoZ3JfSFpOaFZpVW5pNFlxRFRMaXJoVUJOZm8?oc=5",
     "title_norm": "valorant discussion",
-    "test": false
+    "test": false,
+    "post_id": "6b2f5c159150bd720a8eb752"
   }
 }
