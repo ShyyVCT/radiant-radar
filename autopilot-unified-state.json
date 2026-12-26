@@ -601,9 +601,10 @@
   },
   "00d74f594e85da9ee646ca11": {
     "date": "2026-12-26T00:17:21.937382+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jeFJ1X21XQWZ2QnN4LWM2SUpZRGVxNzM4VmF5TzBaV2VsWjV4dUN3RkI5YlV0XzhZUWtuOF8xRmkyN25FdkIzRXo3eVNBcUsxNkpFTGVSTGVEcVF3akQ0T3pzWVdSdGQwOElrcw?oc=5",
     "title_norm": "champions tour europe stage 1 challengers 1 player performance and stats valorant event",
-    "test": false
+    "test": false,
+    "post_id": "6b2f07966a8dfd2bf7fdef67"
   }
 }
