@@ -641,9 +641,10 @@
   },
   "dc17551afe45ed9e9d6682c0": {
     "date": "2026-12-26T13:29:01.634574+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRDlkZ2c4bURrRlFidHE5aUhUalcxanE2MHVNT09Ea29Sci1hc2NsaVA1enI4YmVCanBBRlNPdEMwQnNSMmNiaEVNN2h2RWpaREd2U2ZaV1BERVVWZFo5amwtd294bExaMm1mY0I4SmtlUVVPN3ZieDVTWDFjMGVOZF8yS1h2U2c1bEM5Z3ZDam8wMW1EMnhLMWNyU2gwRlhfelFPdk1DTHRtQTZSMWc?oc=5",
     "title_norm": "all vct champions in 2026 every regional and international winner",
-    "test": false
+    "test": false,
+    "post_id": "6b2fc1269150bd720ab22bac"
   }
 }
