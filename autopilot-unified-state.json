@@ -609,9 +609,10 @@
   },
   "c26e2b35ceb02682c42cf902": {
     "date": "2026-12-26T00:17:21.937382+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IdzBGZm16eEJ6VzBqR0ZIN3M0Ukdpbl80UkhXYUx3WkY3Y2RLR1l0dVFldzRvVjRIWGcwZ1FldmxFbElaY3YtVVJDeFZDeG9UTGYxdGRYY2FFVFo2Ukg4TlZXNUtVLXhrMTRpQklfSWJKRGUzbXc?oc=5",
     "title_norm": "nova esports vs jd gaming vct 2026 china stage 2 playoffs valorant match",
-    "test": false
+    "test": false,
+    "post_id": "6b2f079a73b72b98a4e4be09"
   }
 }
