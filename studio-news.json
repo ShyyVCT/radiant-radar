@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-26T23:38:39.148614+00:00",
+  "updated": "2026-12-27T02:52:30.520186+00:00",
   "items": [
     {
       "id": "d870e02f6d624d76ae97fa76",
@@ -32,11 +32,29 @@
     {
       "id": "75b09c7ff015df2651910665",
       "title": "Champions Tour Europe Stage 1: Challengers 1: Player Performance and Stats | Valorant Event",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fRFhxb2NyNENlN0p4LWhXWGpILWRaWnFFWEpkcy0zbnJaWnRnS2lBV0lFVnlIeXRuNGxXdktXeWVSdXRXLWpZWF93LVB5UUFzR2FpblExUDg2WHRNLTZPQndkNWs3M2NGakRV?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiYzBBZ2h4QlhIZ0hNNWFfd0hIOWsyMEhNeHdScGttcWZ2RXlRNDBWbGwyY2pUTnpYb0IxaE9sU200WC1WZy1kQUVqd2J1MkxXWEpCdF82dExGX2VmbG1mWk1nS1RCU1V1M3hr?oc=5",
       "publisher": "VLR.gg",
       "feed": "Specialist outlets",
-      "date": "2026-12-25T15:05:57+00:00",
+      "date": "2026-12-25T14:49:34+00:00",
       "category": "Competition / results"
+    },
+    {
+      "id": "14dfbafd640a3d2295e9faf5",
+      "title": "What could better VALORANT API access unlock?",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cak1MY2RLRkYwWTA4b0dfRWZ1Y1B5V2hoTDh5Z2s3bmxoTVFDSFZWR0dtVFcwSEc3LWppRUZBQjZPQ0RrcUtRX1FMakwwekNWTDZzaWdzbTZWTFpxSFRFOU9vSFBKTFlPRzhNdUxtOGtHUlFrVDBILWxR?oc=5",
+      "publisher": "VLR.gg",
+      "feed": "Specialist outlets",
+      "date": "2026-12-27T00:20:34+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "091e6f1fd703788df4ff2177",
+      "title": "Donnarumma in Valorant terms",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jRWFqNEJGNGdkSGIwN2NsRmlicThqaUV1WFFZVEFtcFB1cXBXMW1lekhTbllmN2hVM3RvaUpBLV9FNWUweHB0YTFTQ3k2cTMyNmdmX1V4ckh4T2FfcV85YXk3WnQwTFM0M3pMR2V0Q3UyVzVUTzEwTw?oc=5",
+      "publisher": "VLR.gg",
+      "feed": "Specialist outlets",
+      "date": "2026-12-27T00:18:58+00:00",
+      "category": "General news"
     },
     {
       "id": "45f540c67a274166012cc6d8",
@@ -54,15 +72,6 @@
       "publisher": "Sheep Esports",
       "feed": "Specialist outlets",
       "date": "2026-12-26T19:02:27+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "73c1dbe53567b57878a10062",
-      "title": "Lft",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBzY050SlFrRkxtZUJmOVV6UDhBY2p3LXZleFlwbjlaZG0tTTIyalczSC1XMWNiSXFfWlg0ZF9OX2JsaTQ?oc=5",
-      "publisher": "VLR.gg",
-      "feed": "Specialist outlets",
-      "date": "2026-12-26T18:29:42+00:00",
       "category": "General news"
     },
     {
@@ -219,6 +228,15 @@
       "category": "General news"
     },
     {
+      "id": "64f01675971e8fcdcf811068",
+      "title": "Miks",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tdmlGOFJWNUhiNElUNU5GU3REU1Exakk3R3hiN0dXT0M2RWRrSXJCVG9qWW9TalJtYmp6M0ZSMUZSeEloNU9JakRHX0ZLakdLb0E?oc=5",
+      "publisher": "VALORANT",
+      "feed": "Specialist outlets",
+      "date": "2026-12-26T00:06:38+00:00",
+      "category": "General news"
+    },
+    {
       "id": "bf98917b42d9ef95ae0c0de9",
       "title": "berlinglazer's Profile",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Rbi1tLXUxaFBGd1NKVkdJUWVhMUNQRGtleHdNTzlIbm14aDNUcGJVc0RMd3BjSGZmRC15elBxaHFiNFhLV3dsVS1ERGhKYlNQS0NLa0xEcHBLYW02V2luTFFkdVBUVXl4MmFqa1ZMSklPeTBt?oc=5",
@@ -351,6 +369,15 @@
       "publisher": "VLR.gg",
       "feed": "Specialist outlets",
       "date": "2026-12-24T20:36:45+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "dda70bc7af5eba34207f0348",
+      "title": "i_love_less's Profile",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pYjV6MVcyVUpVMkJEdzg4Y2F1TUxOMnJ1LUhCNlFKdlRfNWpTTk9Qd0pLVkNiSWdyejJMX0NOeml4cTZ1bUI0SWpWLVlOZUk0eDNPM2JyakpzTlp1eTV3NjlNaEpYVFBqbGY0NnRtMkt4TTg?oc=5",
+      "publisher": "VLR.gg",
+      "feed": "Specialist outlets",
+      "date": "2026-12-24T20:14:20+00:00",
       "category": "General news"
     },
     {
