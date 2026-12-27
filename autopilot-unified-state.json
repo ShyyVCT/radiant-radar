@@ -681,9 +681,10 @@
   },
   "773e6f963befdcbfbdb68ec7": {
     "date": "2026-12-27T14:57:32.225601+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iRnFfd1k0VlNLdGJXMnl6OWxVZWIwV280R2hrRm1VWVBJTDJPcy1EOWNIQjh5Zlgzam5IQ1FxTmF3ZW9qb28tVzBSQkluUWlxUkI3eUpwZGZqQQ?oc=5",
     "title_norm": "who the hell is this",
-    "test": false
+    "test": false,
+    "post_id": "6b31275f3e18cd5004b93569"
   }
 }
