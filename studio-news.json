@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-27T02:52:30.520186+00:00",
+  "updated": "2026-12-27T10:11:19.895388+00:00",
   "items": [
     {
       "id": "d870e02f6d624d76ae97fa76",
@@ -39,6 +39,24 @@
       "category": "Competition / results"
     },
     {
+      "id": "3bfed499aa698347ddee2221",
+      "title": "Valorant Discussion",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81YWFLc2NNMnhsU0Y4TnlBaUluWHZMV21WZzNvc2l2SmloelFtLWRveWhCTlZOb2x2azdKMmtReEQ1cVdIckYwbFpPbm9nRXhNTHlSN3R3ZExsVWR5WDFCa2ptcjZZSHktX0RYcFc1QkRrdEZaQXRZdXZ3bno?oc=5",
+      "publisher": "VLR.gg",
+      "feed": "Specialist outlets",
+      "date": "2026-12-27T06:15:51+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "f93b8d5378ad9d44583e603a",
+      "title": "Who the hell is this",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iRnFfd1k0VlNLdGJXMnl6OWxVZWIwV280R2hrRm1VWVBJTDJPcy1EOWNIQjh5Zlgzam5IQ1FxTmF3ZW9qb28tVzBSQkluUWlxUkI3eUpwZGZqQQ?oc=5",
+      "publisher": "VLR.gg",
+      "feed": "Specialist outlets",
+      "date": "2026-12-27T02:42:47+00:00",
+      "category": "General news"
+    },
+    {
       "id": "14dfbafd640a3d2295e9faf5",
       "title": "What could better VALORANT API access unlock?",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cak1MY2RLRkYwWTA4b0dfRWZ1Y1B5V2hoTDh5Z2s3bmxoTVFDSFZWR0dtVFcwSEc3LWppRUZBQjZPQ0RrcUtRX1FMakwwekNWTDZzaWdzbTZWTFpxSFRFOU9vSFBKTFlPRzhNdUxtOGtHUlFrVDBILWxR?oc=5",
@@ -50,10 +68,10 @@
     {
       "id": "091e6f1fd703788df4ff2177",
       "title": "Donnarumma in Valorant terms",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jRWFqNEJGNGdkSGIwN2NsRmlicThqaUV1WFFZVEFtcFB1cXBXMW1lekhTbllmN2hVM3RvaUpBLV9FNWUweHB0YTFTQ3k2cTMyNmdmX1V4ckh4T2FfcV85YXk3WnQwTFM0M3pMR2V0Q3UyVzVUTzEwTw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IOWpteVcxT2tDRnpBVFZVT1dQUWd2cVBrb3RSejRvUXRRNl9sWUdXdUVuNUxtbHJvRk53MGh6NmY3V29sUEFocm1OV1B5Mmk2U1pzQXBsQkZaMlNtYXZrWTdSRjY?oc=5",
       "publisher": "VLR.gg",
       "feed": "Specialist outlets",
-      "date": "2026-12-27T00:18:58+00:00",
+      "date": "2026-12-26T22:54:23+00:00",
       "category": "General news"
     },
     {
@@ -84,12 +102,21 @@
       "category": "General news"
     },
     {
-      "id": "3bfed499aa698347ddee2221",
-      "title": "Valorant Discussion",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02Tlo1ZEJfNUhwUUdiaksxWHdKb1ExTkZzRExRVDc4SWhKXzFtb1pkZk1Ed1Q1ai01VGJ5dVRnVmFDMEZrMk13aWFEaWJyZEtCVk9RWWNtT3ZOUW50Sno5YzFOTlBDeTdIWXpHS2ZqbnlfT3YybzBuWTBPV2k?oc=5",
-      "publisher": "VLR.gg",
+      "id": "2e89d72f0d85aedec5e98c4c",
+      "title": "Yuan Xiuyi",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KNW1YVTZUVER5d0FNbF92LUk3djVncHViSm5aOVpGcGxEcTd4Z25RN1Q5clViamJpRkg5c2V0eFMyYlhqM29ZM21OQkRRbEtiRGVRb3IxVDd5Zw?oc=5",
+      "publisher": "VALORANT",
       "feed": "Specialist outlets",
-      "date": "2026-12-26T16:09:08+00:00",
+      "date": "2026-12-26T15:37:11+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "7e5d4325a44714fc86a9b698",
+      "title": "Sage",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQRGNBUHdhWEgtT0NtTm5uUmpmcHpoNVF2VVZsTEdOc1VBYThFWDdUNDBLUWFwN2dKNHlrbUtlZlpCa1BxQUZRbzZ5M2VUNHRKY2c?oc=5",
+      "publisher": "VALORANT",
+      "feed": "Specialist outlets",
+      "date": "2026-12-26T15:32:55+00:00",
       "category": "General news"
     },
     {
@@ -192,21 +219,21 @@
       "category": "General news"
     },
     {
+      "id": "d58e33e05f01580fbb67c240",
+      "title": "Valorant esports Events and Tournaments",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jNjlURVdnR1pSMW8xSWhjRnV4ZktyQ1ViTDcwUFJ4dV9QNHBETzFOQkdJRHdRaFNLQkVMaEV5X0pURFVQeEJMb05yNzdfTXNOWlFYdmNmSHBJQzJzUXlMUk9rb0tyb3NheVkwYUhCQUw3ZEtVZWRCcXUzXzk?oc=5",
+      "publisher": "VLR.gg",
+      "feed": "Specialist outlets",
+      "date": "2026-12-26T04:37:14+00:00",
+      "category": "General news"
+    },
+    {
       "id": "b778fa83a37da2f3338cd197",
       "title": "Red Bull Home Ground 2026 - Valorant - Viewership, Overview, Prize Pool",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KYUJJdVhqUWhSeGpSZmg0Vnd3TlVONlV6TERlemtiTHV5Y19VcGs2aTljMXl6SzM5SXgwZzVnM1JiWDRHN0hUbUpocTdaNmVMd1UzSFRVQzJna2tPeVhMUGFqTVEta0kteDRfd0xvSm9qa1R2S0E?oc=5",
       "publisher": "Esports Charts",
       "feed": "Americas",
       "date": "2026-12-26T04:25:09+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "d58e33e05f01580fbb67c240",
-      "title": "Valorant esports Events and Tournaments",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ESUh2bGw4ZWU2VFdRUkZPTEliZG1VQ2w1clplTTROQVRLT2ZyaWllQk5jaGZPLTE2cHpwQXBDaVc2MXgzMmNQRDZUZnNjTF9VRnM4S2VlN0dBM1gyX2RRYzM3a1pIdi1Nd2NMaA?oc=5",
-      "publisher": "VLR.gg",
-      "feed": "Specialist outlets",
-      "date": "2026-12-26T02:37:50+00:00",
       "category": "General news"
     },
     {
@@ -234,6 +261,15 @@
       "publisher": "VALORANT",
       "feed": "Specialist outlets",
       "date": "2026-12-26T00:06:38+00:00",
+      "category": "General news"
+    },
+    {
+      "id": "337f26d34ab05115cfc27716",
+      "title": "Prime of every team",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Ka0VVSVB4TFdTTDI1R2lRX1dUNW1GSy1Ya3NSQ0o5SkVEUGRYNjJ5cDJWV05NdllZeHBGbEdBOHFNd0VJeGswX0ZPU1pDUHNSMHlWcWUyNjI?oc=5",
+      "publisher": "VLR.gg",
+      "feed": "Specialist outlets",
+      "date": "2026-12-25T22:48:00+00:00",
       "category": "General news"
     },
     {
@@ -300,6 +336,15 @@
       "category": "General news"
     },
     {
+      "id": "219b0d5e29bdc7a6b23ea435",
+      "title": "jawn's Profile",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tLXk2SHd1ZHpmTHF4ZERsNlRxNFhwWFJsNEVEZlhORk5DZXRVMGo1Yk1URlhncEZGaldhZUdoSEJiSG1rZmN4WGI5UnhRclZJS1c3S2U4NTcxNGY1UXlYa1JTTWVUMlV4cWc?oc=5",
+      "publisher": "VLR.gg",
+      "feed": "Specialist outlets",
+      "date": "2026-12-25T10:31:25+00:00",
+      "category": "General news"
+    },
+    {
       "id": "8725f38e76f19e40a9314f3e",
       "title": "sw4gman's Profile",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jUnRfWXZlU3JEQmNnQ21nZ3JVOTlsMXRPTnJRRk9TVlNVRFZfNi1NdjN4SW1mM1ppaXNqcnpIQmhwbVJtazEyWExTSk1MRnZtU2dIdGktdEhGbHBtdVgw?oc=5",
@@ -361,6 +406,15 @@
       "feed": "Roster",
       "date": "2026-12-25T00:58:15+00:00",
       "category": "Game / cosmetics"
+    },
+    {
+      "id": "6fe045aef0a40edc57407a0a",
+      "title": "How is Christmas culture in your country?",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SaHpsb0VLZE1HaUllbmdvYXJvVnhKQm92VDhKWU1PZmM2R2xGSGZWcU9JMnAzaEFaTXR5V0VqTFYwU3JGdUxKMHRYWjFreE9ieTJxVzRRNWFHR1lNX2xPUmJrUUgtbE5seVJjQTM2RlBmNlNT?oc=5",
+      "publisher": "VLR.gg",
+      "feed": "Specialist outlets",
+      "date": "2026-12-24T23:08:12+00:00",
+      "category": "General news"
     },
     {
       "id": "0212641848f58df4d7ad3f2a",
@@ -451,60 +505,6 @@
       "feed": "China",
       "date": "2026-12-24T15:10:40+00:00",
       "category": "Roster / organization"
-    },
-    {
-      "id": "e4801bd7234ba34fa8562177",
-      "title": "24 or 27 inch monitor?",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xYUhUSThTWDd1cHF5SmNXTGViVHBEOTM2SDFPMU0yYnF0VVJHc2hieFM0Tk50NlAzejhlNWxxaXREc25TTmp0LWZTa2hwNTdXRlllM0dkLVhacnM?oc=5",
-      "publisher": "VLR.gg",
-      "feed": "Specialist outlets",
-      "date": "2026-12-24T15:05:58+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "644a735fe1eb06abb1c7d1e3",
-      "title": "BlackBird Ignis vs. CREST GAMING Zst | First Strike: Japan | Qualifier #2 | Valorant match",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGNDcFlaOHNpT3R3cHpUTnpLRnhDTjR6Y2FaY1ZPdU96VXhkMng3QXN4QVRVejA5eUR1VVl5LTdJdkdpUXY2LVRFcUxzeUxmU25CeWFSUzZWWVZTcGs5azdZTlRmMWplLUQ5STc5RE1PaWIyU3NoWlc5UjJRZ2ZMbDdoZzdCNGV1aUJzaEtJT3hxaXpwRE5XNEZFY1NlWmtPTU5QYTAyemdUbWM?oc=5",
-      "publisher": "VLR.gg",
-      "feed": "Specialist outlets",
-      "date": "2026-12-24T08:40:55+00:00",
-      "category": "Competition / results"
-    },
-    {
-      "id": "3dfca1ec3f4a17c002104817",
-      "title": "FNATIC vs. G2 Esports | Red Bull Home Ground 2026 | Main Event | Valorant match",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd2k2bng1c2RKRFFuVWVPeXphVFFUbWt1NU1BTUhDWDU1UWVNLU44S0QtSm9RRnpaa1haZUxZSWZ5OFhsMEZFSDZwN0tjRjRsdjlpcnVXZm1rek5OQ2RPVnM3a01pSXdXZ1lha1FNQ0dLNUNsRVhiMzJIT1VGM3NFdw?oc=5",
-      "publisher": "VLR.gg",
-      "feed": "Specialist outlets",
-      "date": "2026-12-24T08:00:00+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "219b0d5e29bdc7a6b23ea435",
-      "title": "jawn's Profile",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GcVFueGZZYlNQdkJoOWhoeHB5SGg1UFBIUUlYbTd1YlRWWW8zY3J3ZkZHdWtINnBsTzMtVm1NdjEtSTgzNGRXT0VaZndVbzRRMGx2MG55cUJscEthODFnV3JQUjhweWFmUHc?oc=5",
-      "publisher": "VLR.gg",
-      "feed": "Specialist outlets",
-      "date": "2026-12-24T08:00:00+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "de3799689e880b417d4bef46",
-      "title": "Chinese Valorant",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHcHFRdGRhRVJCMlFpN255b3hIZkV0alVmS0o3ZlJIdGdIdGZaN1B4NkFKNmRZWFpJQkRJSnF3enBNakFSVmxzQ0JMbHFlMllPSUdTbw?oc=5",
-      "publisher": "VLR.gg",
-      "feed": "Specialist outlets",
-      "date": "2026-12-24T07:44:18+00:00",
-      "category": "General news"
-    },
-    {
-      "id": "526dff3e1e1887f91a93ec34",
-      "title": "Pacific Kickoff OQ Recap: VARREL, QT DIG∞, Xipto, Sharper",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeFhNVU13TlNiNXBwZGx4bFlGdHljVnJSak1UTHNvWTBENFJRMTJRNW4yVXBVVkVZUFRlYlB6b1Q1bWZZcHBaZWNoSU9uckdGUVdOVFRNZ05HbWhtNmVONVZYTUFWdThKMFhENElUNnB5anQ1OGtJUVkzbmpkS243cVRSWWo?oc=5",
-      "publisher": "VLR.gg",
-      "feed": "Specialist outlets",
-      "date": "2026-12-24T05:20:22+00:00",
-      "category": "General news"
     }
   ]
 }
