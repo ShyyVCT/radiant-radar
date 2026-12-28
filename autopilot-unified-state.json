@@ -729,9 +729,10 @@
   },
   "09a2c1630e7676325ed020a7": {
     "date": "2026-12-28T21:36:30.631230+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVXRHdnBDN1k4QmRUYUxpS0laLVdSVUpScW9sZjZYOUc3Ynp5N3RNRUlrSThUWFVseG96Ulo5d1h5SWQtSDNQQlVXUkNNN2R4LTNXTWNrNUduZ1RJRTlQODktOXI3cElMcG5rd0FXTks5NmtqUzlmWXVhSFAzNHVOanZ5RE5TU0Q3MXE5YXJlUnNmVVZKUDBuckZkRnZCaUQzcFhsWVBFS2hFa2paSmc?oc=5",
     "title_norm": "sources beyn set to return to kiwoom drx for 2027 valorant season",
-    "test": false
+    "test": false,
+    "post_id": "6b32d6639efd29bb473f0e40"
   }
 }
