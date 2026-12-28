@@ -721,9 +721,10 @@
   },
   "43d2159da061ed0318c76c77": {
     "date": "2026-12-28T11:13:51.339735+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HcGtwM24wZHRTMTBJZFNZZVN6bmhZOWdpQnJuYm9zdm5VTGZLUElCZ0dUUVNwQV84ODg5SDBrZWV3cTFudmdLVTh2X3ZwbVRwd3dXOFNpV2lSdw?oc=5",
     "title_norm": "valorant requirement",
-    "test": false
+    "test": false,
+    "post_id": "6b324477566862e1b5c542d4"
   }
 }
