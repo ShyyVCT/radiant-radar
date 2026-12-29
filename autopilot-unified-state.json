@@ -777,9 +777,10 @@
   },
   "c1211b3b933beeab2676112f": {
     "date": "2026-12-29T20:15:54.556607+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5vVEpQbE1YWVZ6TTZaN2NiejE4eHREdFJEaVNfSFFNcHVGNWZRUUZtSElOQWlEaG1udDUweW82NHNlaW80ai16VWc4UQ?oc=5",
     "title_norm": "jett buff",
-    "test": false
+    "test": false,
+    "post_id": "6b3414ff131484acae260cd3"
   }
 }
