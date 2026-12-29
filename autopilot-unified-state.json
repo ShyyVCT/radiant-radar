@@ -753,9 +753,10 @@
   },
   "485cfd0cc288af9246e7dc06": {
     "date": "2026-12-29T03:59:23.442411+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RYW0yWG1aSDRVZUE2RU8ybDRlNVM4dkNCc3A1TXdINVR5cGpIVEYtdFh2Wno4Z1Ryb0F5bXZoNUNwLTRrYkNkQWc2N2drZ1lmakZscnl6bVc1WjFGUkRQbXhWeWU4UUpPRk5UTUZNUnNuQQ?oc=5",
     "title_norm": "2027 will be the best year of valorant",
-    "test": false
+    "test": false,
+    "post_id": "6b3330222e0f5d2fa050a6b7"
   }
 }
