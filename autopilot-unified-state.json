@@ -817,9 +817,10 @@
   },
   "6e1012f99d7a57b16a8818b5": {
     "date": "2026-12-30T08:35:32.303835+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jSllYSUwxTHlPWmx6d2RUM2ZtSTRTYkhrNXNJTGtRMkVUdEtUX3A1UWY5dmVnRXA2ajRPa1JFZVZxMUtyYkpSZkFmUVpUUExCRU0wSmJGbjV6a0EzdDFCWktlekttZw?oc=5",
     "title_norm": "news tournaments",
-    "test": false
+    "test": false,
+    "post_id": "6b34c25fee76f8b08e61b96f"
   }
 }
