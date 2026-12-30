@@ -809,9 +809,10 @@
   },
   "d1a5a72e04913e903510f1c9": {
     "date": "2026-12-30T08:35:32.303835+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85YUJXOEk4cnl5Tm9YRldFdkRoUzZCWlhBaFN4UzQ4dWhkUnZGa3JsTWVNbThtTEUyWmRvTUZLTmNlcFlvN2ZVUllxRDh3Ml8zQmRReXRn?oc=5",
     "title_norm": "vct start already",
-    "test": false
+    "test": false,
+    "post_id": "6b34c25a131484acae68059b"
   }
 }
