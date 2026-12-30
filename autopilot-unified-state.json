@@ -801,9 +801,10 @@
   },
   "b22894908903e3e09e1ad201": {
     "date": "2026-12-30T01:24:58.760746+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1ZE9fY2VIeTBIb1ZNMXFGSG9TOHVVb2k5ZjZkNS1kMmxEQXpJNFc3aVJQMHhadVdUYjd6Zlp1RWEtSjBsSnpDUG1fTHV1MjFQdUVtYVBYbEhXb3M5TFE?oc=5",
     "title_norm": "hot take about the meta",
-    "test": false
+    "test": false,
+    "post_id": "6b345d73f825697b2287aaf5"
   }
 }
