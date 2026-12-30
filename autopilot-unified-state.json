@@ -833,9 +833,10 @@
   },
   "1ec4fcd17b7a775e121a479a": {
     "date": "2026-12-30T22:27:17.445172+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IeGxGTF9LT0htOGoxVW5COC1ZeHQ2bnFjQU01bXZhYUtYOXI2TDJOSmFjUkxUalJkRkpfOUs4dDBfbUVYSkF0dnBhb1pVTTduc1V0Wg?oc=5",
     "title_norm": "pc market prices",
-    "test": false
+    "test": false,
+    "post_id": "6b35854c6fcef7f14c363c78"
   }
 }
