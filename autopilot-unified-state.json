@@ -857,9 +857,10 @@
   },
   "d673e5c20e3f02ad158a4cd5": {
     "date": "2026-12-31T10:38:33.592415+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tWk5ZSFJoN3hiSGx2VUs5UktDcEltVm9CUzNDcXZIMjhIR015WlpfUWt1eExSejdIYlpDaDBLWHZvUHJ5V1h1cHNPUlRkUU5F?oc=5",
     "title_norm": "valorant lans",
-    "test": false
+    "test": false,
+    "post_id": "6b3630ae5871fb99d5cd6559"
   }
 }
