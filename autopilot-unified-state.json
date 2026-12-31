@@ -881,9 +881,10 @@
   },
   "831c68a08b9ebeb2cc2e98ca": {
     "date": "2026-12-31T18:12:49.824379+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ScmVsR1BBVlVrWEhzZEhINVlyNmNleXB2ZlpVcEtLXzlVV0E4Mzl2SXZscHRsZW8xaU5JMmsxNjE2MVFJcmo5VXlHRnl0aGNIMHVValBXQXQ0aWdQNlhTNU1MV3l5RFVWQkRDRGJR?oc=5",
     "title_norm": "is mylan valorant s tightest clipper",
-    "test": false
+    "test": false,
+    "post_id": "6b369b2c5ba8f613239910ec"
   }
 }
