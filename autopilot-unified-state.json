@@ -873,9 +873,10 @@
   },
   "de78a9ec5b20c92d9d3321de": {
     "date": "2026-12-31T18:12:49.824379+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc2dVMGV2MW05VFQ1ZW02RE1lMTlkeVZBOExMcVQ4QW83bjRlWDhKNXZWU2lsUDM4c09SemU2Ymg3Y3FNeXJnRlpoNUk3MlZ4T002NFFHVHFWT29ZbnlsYktyaTNMMkJwanEtTFVsM2xvQ0xDLTlSdUdCcGxfbDI1d3czcFJwWkNQWjFSQTFESTJILTRLTU1mWl9KNl9vZkZGLUE?oc=5",
     "title_norm": "dplus kia s valorant players face uncertainty as lck takes over slot sale",
-    "test": false
+    "test": false,
+    "post_id": "6b369b271ce30ac4b79cc08a"
   }
 }
