@@ -841,9 +841,10 @@
   },
   "ae89876c09dc40cba7fa8c0c": {
     "date": "2026-12-31T03:02:13.584338+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zSzVsT2ZhTUlLMXJZY0o0ZDBocE1EY1UxczVrYUxvSGhrVTh2V1luSVFGOUczWVJBOVBmcm5aXzVMVEJacVRVUGxKUXc5c3o3VzFEbw?oc=5",
     "title_norm": "eg 23 vs loud 26",
-    "test": false
+    "test": false,
+    "post_id": "6b35c5b95871fb99d5a3fba4"
   }
 }
