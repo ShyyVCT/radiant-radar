@@ -865,9 +865,10 @@
   },
   "87158297158eaa1f7a66ae97": {
     "date": "2026-12-31T10:38:33.592415+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBla1RwMm5yTmRkNXFmWlBnbTkydzB4NTQwZjFUUUhLMzNSTnM0bnJ0SHVnSFNyNlJIMF9oc0xDX0ZXRVc0cENJbklScXh5ZkZ0QWF3WFpWUQ?oc=5",
     "title_norm": "washed radiant ego",
-    "test": false
+    "test": false,
+    "post_id": "6b3630b25871fb99d5cd65be"
   }
 }
