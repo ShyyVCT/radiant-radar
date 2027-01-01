@@ -929,9 +929,10 @@
   },
   "5d3961a83371e823724e8dbb": {
     "date": "2027-01-01T20:35:21.865377+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcnBiUkJiMDIzM2c5cFFPeWxuYW1qanYxZDhObVdvVGh4QURIUjNhOHFfby1aMmlRWU1ERU15YVNkNGd1VkZCXzVBRS0yR2hma3M3Z2U1S01LQ29ubXRiaUlCejlwQzhpeVRDb1NjX09yWndaNTRtVW9hVGJsMko4UWRnenBLVmVOV2c?oc=5",
     "title_norm": "vct 2027 team capsules reveal date leaked",
-    "test": false
+    "test": false,
+    "post_id": "6b380e114ded4d9c91249321"
   }
 }
