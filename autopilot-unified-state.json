@@ -913,9 +913,10 @@
   },
   "d7573c1a77edcba325cac0a7": {
     "date": "2027-01-01T12:45:28.329653+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55YTNRNHpmVEw4bHcwUmlHRzZJQjhFVWI5akJIVUVOV2VIZ0ZxaTN4N3RReEUzUFd3cHdvSkRNYldKcTBJcm1JeVcxSS0za2ZlcVYxQXZjMWtGOXl3Yy1F?oc=5",
     "title_norm": "kiwoom drx sign oonzmlp ahead of vct pacific cup 1 qualifiers",
-    "test": false
+    "test": false,
+    "post_id": "6b379ff057624d7ef7bb6bda"
   }
 }
