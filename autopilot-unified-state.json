@@ -961,9 +961,10 @@
   },
   "42bc72a88e8662e98258a185": {
     "date": "2027-01-02T08:30:04.404846+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3TlNNZUc0OG5mR1ZqeGR5Y3pndmRKMDYxVzY0SDFpZmZTMlN2Qm4yT19NWC1aZWEzYmRuRWkwelpRcUxTTF9FZGxTWDAxUnhw?oc=5",
     "title_norm": "emea kick off",
-    "test": false
+    "test": false,
+    "post_id": "6b38b5966f411e80c7f12859"
   }
 }
