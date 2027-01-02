@@ -953,9 +953,10 @@
   },
   "74f4280830bdb894fcee8a83": {
     "date": "2027-01-02T08:30:04.404846+00:00",
-    "status": "reserved",
+    "status": "draft_created",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DYk1EcHB5cEQ1Z0dHNmZ4TGp1SW1IYnppbEtpZ2hSb3NJRFd2MXpDVEtmM195Ni1fbnBMV3k5bWVZRDRXbkdXTE5oNlRndDlhWnhqa1ZLRzFLel9IN1lLRzBR?oc=5",
     "title_norm": "the worst champions winner",
-    "test": false
+    "test": false,
+    "post_id": "6b38b5917dc5efb273b1f58f"
   }
 }
